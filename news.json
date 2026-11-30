@@ -1,8 +1,14 @@
 {
-  "lastUpdated": "2026-11-29 06:56:51",
-  "totalCount": 26,
+  "lastUpdated": "2026-11-30 07:44:12",
+  "totalCount": 34,
   "sources": {
-    "Smzdm": 16,
+    "Bilibili": 5,
+    "Smzdm": 12,
+    "Bjnews": 2,
+    "Smm_Cn": 1,
+    "Chinanews": 1,
+    "A199It": 1,
+    "Ithome": 2,
     "The Verge": 1,
     "NDTV Profit": 1,
     "The Manila Times": 1,
@@ -16,132 +22,196 @@
   },
   "news": [
     {
-      "id": "https://post.smzdm.com/p/a6z568xg/",
-      "title": "奥迪Q9国内首秀：5.3米德系最大SUV，3.0T V6旗舰明年1月上市",
-      "summary": "11月27日，奥迪Q9在2026广州国际汽车展览会完成国内首秀，成为奥迪品牌史上尺寸最大的量产SUV。这也是奥迪第一次用数字\"9\"为车型命名。知乎知乎需要先厘清一个容易混淆的时间线：Q9并不是这次才\"......",
-      "source": "Smzdm",
-      "date": "2026-11-28",
-      "url": "https://post.smzdm.com/p/a6z568xg/"
+      "id": "https://www.bilibili.com/video/BV1Q2hw6qEPy",
+      "title": "【B站】用特斯拉满血FSD连续自动驾驶24小时会发生什么？",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-11-30",
+      "url": "https://www.bilibili.com/video/BV1Q2hw6qEPy"
     },
     {
-      "id": "https://post.smzdm.com/p/aqrk7l9k/",
-      "title": "奈卡水晶洞：地下300米，58℃的11米巨晶为何越长越大",
-      "summary": "墨西哥北部奇瓦瓦沙漠，地下 300 米：上百根半透明巨柱在黑暗里交错林立，最长的 11 米、重 55 吨，比一辆双层巴士还沉。有人愿意出天价只为进去看一眼，而矿主 2015 年给出的答案是——把它灌满......",
-      "source": "Smzdm",
-      "date": "2026-11-28",
-      "url": "https://post.smzdm.com/p/aqrk7l9k/"
+      "id": "https://www.bilibili.com/video/BV1oW11zpESw",
+      "title": "【B站】华为乾崑赋能！全系搭载面向L3级自动驾驶架构，启境 GX7&amp; 启境GT7到底有多夯？",
+      "summary": "华为乾崑赋能！全系搭载面向L3级自动驾驶架构，启境 GX7&amp; 启境GT7到底有多夯？#启境GX7 #启境GT7 #启境搭载ADS5到底有多夯 #启境汽车亮相2026广州车展 #华为乾崑生态共赴热爱 #买车先看L3架构...",
+      "source": "Bilibili",
+      "date": "2026-11-30",
+      "url": "https://www.bilibili.com/video/BV1oW11zpESw"
     },
     {
-      "id": "https://post.smzdm.com/p/az8zl0r5/",
-      "title": "奥迪Q9明年1月上市：和奔驰GLS、宝马X7比有什么差异？",
-      "summary": "11月27日的广州车展上，奥迪Q9完成国内首秀，上市节奏也已明确——2027年1月以进口形式在国内正式上市，它也是奥迪品牌首次启用数字“9”命名的车型、迄今为止尺寸最大的车型。德系三强的全尺寸豪华SU......",
-      "source": "Smzdm",
-      "date": "2026-11-28",
-      "url": "https://post.smzdm.com/p/az8zl0r5/"
+      "id": "https://www.bilibili.com/video/BV13osx64EhN",
+      "title": "【B站】【GTA6】自动驾驶开启方法",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-11-30",
+      "url": "https://www.bilibili.com/video/BV13osx64EhN"
     },
     {
-      "id": "https://post.smzdm.com/p/awwmgqw4/",
-      "title": "尊界SUV归入X序列后，和问界、智界SUV的差距到底在哪？",
-      "summary": "11月28日，鸿蒙智行最顶端那台SUV在矩阵里有了自己的序列席位。多位博主与媒体消息称，尊界SUV将归入“X”序列。网传具体命名为X800和X680。它的体量已经说明位置：车身长度超过5.4米，轴距达......",
-      "source": "Smzdm",
-      "date": "2026-11-28",
-      "url": "https://post.smzdm.com/p/awwmgqw4/"
+      "id": "https://www.bilibili.com/video/BV1m81jzdEoZ",
+      "title": "【B站】人工智能通识 3.2｜智慧交通导入：车内自动驾驶观察",
+      "summary": "哔哩哔哩「POV-摄影」（原片保留来源水印）\n人工智能通识 3.2 课堂导入。观察车内驾驶画面，区分驾驶辅助能识别什么、驾驶人还要留意什么。原片来源：哔哩哔哩 POV-摄影。...",
+      "source": "Bilibili",
+      "date": "2026-11-30",
+      "url": "https://www.bilibili.com/video/BV1m81jzdEoZ"
     },
     {
-      "id": "https://post.smzdm.com/p/a5r0mlrl/",
-      "title": "奥迪Q9中国首秀：3.0T V6+空气悬架，开起来还像传统德系豪华车吗？",
-      "summary": "11月27日，广州车展，奥迪Q9完成中国首秀——奥迪史上第一次把数字“9”用在车型命名上，也是品牌尺寸最大的量产车，车长5309毫米、宽2010毫米、轴距3138毫米。至于“开起来还像不像传统德系豪华......",
-      "source": "Smzdm",
-      "date": "2026-11-28",
-      "url": "https://post.smzdm.com/p/a5r0mlrl/"
+      "id": "https://www.bilibili.com/video/BV1jV1tzTE7U",
+      "title": "【B站】华为乾崑辅助驾驶新品牌星驰，辅助和自动驾驶分班",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-11-30",
+      "url": "https://www.bilibili.com/video/BV1jV1tzTE7U"
     },
     {
-      "id": "https://post.smzdm.com/p/a95kmvko/",
-      "title": "三支飞行表演队同场，本届航展飞行表演怎么看更过瘾",
-      "summary": "12月7日至13日，第十六届中国国际航空航天博览会将在珠海举办，恰逢中国航展创办30周年。蓝天阵容是本届最受关注的部分：中国空军“八一”、俄罗斯“勇士”、阿联酋“骑士”三支飞行表演队将同场炫舞，这是继......",
+      "id": "https://post.smzdm.com/p/a3mr3xe7/",
+      "title": "第三代唐砍掉七座和插混，第一个有压力的是腾势和钛7",
+      "summary": "11月24日，比亚迪在杭州把第三代唐卖了：三款后驱，18.79万到21.99万，顶配加两万上四驱线控选装包，落点23.99万。发布会我看完整场，价格狠不狠还是其次，\"唐\"这个被搅乱了好几年的名字，终于被这一刀说清楚了。这一代唐，做的是减法前几年的唐，DM......",
       "source": "Smzdm",
-      "date": "2026-11-28",
-      "url": "https://post.smzdm.com/p/a95kmvko/"
+      "date": "2026-11-29",
+      "url": "https://post.smzdm.com/p/a3mr3xe7/"
     },
     {
-      "id": "https://post.smzdm.com/p/a03v5oq9/",
-      "title": "歼-35A真机抵珠海、055开放登舰：本届中国航展的“首次”一次看全",
-      "summary": "12月7日至13日，第十六届中国国际航空航天博览会将在珠海举办，今年恰逢中国航展创办30周年。11月28日上午，歼-35A隐身战机转场抵达珠海金湾机场。本届航展把主题写在一个个“首次”上：歼-35A将首次近距离静态展示，运-20B、新一代预警雷达等装备也......",
-      "source": "Smzdm",
-      "date": "2026-11-28",
-      "url": "https://post.smzdm.com/p/a03v5oq9/"
+      "id": "https://www.bjnews.com.cn/detail/1795944095168844.html",
+      "title": "从蒲扇到长矛：各地神话的法宝，为何如此风格迥异？",
+      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
+      "source": "Bjnews",
+      "date": "2026-11-29",
+      "url": "https://www.bjnews.com.cn/detail/1795944095168844.html"
     },
     {
-      "id": "https://post.smzdm.com/p/ak8op7kr/",
-      "title": "第十六届中国航展12月7日珠海开幕：从歼-20A到055登舰，真正的看点在哪里",
-      "summary": "第十六届中国国际航空航天博览会将于12月7日至13日在珠海国际航展中心举办，为期7天，恰逢中国航展创办30周年。10月13日的新闻发布会上，主办方披露了这届的规模：近50个国家和地区的超1100家企业参展，参展装备超3000件，“首展”“首秀”展品约占1......",
-      "source": "Smzdm",
-      "date": "2026-11-28",
-      "url": "https://post.smzdm.com/p/ak8op7kr/"
+      "id": "https://news.smm.cn/news/QZFMZ66DDEBUVTAJWQKYXBMDP3MS6BCOHGAG7IA",
+      "title": "广汽集团冯兴亚：建议加快自动驾驶专项立法进程与L3级有条件自动驾驶上路通行试点",
+      "summary": "围绕推动汽车产业持续向新、向优、向好发展，广汽集团党委书记、董事长冯兴亚在第二十一届中国经济论坛上提出三点行业发展建议。一是推动价格竞争回归价值竞争，以全国统一大市场建设为牵引，整治“内卷式”竞争；二是以场景开放牵引技术成果转化，围绕自动驾驶、智慧能源，建立“场景开放-技术攻关-示范验证-推广应用”的贯通机制，加快自动驾驶专项立法进程与L3级有条件自动驾驶上路通行试点；三是推动中国产品升级为中国体...",
+      "source": "Smm_Cn",
+      "date": "2026-11-29",
+      "url": "https://news.smm.cn/news/QZFMZ66DDEBUVTAJWQKYXBMDP3MS6BCOHGAG7IA"
     },
     {
-      "id": "https://post.smzdm.com/p/awwmgqo2/",
-      "title": "三支飞行表演队同场，航展飞行表演怎么看门道",
-      "summary": "第十六届中国国际航空航天博览会将于12月7日至13日在珠海国际航展中心举办，展览规模再创新高，参展装备超3000件，“首展”“首秀”展品约占10%。公众日为12月11日至13日，门票通过官方指定线上渠道分批发售，现场不设售票窗口。央视网央视新闻蓝天上最大......",
+      "id": "https://post.smzdm.com/p/a82wvxxl/",
+      "title": "小米蔚来都在讲\"世界模型\"，可这东西多半在机房里跑",
+      "summary": "这几天广州车展转一圈，感觉各家发布会不说\"世界模型\"，都不好意思聊辅助驾驶。11月25日蔚来NIO IN发布NWM 3.0，宣布12月起四个平台全量推送；11月27日小米在广州车展宣布HAD HyperOS 1.20开始推送，同一天\"小米技术\"官号正式发......",
       "source": "Smzdm",
-      "date": "2026-11-28",
-      "url": "https://post.smzdm.com/p/awwmgqo2/"
+      "date": "2026-11-29",
+      "url": "https://post.smzdm.com/p/a82wvxxl/"
     },
     {
-      "id": "https://post.smzdm.com/p/apqw7kmw/",
-      "title": "2027款坦克400五个版本怎么选？价差7万配置差在哪",
-      "summary": "2027款坦克400在11月28日的广州车展上市，共推出5款车型，价格带从24.98万铺到31.98万。汽油版24.98万、柴油版26.48万、Hi4-T 28.58万、Hi4-T智享版29.98万、Hi4-Z智享版31.98万，顶格与入门相差整7万元。......",
+      "id": "https://post.smzdm.com/p/ae6o0v9q/",
+      "title": "轻便好装，媲美“小行李箱”：地平线8号轻旅行双肩包出行实测",
+      "summary": "大家好，我是爱折腾的煮鸡蛋。这篇和大家分享下，我为了年底短途出行，新入手的轻旅行双肩包的使用体验。 日常出行：两三天，卡在箱与包之间以前总觉得，出门有个小包随便背背就行，东西多了就带行李箱。然后我被几趟周末短途旅行狠狠教育了一下：● 拖着箱子到站，得先绕......",
       "source": "Smzdm",
-      "date": "2026-11-28",
-      "url": "https://post.smzdm.com/p/apqw7kmw/"
+      "date": "2026-11-29",
+      "url": "https://post.smzdm.com/p/ae6o0v9q/"
     },
     {
-      "id": "https://post.smzdm.com/p/ak8op739/",
-      "title": "多款参展机型陆续抵达珠海：歼-35A真机首次进馆，12月7日开幕的这届航展看点变了",
-      "summary": "11月28日上午，歼-35A转场抵达珠海金湾机场，将在本届航展上首次以真机形式进入展馆静态展出；同日午后，俄军伊尔-76作为本届首架外机落地。运-9、轰-6K、歼-10C、歼-11BS、AG600\"鲲......",
+      "id": "https://post.smzdm.com/p/a3mr302n/",
+      "title": "纯电续航640km！丰田官宣：11月29日新车亮相",
+      "summary": "11月29日消息，丰田旗下雷克萨斯官宣新车已亮相广州车展，其中包括中国首发的雷克萨斯全新TZ。该车是雷克萨斯第一款三排纯电豪华SUV，此前虽然在国外上市了，但这次是首次在国内公开亮相，展台上展示了三排......",
       "source": "Smzdm",
-      "date": "2026-11-28",
-      "url": "https://post.smzdm.com/p/ak8op739/"
+      "date": "2026-11-29",
+      "url": "https://post.smzdm.com/p/a3mr302n/"
     },
     {
-      "id": "https://post.smzdm.com/p/a3mrkwn5/",
-      "title": "2027款坦克400上市权益怎么用？哪些人能拿满5.6万优惠",
-      "summary": "11月28日，27款坦克400在2026广州车展正式上市，这场发布与坦克品牌全球百万用户庆典日同期举行。五个版本指导价24.98万至31.98万元，与上一款持平。知乎知乎微博微博先直接回答这道热榜题的核心：5.6万元上市权益不是统一现金折扣，而是订金膨胀......",
+      "id": "https://post.smzdm.com/p/a03v4q90/",
+      "title": "为了让你踩离合，这台GTI把扭矩收回了40牛·米——高尔夫GTI 1976限量版首发",
+      "summary": "11月27日，大众在埃森改装车展（11月27日至12月6日）发布了高尔夫GTI 1976限量版：为纪念初代GTI诞生50周年，命名直接取自问世年份，全球严格限量1976台，在沃尔夫斯堡生产，计划202......",
       "source": "Smzdm",
-      "date": "2026-11-28",
-      "url": "https://post.smzdm.com/p/a3mrkwn5/"
+      "date": "2026-11-29",
+      "url": "https://post.smzdm.com/p/a03v4q90/"
     },
     {
-      "id": "https://post.smzdm.com/p/am9od9ek/",
-      "title": "等了13年，为了GTA6怒买PS5！5000块和20000块的配置，差在哪？",
-      "summary": "2013年，GTA5发售的时候，我还是个意气风发的年轻人。如今GTA6来了，当年的少年已经到了研究房贷、车贷和腰间盘突出的年纪。 R星这13年憋出来的大招，让不少80后、90后重新燃起了买游戏机的冲动。但问题来了：同样是去罪恶都市当街......",
+      "id": "https://post.smzdm.com/p/aggo04p3/",
+      "title": "最后一台手动GTI，全球只造1976台，值得收藏吗？",
+      "summary": "最后一台手动GTI，全球只造1976台，值得收藏吗？11月27日，大众在德国埃森车展发布了高尔夫GTI 1976：纪念初代GTI诞生50周年，全球限量1976台，2.0T发动机输出325马力，匹配6速手动变速箱——它是当前GTI产品线里唯一还能踩离合的车......",
       "source": "Smzdm",
-      "date": "2026-11-28",
-      "url": "https://post.smzdm.com/p/am9od9ek/"
+      "date": "2026-11-29",
+      "url": "https://post.smzdm.com/p/aggo04p3/"
     },
     {
-      "id": "https://post.smzdm.com/p/a26q2gm2/",
-      "title": "硬派越野装城市NOA，2027款坦克400的AI能用来干嘛",
-      "summary": "11月28日的广州车展上，长城坦克把2027款坦克400正式上市，五个版本覆盖汽油、柴油、Hi4-T与Hi4-Z四条动力路线，售价24.98万至31.98万元。这场发布会最被热议的升级不是动力，而是智驾：长城的VLA Plus辅助驾驶大模型，第一次量产装......",
+      "id": "https://post.smzdm.com/p/al342xr8/",
+      "title": "2026年底买电车，15万预算究竟能买到什么？国产新能源杀疯了！",
+      "summary": "2026年3月份，我花了9.7万元置换了一台比亚迪海豹06 EV，470公里续航入门版。当时觉得自己捡了个大便宜：十万元左右买一台中型纯电轿车，有颜值、有空间，还能躺在车里吹空调。 结果到了年底，再......",
       "source": "Smzdm",
-      "date": "2026-11-28",
-      "url": "https://post.smzdm.com/p/a26q2gm2/"
+      "date": "2026-11-29",
+      "url": "https://post.smzdm.com/p/al342xr8/"
     },
     {
-      "id": "https://post.smzdm.com/p/awwd82l2/",
-      "title": "重回罪恶都市，唯有GTA6才能释放人性最真实的一面！",
-      "summary": "现实中，你要还房贷、打卡上班、揣摩领导的心思，连开车压个实线都要心疼半天。但在GTA的世界里，规则突然变成了一种可选配置。为什么全世界有那么多玩家对GTA6念念不忘？因为其他游戏在教你如何成为英雄，而GTA却在问你：如果没有现实的束缚，你究竟想成为怎样的......",
+      "id": "https://post.smzdm.com/p/ak8oex8k/",
+      "title": "星越L PLUS用HEV混动，不充电能做到多低油耗",
+      "summary": "吉利星越L PLUS把\"不充电的混动\"推到了台前。官方宣传的\"4L级\"油耗确有依据，媒体实测已经摸到了4字头。而这台近5米的中大型SUV，工信部口径的WLTC综合油耗为5.47L/100km，加92号汽油。但同一台车，也有试驾者在高速段反复地板油、顶着限......",
       "source": "Smzdm",
-      "date": "2026-11-28",
-      "url": "https://post.smzdm.com/p/awwd82l2/"
+      "date": "2026-11-29",
+      "url": "https://post.smzdm.com/p/ak8oex8k/"
     },
     {
-      "id": "https://post.smzdm.com/p/aggon253/",
-      "title": "2027款坦克400卷AI：硬派越野首次装上智驾大模型，完整体验要29.98万起",
-      "summary": "2026年11月28日，广州车展上，长城坦克把2027款坦克400正式上市：五款车型售价24.98万到31.98万元，覆盖汽油、柴油、Hi4-T与Hi4-Z四套动力，价格与上一款持平，上市权益至高5.6万。这次改款最大的变化不在外壳，而在AI：按官方口径......",
+      "id": "https://www.bjnews.com.cn/detail/1795960890169427.html",
+      "title": "“百姓体”指南一看就懂，民众办事更容易 | 新京报社论",
+      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
+      "source": "Bjnews",
+      "date": "2026-11-29",
+      "url": "https://www.bjnews.com.cn/detail/1795960890169427.html"
+    },
+    {
+      "id": "https://post.smzdm.com/p/ak8oemm4/",
+      "title": "车企吹上天的智驾，谁来告诉你“不行”？",
+      "summary": "现在的车市发布会，一家比一家燃：“全国都能开”、“零接管”、“L3级架构”、“代客泊车天花板”……车企拿着大喇叭，疯狂秀肌肉：“你看我多能干！”但在狂热的营销背后，谁来告诉用户：这玩意儿到底什么时候会“掉链子”？什么时候会要命？今天咱们就用四个最具代表性......",
       "source": "Smzdm",
-      "date": "2026-11-28",
-      "url": "https://post.smzdm.com/p/aggon253/"
+      "date": "2026-11-29",
+      "url": "https://post.smzdm.com/p/ak8oemm4/"
+    },
+    {
+      "id": "https://post.smzdm.com/p/a70gwdqd/",
+      "title": "驾照过期一年半还上路 算无证驾驶吗！法院判了",
+      "summary": "快科技11月29日消息，据报道，近日，陕西西咸新区法院审理了一起案件。事情发生在2025年10月，西安的小李驾驶汽车时与另一辆车发生碰撞。交警认定，小李承担事故次要责任。然而，在检查驾驶证时，交警发现......",
+      "source": "Smzdm",
+      "date": "2026-11-29",
+      "url": "https://post.smzdm.com/p/a70gwdqd/"
+    },
+    {
+      "id": "https://post.smzdm.com/p/aggo0d3w/",
+      "title": "宝马拒绝CarPlay Ultra：“数据安全”是理由还是说辞？",
+      "summary": "宝马再次把苹果挡在了车门外。据澳大利亚媒体CarSales在11月14日刊出的采访，宝马新世代车型数字技术负责人克劳迪娅·迈尔（Claudia Maier）在新3系与i3全球发布活动期间表示，宝马已正......",
+      "source": "Smzdm",
+      "date": "2026-11-29",
+      "url": "https://post.smzdm.com/p/aggo0d3w/"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/sh/2026/11-29/10739663.shtml",
+      "title": "中缅边境云南西双版纳：一位民警的三十年坚守",
+      "summary": "NewsData报道",
+      "source": "Chinanews",
+      "date": "2026-11-29",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739663.shtml"
+    },
+    {
+      "id": "http://www.199it.com/archives/1866506.html",
+      "title": "法国：免驾照微型车注册量从2019年约1.3万辆增至2025年约2.5万辆",
+      "summary": "法国分析师尼沃向BBC表示，雪铁龙Ami推动免驾照微型车增长。法国注册量从2019年约1.3万辆增至2025年约2.5万辆，欧洲销量五年从3万辆增至6万辆；青少年占四分之一，2026年迄今电动车占比超67%。欧盟新规与法国取消补贴影响市场。...",
+      "source": "A199It",
+      "date": "2026-11-29",
+      "url": "http://www.199it.com/archives/1866506.html"
+    },
+    {
+      "id": "https://www.ithome.com/1/034/214.htm",
+      "title": "长城 H6L 混动版、插混版发布：手车互联全覆盖，10.59 万元起",
+      "summary": "IT之家 11 月 29 日消息，11 月 27 日，长城 H6L 混动版、插混版在 2026 广州车展上市，共推出四款配置，限时换新价 10.59 万元起。 IT之家附价格如下： 混动版 Hi2 电混 Max 版：11.99 万元，限时换新价 10.59 万元； 混动版 Hi2 电混 Ultra 版：13.39 万元，限时换新价 11.99 万元； 插混版 Hi4 210 Air 版：13.59...",
+      "source": "Ithome",
+      "date": "2026-11-29",
+      "url": "https://www.ithome.com/1/034/214.htm"
+    },
+    {
+      "id": "https://www.ithome.com/1/034/213.htm",
+      "title": "深蓝汽车邓承浩谈华为乾崑智驾和星驰辅助驾驶差异：定位略有不同，但资源共享、流程质量同标",
+      "summary": "IT之家 11 月 29 日消息，在 11 月 26 日晚的 2026 华为乾崑生态大会上，华为智能汽车解决方案 BU CEO 靳玉志正式发布了华为星驰辅助驾驶系统。 IT之家注意到，深蓝汽车董事长邓承浩在 27 日发布视频，就乾崑和星驰的区别、AI 激光版老车主后续安排等问题进行了解答。 邓承浩表示，乾崑是面向自动驾驶的解决方案，星驰则是专注辅助驾驶的解决方案，两者定位略有不同，但资源共享、流程...",
+      "source": "Ithome",
+      "date": "2026-11-29",
+      "url": "https://www.ithome.com/1/034/213.htm"
+    },
+    {
+      "id": "https://post.smzdm.com/p/ad7o3d4k/",
+      "title": "13.69万起！长城全新猛龙、猛龙HEV上市，可选城区辅助驾驶！",
+      "summary": "长城在今年的广州车展上推出了全新的猛龙、猛龙HEV（2027款），该车型分为四个版本，限时换新价分别如下。2.0T 4WD Pro——13.69万元；2.0T 4WD Ultra——14.69万元；H......",
+      "source": "Smzdm",
+      "date": "2026-11-29",
+      "url": "https://post.smzdm.com/p/ad7o3d4k/"
     },
     {
       "id": "https://www.theverge.com/transportation/1042151/waymo-highway-ban-ai-safety-recalls",
@@ -190,38 +260,6 @@
       "source": "The Tribune",
       "date": "2026-11-20",
       "url": "https://www.tribuneindia.com/news/business/beyond-a-media-tour-vinfasts-v-creator-all-star-summit-2026-brings-global-technology-leaders-together-to-debate-the-future-of-mobility/"
-    },
-    {
-      "id": "https://www.aninews.in/news/business/beyond-a-media-tour-vinfasts-v-creator-all-star-summit-2026-brings-global-technology-leaders-together-to-debate-the-future-of-mobility20261120102124/",
-      "title": "Beyond a Media Tour: VinFast's V-Creator All Star Summit 2026 Brings Global Technology Leaders Together to Debate the Future of Mobility",
-      "summary": "Nha Trang [Vietnam], November 20: As the global automotive industry confronts one of its most consequential technological transitions, the debate is shifting beyond electrification. Artificial intelli...",
-      "source": "ANI (Asian News International)",
-      "date": "2026-11-20",
-      "url": "https://www.aninews.in/news/business/beyond-a-media-tour-vinfasts-v-creator-all-star-summit-2026-brings-global-technology-leaders-together-to-debate-the-future-of-mobility20261120102124/"
-    },
-    {
-      "id": "https://www.theguardian.com/technology/2026/nov/18/waymo-pulls-driverless-taxis-us-freeways",
-      "title": "Waymo pulls driverless taxis from freeways across the US after California ban",
-      "summary": "The autonomous driving company suspended driverless taxi rides on US highways days after California banned the vehicles on its own freeways...",
-      "source": "The Guardian",
-      "date": "2026-11-18",
-      "url": "https://www.theguardian.com/technology/2026/nov/18/waymo-pulls-driverless-taxis-us-freeways"
-    },
-    {
-      "id": "https://www.firstpost.com/tech/waymo-suspends-freeway-rides-across-us-after-california-imposes-safety-restrictions-14060986.html",
-      "title": "Waymo suspends freeway rides across US after California imposes safety restrictions",
-      "summary": "Waymo has temporarily withdrawn its robotaxis from freeways across all 15 US markets after California regulators barred the Alphabet-owned company from operating on state highways. The decision follow...",
-      "source": "Firstpost",
-      "date": "2026-11-18",
-      "url": "https://www.firstpost.com/tech/waymo-suspends-freeway-rides-across-us-after-california-imposes-safety-restrictions-14060986.html"
-    },
-    {
-      "id": "https://www.marketscreener.com/news/uber-momenta-start-free-trials-for-robotaxi-services-in-munich-ce785eddd98bf62c",
-      "title": "Uber, Momenta Start Free Trials for Robotaxi Services in Munich",
-      "summary": "By Jiahui Huang Ride-hailing company Uber Technologies and Chinese autonomous-driving company Momenta have begun trial operations for robotaxi services in Munich, bringing the companies closer to......",
-      "source": "MarketScreener",
-      "date": "2026-11-18",
-      "url": "https://www.marketscreener.com/news/uber-momenta-start-free-trials-for-robotaxi-services-in-munich-ce785eddd98bf62c"
     }
   ]
 }
