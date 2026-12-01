@@ -1,14 +1,16 @@
 {
-  "lastUpdated": "2026-11-30 07:44:12",
-  "totalCount": 34,
+  "lastUpdated": "2026-12-01 15:36:56",
+  "totalCount": 31,
   "sources": {
+    "Orientaldaily": 1,
+    "News_Baidu": 7,
+    "21Jingji": 2,
+    "Fx168News": 2,
+    "Chinanews": 3,
+    "Ign_Cn": 1,
     "Bilibili": 5,
-    "Smzdm": 12,
-    "Bjnews": 2,
-    "Smm_Cn": 1,
-    "Chinanews": 1,
-    "A199It": 1,
-    "Ithome": 2,
+    "Times of India": 1,
+    "The Dallas Morning News": 1,
     "The Verge": 1,
     "NDTV Profit": 1,
     "The Manila Times": 1,
@@ -16,202 +18,192 @@
     "EUROPE SAYS": 1,
     "The Tribune": 1,
     "ANI (Asian News International)": 1,
-    "The Guardian": 1,
-    "Firstpost": 1,
-    "MarketScreener": 1
+    "The Guardian": 1
   },
   "news": [
     {
-      "id": "https://www.bilibili.com/video/BV1Q2hw6qEPy",
-      "title": "【B站】用特斯拉满血FSD连续自动驾驶24小时会发生什么？",
-      "summary": "B站视频",
-      "source": "Bilibili",
-      "date": "2026-11-30",
-      "url": "https://www.bilibili.com/video/BV1Q2hw6qEPy"
+      "id": "https://www.orientaldaily.com.my/news/society/2026/12/01/867060",
+      "title": "雨天树倒砸2车 一人受困获救",
+      "summary": "（马六甲1日讯）马六甲昨日清晨发生路旁大树倒下，砸中2辆轿车，其中一人受困车内，最终成功获救，被送往医院接受治疗。上述事件是于昨日清晨约6时30分，在牙邦路转入蒂亚拉野新路口处发生。甲州中央警区主任哈林说，警方透过999紧急热线接获投报，指上述路段有2辆轿车遭到倒下来的树枝砸中。“ 被砸中的轿车分别是一辆第二国产车Bezza和一辆马自达（Mazda）轿车，其中马自达轿车正从野新方向驶往爱极乐方向。...",
+      "source": "Orientaldaily",
+      "date": "2026-12-01",
+      "url": "https://www.orientaldaily.com.my/news/society/2026/12/01/867060"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1oW11zpESw",
-      "title": "【B站】华为乾崑赋能！全系搭载面向L3级自动驾驶架构，启境 GX7&amp; 启境GT7到底有多夯？",
-      "summary": "华为乾崑赋能！全系搭载面向L3级自动驾驶架构，启境 GX7&amp; 启境GT7到底有多夯？#启境GX7 #启境GT7 #启境搭载ADS5到底有多夯 #启境汽车亮相2026广州车展 #华为乾崑生态共赴热爱 #买车先看L3架构...",
-      "source": "Bilibili",
-      "date": "2026-11-30",
-      "url": "https://www.bilibili.com/video/BV1oW11zpESw"
+      "id": "http://baijiahao.baidu.com/s?id=1883338946950163506",
+      "title": "「班组现场」“高空舞者”的蜕变",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-01",
+      "url": "http://baijiahao.baidu.com/s?id=1883338946950163506"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261201/herald/d76517868e9cb2811ba56e8723c495ac.html",
+      "title": "启境双车亮相广州车展 黄景瑜试过都说好",
+      "summary": "NewsData报道",
+      "source": "21Jingji",
+      "date": "2026-12-01",
+      "url": "https://www.21jingji.com/article/20261201/herald/d76517868e9cb2811ba56e8723c495ac.html"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261201/herald/3ed6f0478e57a99c081005d3de94d845.html",
+      "title": "在广州，看见产业的韧性，看见创新的力量，看见企业的活力！",
+      "summary": "NewsData报道",
+      "source": "21Jingji",
+      "date": "2026-12-01",
+      "url": "https://www.21jingji.com/article/20261201/herald/3ed6f0478e57a99c081005d3de94d845.html"
+    },
+    {
+      "id": "https://www.fx168news.com/article/1121188",
+      "title": "特斯拉与SpaceX合并将如何定价？分析师预计报价或达每股500美元-FX168",
+      "summary": "TradingKey - 特斯拉（TSLA）与SpaceX（SPCX）的潜在合并谈判据称取得进展，两家公司各自成立的特别委员会正就全股票交易的换股比例展开磋商。消息推动特斯拉周一收涨3.43%，SpaceX上涨3.24%。 这笔潜在交易的关键在于SpaceX需要以什么价格换取特斯拉股东的支持。市场消息显示，特斯拉投资者可能要求约20%的收购溢价。以特斯拉上周五约400美元的收盘价计算，对应报价约为...",
+      "source": "Fx168News",
+      "date": "2026-12-01",
+      "url": "https://www.fx168news.com/article/1121188"
+    },
+    {
+      "id": "https://www.fx168news.com/article/1121181",
+      "title": "欧洲首例！新石器拿下比利时公开道路牌照，于“欧洲心脏”树立全球无人物流新标杆-FX168",
+      "summary": "近日，新石器正式获得由比利时联邦、布鲁塞尔首都大区及布鲁塞尔市三级政府联合颁发的无人配送公开道路牌照，凭借该牌照，新石器成为欧洲首个获准在首都核心区城市路网开展常态化运营的 RoboVan 企业。新石器还同步启动城市智慧物流项目 —— AutoLog（Autonomous Logisti...",
+      "source": "Fx168News",
+      "date": "2026-12-01",
+      "url": "https://www.fx168news.com/article/1121181"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883338476624159455",
+      "title": "中国经济看“新”丨从“能跑”到“好用”，无人驾驶加..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-01",
+      "url": "http://baijiahao.baidu.com/s?id=1883338476624159455"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883339844765727937",
+      "title": "2026十大魅力司机｜杨增海：从事危化品运输14年..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-01",
+      "url": "http://baijiahao.baidu.com/s?id=1883339844765727937"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883338829109536828",
+      "title": "华脑安全完成近亿元天使轮融资，道彤投资布局工业脑机..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-01",
+      "url": "http://baijiahao.baidu.com/s?id=1883338829109536828"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-01/10740460.shtml",
+      "title": "从单车比拼到体系协同 我国新能源汽车产业加速提质升级",
+      "summary": "2026广州国际车展正在举行。往年车展，车企比的是续航里程、参数配置和价格。今年，展台上最显眼的位置换成了电池安全、充电速度和售后保障。从单车比拼到体系协同，我国新能源汽车产业正在加速提质升级。...",
+      "source": "Chinanews",
+      "date": "2026-12-01",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740460.shtml"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883337942959347085",
+      "title": "上海49路试点无障碍候车区 补齐轮椅乘客“最后一米..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-01",
+      "url": "http://baijiahao.baidu.com/s?id=1883337942959347085"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/fz/2026/12-01/10740455.shtml",
+      "title": "初中生搭乘同学电动车发生交通事故 法院这样判",
+      "summary": "孩子多大能骑电动自行车上路？道路交通安全法实施条例中规定：骑电动自行车、残疾人机动轮椅车须满16周岁。但是生活中，未达法定骑行年龄孩子骑车的情形屡见不鲜。...",
+      "source": "Chinanews",
+      "date": "2026-12-01",
+      "url": "https://www.chinanews.com.cn/fz/2026/12-01/10740455.shtml"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1882455273129976929",
+      "title": "AI能为长寿买单吗？",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-01",
+      "url": "http://baijiahao.baidu.com/s?id=1882455273129976929"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883336993091889649",
+      "title": "会“体检”、能“自愈”、可融冰——硬核技术铺就出行..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-01",
+      "url": "http://baijiahao.baidu.com/s?id=1883336993091889649"
+    },
+    {
+      "id": "https://www.ign.com.cn/grand-theft-auto-6/64370/gta-6-zhong-bu-tong-tian-qi-xiao-guo-hui-gai-bian-jia-shi-fei-xing-qi-de-nan-du",
+      "title": "《GTA 6》中不同天气效果会改变驾驶飞行器的难度",
+      "summary": "NewsData报道",
+      "source": "Ign_Cn",
+      "date": "2026-12-01",
+      "url": "https://www.ign.com.cn/grand-theft-auto-6/64370/gta-6-zhong-bu-tong-tian-qi-xiao-guo-hui-gai-bian-jia-shi-fei-xing-qi-de-nan-du"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/sh/2026/12-01/10740416.shtml",
+      "title": "浙江杭州：守护“一老一小”，让健康公共服务“更有感”",
+      "summary": "中新网杭州12月1日电(张煜欢)30日，高水平推进杭州卫生健康公共服务新闻发布会在杭州举行。会上透露，当地以守护“一老一小”为核心抓手，夯实基层医疗底座，叠加数智与中医药服务优势，同时出台新版普惠托育管理办法，推动优质健康资源下沉基层，让健康杭州建设成果更加公平可及。...",
+      "source": "Chinanews",
+      "date": "2026-12-01",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740416.shtml"
     },
     {
       "id": "https://www.bilibili.com/video/BV13osx64EhN",
       "title": "【B站】【GTA6】自动驾驶开启方法",
       "summary": "B站视频",
       "source": "Bilibili",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "url": "https://www.bilibili.com/video/BV13osx64EhN"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1m81jzdEoZ",
-      "title": "【B站】人工智能通识 3.2｜智慧交通导入：车内自动驾驶观察",
-      "summary": "哔哩哔哩「POV-摄影」（原片保留来源水印）\n人工智能通识 3.2 课堂导入。观察车内驾驶画面，区分驾驶辅助能识别什么、驾驶人还要留意什么。原片来源：哔哩哔哩 POV-摄影。...",
-      "source": "Bilibili",
-      "date": "2026-11-30",
-      "url": "https://www.bilibili.com/video/BV1m81jzdEoZ"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV1jV1tzTE7U",
-      "title": "【B站】华为乾崑辅助驾驶新品牌星驰，辅助和自动驾驶分班",
+      "id": "https://www.bilibili.com/video/BV1PR1iz3EjJ",
+      "title": "【B站】辅助驾驶≠自动驾驶。“躺平式”开车要不得！支持南宁交警",
       "summary": "B站视频",
       "source": "Bilibili",
+      "date": "2026-12-01",
+      "url": "https://www.bilibili.com/video/BV1PR1iz3EjJ"
+    },
+    {
+      "id": "https://www.bilibili.com/video/BV1uz1ezCEwd",
+      "title": "【B站】不用司机开车？2元就能坐L4自动驾驶巴士，B1、383线先试，来打卡吧！",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-12-01",
+      "url": "https://www.bilibili.com/video/BV1uz1ezCEwd"
+    },
+    {
+      "id": "https://www.bilibili.com/video/BV1Q2hw6qEPy",
+      "title": "【B站】用特斯拉满血FSD连续自动驾驶24小时会发生什么？",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-12-01",
+      "url": "https://www.bilibili.com/video/BV1Q2hw6qEPy"
+    },
+    {
+      "id": "https://www.bilibili.com/video/BV1drK6zMEu9",
+      "title": "【B站】死亡搁浅2 如和开启自动驾驶",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-12-01",
+      "url": "https://www.bilibili.com/video/BV1drK6zMEu9"
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/city/allahabad/mnnit-technocrats-build-self-driving-six-seater-for-campus/articleshow/136300481.cms",
+      "title": "MNNIT technocrats build self-driving six-seater for campus",
+      "summary": "MNNIT students develop CART-95, a six-seater autonomous campus vehicle using LiDAR, precision GPS and AI, showcased at Global Alumni Convention 2026....",
+      "source": "Times of India",
       "date": "2026-11-30",
-      "url": "https://www.bilibili.com/video/BV1jV1tzTE7U"
+      "url": "https://timesofindia.indiatimes.com/city/allahabad/mnnit-technocrats-build-self-driving-six-seater-for-campus/articleshow/136300481.cms"
     },
     {
-      "id": "https://post.smzdm.com/p/a3mr3xe7/",
-      "title": "第三代唐砍掉七座和插混，第一个有压力的是腾势和钛7",
-      "summary": "11月24日，比亚迪在杭州把第三代唐卖了：三款后驱，18.79万到21.99万，顶配加两万上四驱线控选装包，落点23.99万。发布会我看完整场，价格狠不狠还是其次，\"唐\"这个被搅乱了好几年的名字，终于被这一刀说清楚了。这一代唐，做的是减法前几年的唐，DM......",
-      "source": "Smzdm",
-      "date": "2026-11-29",
-      "url": "https://post.smzdm.com/p/a3mr3xe7/"
-    },
-    {
-      "id": "https://www.bjnews.com.cn/detail/1795944095168844.html",
-      "title": "从蒲扇到长矛：各地神话的法宝，为何如此风格迥异？",
-      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
-      "source": "Bjnews",
-      "date": "2026-11-29",
-      "url": "https://www.bjnews.com.cn/detail/1795944095168844.html"
-    },
-    {
-      "id": "https://news.smm.cn/news/QZFMZ66DDEBUVTAJWQKYXBMDP3MS6BCOHGAG7IA",
-      "title": "广汽集团冯兴亚：建议加快自动驾驶专项立法进程与L3级有条件自动驾驶上路通行试点",
-      "summary": "围绕推动汽车产业持续向新、向优、向好发展，广汽集团党委书记、董事长冯兴亚在第二十一届中国经济论坛上提出三点行业发展建议。一是推动价格竞争回归价值竞争，以全国统一大市场建设为牵引，整治“内卷式”竞争；二是以场景开放牵引技术成果转化，围绕自动驾驶、智慧能源，建立“场景开放-技术攻关-示范验证-推广应用”的贯通机制，加快自动驾驶专项立法进程与L3级有条件自动驾驶上路通行试点；三是推动中国产品升级为中国体...",
-      "source": "Smm_Cn",
-      "date": "2026-11-29",
-      "url": "https://news.smm.cn/news/QZFMZ66DDEBUVTAJWQKYXBMDP3MS6BCOHGAG7IA"
-    },
-    {
-      "id": "https://post.smzdm.com/p/a82wvxxl/",
-      "title": "小米蔚来都在讲\"世界模型\"，可这东西多半在机房里跑",
-      "summary": "这几天广州车展转一圈，感觉各家发布会不说\"世界模型\"，都不好意思聊辅助驾驶。11月25日蔚来NIO IN发布NWM 3.0，宣布12月起四个平台全量推送；11月27日小米在广州车展宣布HAD HyperOS 1.20开始推送，同一天\"小米技术\"官号正式发......",
-      "source": "Smzdm",
-      "date": "2026-11-29",
-      "url": "https://post.smzdm.com/p/a82wvxxl/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/ae6o0v9q/",
-      "title": "轻便好装，媲美“小行李箱”：地平线8号轻旅行双肩包出行实测",
-      "summary": "大家好，我是爱折腾的煮鸡蛋。这篇和大家分享下，我为了年底短途出行，新入手的轻旅行双肩包的使用体验。 日常出行：两三天，卡在箱与包之间以前总觉得，出门有个小包随便背背就行，东西多了就带行李箱。然后我被几趟周末短途旅行狠狠教育了一下：● 拖着箱子到站，得先绕......",
-      "source": "Smzdm",
-      "date": "2026-11-29",
-      "url": "https://post.smzdm.com/p/ae6o0v9q/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/a3mr302n/",
-      "title": "纯电续航640km！丰田官宣：11月29日新车亮相",
-      "summary": "11月29日消息，丰田旗下雷克萨斯官宣新车已亮相广州车展，其中包括中国首发的雷克萨斯全新TZ。该车是雷克萨斯第一款三排纯电豪华SUV，此前虽然在国外上市了，但这次是首次在国内公开亮相，展台上展示了三排......",
-      "source": "Smzdm",
-      "date": "2026-11-29",
-      "url": "https://post.smzdm.com/p/a3mr302n/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/a03v4q90/",
-      "title": "为了让你踩离合，这台GTI把扭矩收回了40牛·米——高尔夫GTI 1976限量版首发",
-      "summary": "11月27日，大众在埃森改装车展（11月27日至12月6日）发布了高尔夫GTI 1976限量版：为纪念初代GTI诞生50周年，命名直接取自问世年份，全球严格限量1976台，在沃尔夫斯堡生产，计划202......",
-      "source": "Smzdm",
-      "date": "2026-11-29",
-      "url": "https://post.smzdm.com/p/a03v4q90/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/aggo04p3/",
-      "title": "最后一台手动GTI，全球只造1976台，值得收藏吗？",
-      "summary": "最后一台手动GTI，全球只造1976台，值得收藏吗？11月27日，大众在德国埃森车展发布了高尔夫GTI 1976：纪念初代GTI诞生50周年，全球限量1976台，2.0T发动机输出325马力，匹配6速手动变速箱——它是当前GTI产品线里唯一还能踩离合的车......",
-      "source": "Smzdm",
-      "date": "2026-11-29",
-      "url": "https://post.smzdm.com/p/aggo04p3/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/al342xr8/",
-      "title": "2026年底买电车，15万预算究竟能买到什么？国产新能源杀疯了！",
-      "summary": "2026年3月份，我花了9.7万元置换了一台比亚迪海豹06 EV，470公里续航入门版。当时觉得自己捡了个大便宜：十万元左右买一台中型纯电轿车，有颜值、有空间，还能躺在车里吹空调。 结果到了年底，再......",
-      "source": "Smzdm",
-      "date": "2026-11-29",
-      "url": "https://post.smzdm.com/p/al342xr8/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/ak8oex8k/",
-      "title": "星越L PLUS用HEV混动，不充电能做到多低油耗",
-      "summary": "吉利星越L PLUS把\"不充电的混动\"推到了台前。官方宣传的\"4L级\"油耗确有依据，媒体实测已经摸到了4字头。而这台近5米的中大型SUV，工信部口径的WLTC综合油耗为5.47L/100km，加92号汽油。但同一台车，也有试驾者在高速段反复地板油、顶着限......",
-      "source": "Smzdm",
-      "date": "2026-11-29",
-      "url": "https://post.smzdm.com/p/ak8oex8k/"
-    },
-    {
-      "id": "https://www.bjnews.com.cn/detail/1795960890169427.html",
-      "title": "“百姓体”指南一看就懂，民众办事更容易 | 新京报社论",
-      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
-      "source": "Bjnews",
-      "date": "2026-11-29",
-      "url": "https://www.bjnews.com.cn/detail/1795960890169427.html"
-    },
-    {
-      "id": "https://post.smzdm.com/p/ak8oemm4/",
-      "title": "车企吹上天的智驾，谁来告诉你“不行”？",
-      "summary": "现在的车市发布会，一家比一家燃：“全国都能开”、“零接管”、“L3级架构”、“代客泊车天花板”……车企拿着大喇叭，疯狂秀肌肉：“你看我多能干！”但在狂热的营销背后，谁来告诉用户：这玩意儿到底什么时候会“掉链子”？什么时候会要命？今天咱们就用四个最具代表性......",
-      "source": "Smzdm",
-      "date": "2026-11-29",
-      "url": "https://post.smzdm.com/p/ak8oemm4/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/a70gwdqd/",
-      "title": "驾照过期一年半还上路 算无证驾驶吗！法院判了",
-      "summary": "快科技11月29日消息，据报道，近日，陕西西咸新区法院审理了一起案件。事情发生在2025年10月，西安的小李驾驶汽车时与另一辆车发生碰撞。交警认定，小李承担事故次要责任。然而，在检查驾驶证时，交警发现......",
-      "source": "Smzdm",
-      "date": "2026-11-29",
-      "url": "https://post.smzdm.com/p/a70gwdqd/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/aggo0d3w/",
-      "title": "宝马拒绝CarPlay Ultra：“数据安全”是理由还是说辞？",
-      "summary": "宝马再次把苹果挡在了车门外。据澳大利亚媒体CarSales在11月14日刊出的采访，宝马新世代车型数字技术负责人克劳迪娅·迈尔（Claudia Maier）在新3系与i3全球发布活动期间表示，宝马已正......",
-      "source": "Smzdm",
-      "date": "2026-11-29",
-      "url": "https://post.smzdm.com/p/aggo0d3w/"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/sh/2026/11-29/10739663.shtml",
-      "title": "中缅边境云南西双版纳：一位民警的三十年坚守",
-      "summary": "NewsData报道",
-      "source": "Chinanews",
-      "date": "2026-11-29",
-      "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739663.shtml"
-    },
-    {
-      "id": "http://www.199it.com/archives/1866506.html",
-      "title": "法国：免驾照微型车注册量从2019年约1.3万辆增至2025年约2.5万辆",
-      "summary": "法国分析师尼沃向BBC表示，雪铁龙Ami推动免驾照微型车增长。法国注册量从2019年约1.3万辆增至2025年约2.5万辆，欧洲销量五年从3万辆增至6万辆；青少年占四分之一，2026年迄今电动车占比超67%。欧盟新规与法国取消补贴影响市场。...",
-      "source": "A199It",
-      "date": "2026-11-29",
-      "url": "http://www.199it.com/archives/1866506.html"
-    },
-    {
-      "id": "https://www.ithome.com/1/034/214.htm",
-      "title": "长城 H6L 混动版、插混版发布：手车互联全覆盖，10.59 万元起",
-      "summary": "IT之家 11 月 29 日消息，11 月 27 日，长城 H6L 混动版、插混版在 2026 广州车展上市，共推出四款配置，限时换新价 10.59 万元起。 IT之家附价格如下： 混动版 Hi2 电混 Max 版：11.99 万元，限时换新价 10.59 万元； 混动版 Hi2 电混 Ultra 版：13.39 万元，限时换新价 11.99 万元； 插混版 Hi4 210 Air 版：13.59...",
-      "source": "Ithome",
-      "date": "2026-11-29",
-      "url": "https://www.ithome.com/1/034/214.htm"
-    },
-    {
-      "id": "https://www.ithome.com/1/034/213.htm",
-      "title": "深蓝汽车邓承浩谈华为乾崑智驾和星驰辅助驾驶差异：定位略有不同，但资源共享、流程质量同标",
-      "summary": "IT之家 11 月 29 日消息，在 11 月 26 日晚的 2026 华为乾崑生态大会上，华为智能汽车解决方案 BU CEO 靳玉志正式发布了华为星驰辅助驾驶系统。 IT之家注意到，深蓝汽车董事长邓承浩在 27 日发布视频，就乾崑和星驰的区别、AI 激光版老车主后续安排等问题进行了解答。 邓承浩表示，乾崑是面向自动驾驶的解决方案，星驰则是专注辅助驾驶的解决方案，两者定位略有不同，但资源共享、流程...",
-      "source": "Ithome",
-      "date": "2026-11-29",
-      "url": "https://www.ithome.com/1/034/213.htm"
-    },
-    {
-      "id": "https://post.smzdm.com/p/ad7o3d4k/",
-      "title": "13.69万起！长城全新猛龙、猛龙HEV上市，可选城区辅助驾驶！",
-      "summary": "长城在今年的广州车展上推出了全新的猛龙、猛龙HEV（2027款），该车型分为四个版本，限时换新价分别如下。2.0T 4WD Pro——13.69万元；2.0T 4WD Ultra——14.69万元；H......",
-      "source": "Smzdm",
-      "date": "2026-11-29",
-      "url": "https://post.smzdm.com/p/ad7o3d4k/"
+      "id": "https://www.dallasnews.com/news/public-safety/article/dallas-autonomous-vehicles-22527346.php",
+      "title": "driving cars filling Dallas streets",
+      "summary": "Dallas has six autonomous vehicle companies operating or testing in the city, records show, with more services and vehicles on the way....",
+      "source": "The Dallas Morning News",
+      "date": "2026-11-30",
+      "url": "https://www.dallasnews.com/news/public-safety/article/dallas-autonomous-vehicles-22527346.php"
     },
     {
       "id": "https://www.theverge.com/transportation/1042151/waymo-highway-ban-ai-safety-recalls",
@@ -260,6 +252,14 @@
       "source": "The Tribune",
       "date": "2026-11-20",
       "url": "https://www.tribuneindia.com/news/business/beyond-a-media-tour-vinfasts-v-creator-all-star-summit-2026-brings-global-technology-leaders-together-to-debate-the-future-of-mobility/"
+    },
+    {
+      "id": "https://www.aninews.in/news/business/beyond-a-media-tour-vinfasts-v-creator-all-star-summit-2026-brings-global-technology-leaders-together-to-debate-the-future-of-mobility20261120102124/",
+      "title": "Beyond a Media Tour: VinFast's V-Creator All Star Summit 2026 Brings Global Technology Leaders Together to Debate the Future of Mobility",
+      "summary": "Nha Trang [Vietnam], November 20: As the global automotive industry confronts one of its most consequential technological transitions, the debate is shifting beyond electrification. Artificial intelli...",
+      "source": "ANI (Asian News International)",
+      "date": "2026-11-20",
+      "url": "https://www.aninews.in/news/business/beyond-a-media-tour-vinfasts-v-creator-all-star-summit-2026-brings-global-technology-leaders-together-to-debate-the-future-of-mobility20261120102124/"
     }
   ]
 }
