@@ -1,160 +1,177 @@
 {
-  "lastUpdated": "2026-12-01 15:36:56",
-  "totalCount": 31,
+  "lastUpdated": "2026-12-02 21:12:37",
+  "totalCount": 30,
   "sources": {
-    "Orientaldaily": 1,
-    "News_Baidu": 7,
+    "Investing_Cn": 1,
+    "Smzdm": 2,
     "21Jingji": 2,
-    "Fx168News": 2,
-    "Chinanews": 3,
-    "Ign_Cn": 1,
+    "News_Baidu": 4,
+    "Nbd_Cn": 1,
+    "Iimedia_Cn": 1,
+    "Chinanews": 2,
+    "Cri_Cn": 1,
+    "Ithome": 1,
+    "TechRadar": 1,
     "Bilibili": 5,
+    "The Verge": 2,
+    "The Manila Times": 2,
+    "CNBC": 1,
     "Times of India": 1,
     "The Dallas Morning News": 1,
-    "The Verge": 1,
     "NDTV Profit": 1,
-    "The Manila Times": 1,
-    "TechStartups.com": 1,
-    "EUROPE SAYS": 1,
-    "The Tribune": 1,
-    "ANI (Asian News International)": 1,
-    "The Guardian": 1
+    "TechStartups.com": 1
   },
   "news": [
     {
-      "id": "https://www.orientaldaily.com.my/news/society/2026/12/01/867060",
-      "title": "雨天树倒砸2车 一人受困获救",
-      "summary": "（马六甲1日讯）马六甲昨日清晨发生路旁大树倒下，砸中2辆轿车，其中一人受困车内，最终成功获救，被送往医院接受治疗。上述事件是于昨日清晨约6时30分，在牙邦路转入蒂亚拉野新路口处发生。甲州中央警区主任哈林说，警方透过999紧急热线接获投报，指上述路段有2辆轿车遭到倒下来的树枝砸中。“ 被砸中的轿车分别是一辆第二国产车Bezza和一辆马自达（Mazda）轿车，其中马自达轿车正从野新方向驶往爱极乐方向。...",
-      "source": "Orientaldaily",
-      "date": "2026-12-01",
-      "url": "https://www.orientaldaily.com.my/news/society/2026/12/01/867060"
+      "id": "https://cn.investing.com/news/stock-market-news/article-3695353",
+      "title": "英伟达(NVDA.US)华盛顿GTC奏响“AI商业化狂想曲”! Rubin月出货逾千柜 智能体加速渗透 物理AI拉开生产率变革序幕",
+      "summary": "英伟达(NVDA.US)华盛顿GTC奏响“AI商业化狂想曲”! Rubin月出货逾千柜 智能体加速渗透 物理AI拉开生产率变革序幕...",
+      "source": "Investing_Cn",
+      "date": "2026-12-02",
+      "url": "https://cn.investing.com/news/stock-market-news/article-3695353"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1883338946950163506",
-      "title": "「班组现场」“高空舞者”的蜕变",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-01",
-      "url": "http://baijiahao.baidu.com/s?id=1883338946950163506"
+      "id": "https://post.smzdm.com/p/axk69npd/",
+      "title": "年底买车先别掏钱！这5款重磅新车扎堆上市，L3智驾成标配",
+      "summary": "年底想换车的兄弟姐妹们，听我一句劝，先把手里的钱捂热了，千万别急着掏！刚刚结束的广州车展，说白了就像是个吊胃口的预告片，真正憋大招的狠角色，全都在12月扎堆亮相。这波新车不仅数量多，而且个个都是把配置拉满的“卷王”。尤其是以前大家觉得遥不可及的L3级自动......",
+      "source": "Smzdm",
+      "date": "2026-12-02",
+      "url": "https://post.smzdm.com/p/axk69npd/"
     },
     {
-      "id": "https://www.21jingji.com/article/20261201/herald/d76517868e9cb2811ba56e8723c495ac.html",
-      "title": "启境双车亮相广州车展 黄景瑜试过都说好",
-      "summary": "NewsData报道",
-      "source": "21Jingji",
-      "date": "2026-12-01",
-      "url": "https://www.21jingji.com/article/20261201/herald/d76517868e9cb2811ba56e8723c495ac.html"
-    },
-    {
-      "id": "https://www.21jingji.com/article/20261201/herald/3ed6f0478e57a99c081005d3de94d845.html",
-      "title": "在广州，看见产业的韧性，看见创新的力量，看见企业的活力！",
+      "id": "https://www.21jingji.com/article/20261202/herald/146695adff4b171b34a05be19e19eb9e.html",
+      "title": "黄仁勋接受美国国会闭门问询；OpenAI预计今年“烧钱”450亿美元 | 科股快报",
       "summary": "NewsData报道",
       "source": "21Jingji",
-      "date": "2026-12-01",
-      "url": "https://www.21jingji.com/article/20261201/herald/3ed6f0478e57a99c081005d3de94d845.html"
+      "date": "2026-12-02",
+      "url": "https://www.21jingji.com/article/20261202/herald/146695adff4b171b34a05be19e19eb9e.html"
     },
     {
-      "id": "https://www.fx168news.com/article/1121188",
-      "title": "特斯拉与SpaceX合并将如何定价？分析师预计报价或达每股500美元-FX168",
-      "summary": "TradingKey - 特斯拉（TSLA）与SpaceX（SPCX）的潜在合并谈判据称取得进展，两家公司各自成立的特别委员会正就全股票交易的换股比例展开磋商。消息推动特斯拉周一收涨3.43%，SpaceX上涨3.24%。 这笔潜在交易的关键在于SpaceX需要以什么价格换取特斯拉股东的支持。市场消息显示，特斯拉投资者可能要求约20%的收购溢价。以特斯拉上周五约400美元的收盘价计算，对应报价约为...",
-      "source": "Fx168News",
-      "date": "2026-12-01",
-      "url": "https://www.fx168news.com/article/1121188"
-    },
-    {
-      "id": "https://www.fx168news.com/article/1121181",
-      "title": "欧洲首例！新石器拿下比利时公开道路牌照，于“欧洲心脏”树立全球无人物流新标杆-FX168",
-      "summary": "近日，新石器正式获得由比利时联邦、布鲁塞尔首都大区及布鲁塞尔市三级政府联合颁发的无人配送公开道路牌照，凭借该牌照，新石器成为欧洲首个获准在首都核心区城市路网开展常态化运营的 RoboVan 企业。新石器还同步启动城市智慧物流项目 —— AutoLog（Autonomous Logisti...",
-      "source": "Fx168News",
-      "date": "2026-12-01",
-      "url": "https://www.fx168news.com/article/1121181"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1883338476624159455",
-      "title": "中国经济看“新”丨从“能跑”到“好用”，无人驾驶加..",
+      "id": "http://baijiahao.baidu.com/s?id=1883453220202443045",
+      "title": "当年捕虫做标本的少年 如今和老师同台授课——记遵义..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-01",
-      "url": "http://baijiahao.baidu.com/s?id=1883338476624159455"
+      "date": "2026-12-02",
+      "url": "http://baijiahao.baidu.com/s?id=1883453220202443045"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1883339844765727937",
-      "title": "2026十大魅力司机｜杨增海：从事危化品运输14年..",
+      "id": "http://baijiahao.baidu.com/s?id=1883432954601652437",
+      "title": "防御性驾驶科普+辅助驾驶体验双管齐下：为新手上路筑..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-01",
-      "url": "http://baijiahao.baidu.com/s?id=1883339844765727937"
+      "date": "2026-12-02",
+      "url": "http://baijiahao.baidu.com/s?id=1883432954601652437"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1883338829109536828",
-      "title": "华脑安全完成近亿元天使轮融资，道彤投资布局工业脑机..",
+      "id": "https://www.21jingji.com/article/20261202/herald/8c490dd72c1d7f4cdc1d332f5fbe2c3c.html",
+      "title": "梅州：一出客家山歌剧的文化远航",
+      "summary": "NewsData报道",
+      "source": "21Jingji",
+      "date": "2026-12-02",
+      "url": "https://www.21jingji.com/article/20261202/herald/8c490dd72c1d7f4cdc1d332f5fbe2c3c.html"
+    },
+    {
+      "id": "https://post.smzdm.com/p/al34n3z8/",
+      "title": "芯片、算法、整车架构全栈自研！比亚迪拿下时速120公里L3自动驾驶测试牌照",
+      "summary": "快科技12月2日消息，比亚迪汽车今日宣布，已获得时速120公里的L3级自动驾驶测试牌照，目前多辆L3级自动驾驶车型已批量投入道路实测。从官方公布的图片来看，此次投入测试的车辆为腾势N9，车身采用蓝色涂......",
+      "source": "Smzdm",
+      "date": "2026-12-02",
+      "url": "https://post.smzdm.com/p/al34n3z8/"
+    },
+    {
+      "id": "https://www.nbd.com.cn/articles/2026-12-02/4665693.html",
+      "title": "批量实车已上路实测！比亚迪官宣获批时速120km L3路测牌照",
+      "summary": "12月2日，比亚迪发布消息称，获批L3路测牌照允许速度提升至120km/h，且已投入批量实车上路实测。据悉，比亚迪120km/h L3自动驾驶车辆已于11月30日批量上路测试。“整套方案基于整车智能路...",
+      "source": "Nbd_Cn",
+      "date": "2026-12-02",
+      "url": "https://www.nbd.com.cn/articles/2026-12-02/4665693.html"
+    },
+    {
+      "id": "https://www.iimedia.cn/c1061/121114.html",
+      "title": "2026年中国消费者对新能源电动车价格内卷的担忧：减配降本顾虑突出，贬值与售后保障受关注",
+      "summary": "艾媒数据中心（data.iimedia.cn）显示，2026年消费者认为新能源电动车价格内卷最可能带来车企减配降本、品质缩水，新车贬值快和售后体系不完善也被较多提及，仅少数消费者认为没有问题。...",
+      "source": "Iimedia_Cn",
+      "date": "2026-12-02",
+      "url": "https://www.iimedia.cn/c1061/121114.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883450537221141598",
+      "title": "魏庆坡：辅助驾驶的技术风险，如何兜底？｜京华学记",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-01",
-      "url": "http://baijiahao.baidu.com/s?id=1883338829109536828"
+      "date": "2026-12-02",
+      "url": "http://baijiahao.baidu.com/s?id=1883450537221141598"
     },
     {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-01/10740460.shtml",
-      "title": "从单车比拼到体系协同 我国新能源汽车产业加速提质升级",
-      "summary": "2026广州国际车展正在举行。往年车展，车企比的是续航里程、参数配置和价格。今年，展台上最显眼的位置换成了电池安全、充电速度和售后保障。从单车比拼到体系协同，我国新能源汽车产业正在加速提质升级。...",
+      "id": "https://www.chinanews.com.cn/cj/2026/12-02/10741405.shtml",
+      "title": "“钢铁丝路”跑出东北振兴加速度",
+      "summary": "作为东北地区规模最大的国家级中欧班列枢纽，中欧班列(沈阳)集结中心自2023年3月投运以来，已累计往返开行班列2400余列、运输货物超25万标箱，单日最高往返开行9列，箱均货值达7万美元。...",
       "source": "Chinanews",
-      "date": "2026-12-01",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740460.shtml"
+      "date": "2026-12-02",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741405.shtml"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1883337942959347085",
-      "title": "上海49路试点无障碍候车区 补齐轮椅乘客“最后一米..",
+      "id": "http://baijiahao.baidu.com/s?id=1883449019601892829",
+      "title": "中国之声一线调研：小切口、微改造，江苏南京如何畅通..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-01",
-      "url": "http://baijiahao.baidu.com/s?id=1883337942959347085"
+      "date": "2026-12-02",
+      "url": "http://baijiahao.baidu.com/s?id=1883449019601892829"
     },
     {
-      "id": "https://www.chinanews.com.cn/fz/2026/12-01/10740455.shtml",
-      "title": "初中生搭乘同学电动车发生交通事故 法院这样判",
-      "summary": "孩子多大能骑电动自行车上路？道路交通安全法实施条例中规定：骑电动自行车、残疾人机动轮椅车须满16周岁。但是生活中，未达法定骑行年龄孩子骑车的情形屡见不鲜。...",
+      "id": "https://www.chinanews.com.cn/sh/2026/12-02/10741396.shtml",
+      "title": "交通事故定责凭事实 这几起案例把“谁违法谁担责”说明白了",
+      "summary": "今天是第十五个“全国交通安全日”，主题为“文明交通 共启新程”，一起来关注交通安全。出了交通事故，责任怎么算？近段时间，有多个交警定责的释法说理视频被网友纷纷转发并点赞。这几起事故都是由于其中一方交通违法导致的，交警现场作出了全责认定，并进行了明确的解释：“谁违法谁担责”。...",
       "source": "Chinanews",
-      "date": "2026-12-01",
-      "url": "https://www.chinanews.com.cn/fz/2026/12-01/10740455.shtml"
+      "date": "2026-12-02",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741396.shtml"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1882455273129976929",
-      "title": "AI能为长寿买单吗？",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-01",
-      "url": "http://baijiahao.baidu.com/s?id=1882455273129976929"
+      "id": "https://news.cri.cn/20261202/9bebd3da-b615-4dc8-9b5d-34e5c9cdde00.html",
+      "title": "【好评中国】创新潮涌千行百业，正是中国经济底气所在",
+      "summary": "临近年底，人们对经济的讨论更多。经济更“新”，成为清晰特点。 先看制造业领域，国家统计局11月30日公布的数据显示，11月份中国制造业采购经理指数（PMI）为49.4%，比上月上升0.1个百分点，制造业景气水平略有回升。其中，高技术制...",
+      "source": "Cri_Cn",
+      "date": "2026-12-02",
+      "url": "https://news.cri.cn/20261202/9bebd3da-b615-4dc8-9b5d-34e5c9cdde00.html"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1883336993091889649",
-      "title": "会“体检”、能“自愈”、可融冰——硬核技术铺就出行..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-01",
-      "url": "http://baijiahao.baidu.com/s?id=1883336993091889649"
+      "id": "https://www.ithome.com/1/035/794.htm",
+      "title": "全新智己 LS9 更多信息公布，12 月 10 日亮相",
+      "summary": "IT之家 12 月 2 日消息，智己汽车今日公布了全新智己 LS9 的更多配置信息，该车将于 12 月 10 日正式亮相。该车将全系标配三激光全维感知系统、IM AD zeta 辅助驾驶 Momenta 世界模型、宁德时代骁遥增程大电池、千问大模型赋能 IM Claw 智能体等。 IT之家注意到，全新智己 LS9 宣称是全球首款搭载 Momenta 世界模型的三激光科技旗舰，全系标配全线控底盘。内...",
+      "source": "Ithome",
+      "date": "2026-12-02",
+      "url": "https://www.ithome.com/1/035/794.htm"
     },
     {
-      "id": "https://www.ign.com.cn/grand-theft-auto-6/64370/gta-6-zhong-bu-tong-tian-qi-xiao-guo-hui-gai-bian-jia-shi-fei-xing-qi-de-nan-du",
-      "title": "《GTA 6》中不同天气效果会改变驾驶飞行器的难度",
-      "summary": "NewsData报道",
-      "source": "Ign_Cn",
-      "date": "2026-12-01",
-      "url": "https://www.ign.com.cn/grand-theft-auto-6/64370/gta-6-zhong-bu-tong-tian-qi-xiao-guo-hui-gai-bian-jia-shi-fei-xing-qi-de-nan-du"
+      "id": "https://www.techradar.com/vehicle-tech/self-driving-vehicles/new-york-bans-monthly-subscription-fees-for-built-in-car-features-but-autonomous-driving-is-a-glaring-loophole",
+      "title": "New York bans monthly subscription fees for “built-in” car features - but autonomous driving is a glaring loophole",
+      "summary": "Move has been made to prevent built-in features from requiring monthly payments...",
+      "source": "TechRadar",
+      "date": "2026-12-02",
+      "url": "https://www.techradar.com/vehicle-tech/self-driving-vehicles/new-york-bans-monthly-subscription-fees-for-built-in-car-features-but-autonomous-driving-is-a-glaring-loophole"
     },
     {
-      "id": "https://www.chinanews.com.cn/sh/2026/12-01/10740416.shtml",
-      "title": "浙江杭州：守护“一老一小”，让健康公共服务“更有感”",
-      "summary": "中新网杭州12月1日电(张煜欢)30日，高水平推进杭州卫生健康公共服务新闻发布会在杭州举行。会上透露，当地以守护“一老一小”为核心抓手，夯实基层医疗底座，叠加数智与中医药服务优势，同时出台新版普惠托育管理办法，推动优质健康资源下沉基层，让健康杭州建设成果更加公平可及。...",
-      "source": "Chinanews",
-      "date": "2026-12-01",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-01/10740416.shtml"
+      "id": "https://www.bilibili.com/video/BV1fZ1ez8ErZ",
+      "title": "【B站】L3？无人？中国辅助驾驶，明年有多强？",
+      "summary": "高精地图、无图全国开，BEV＋Transformer、端到端，VLA、世界模型。这几年，辅助驾驶从市区主路，到郊区小路，从只能应对这样的场景，到这样的全场景通行。到今年，甚至还能这样（语音控制路边停车）、这样（人机共驾）。所以，今天的主题只有一个？中国辅助驾驶，明年会怎么发展？2026广州国际车展，...",
+      "source": "Bilibili",
+      "date": "2026-12-02",
+      "url": "https://www.bilibili.com/video/BV1fZ1ez8ErZ"
+    },
+    {
+      "id": "https://www.bilibili.com/video/BV1do18zyEez",
+      "title": "【B站】2026智驾神话排行榜，哪些智驾可以认证L3L4自动驾驶一目了然",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-12-02",
+      "url": "https://www.bilibili.com/video/BV1do18zyEez"
     },
     {
       "id": "https://www.bilibili.com/video/BV13osx64EhN",
       "title": "【B站】【GTA6】自动驾驶开启方法",
       "summary": "B站视频",
       "source": "Bilibili",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "url": "https://www.bilibili.com/video/BV13osx64EhN"
     },
     {
@@ -162,32 +179,40 @@
       "title": "【B站】辅助驾驶≠自动驾驶。“躺平式”开车要不得！支持南宁交警",
       "summary": "B站视频",
       "source": "Bilibili",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "url": "https://www.bilibili.com/video/BV1PR1iz3EjJ"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1uz1ezCEwd",
-      "title": "【B站】不用司机开车？2元就能坐L4自动驾驶巴士，B1、383线先试，来打卡吧！",
+      "id": "https://www.bilibili.com/video/BV1iz1kz1Ej4",
+      "title": "【B站】“躺平式开车”要不得！高速路上，男子闭眼开车被举报，交警：罚！安全提醒：辅助驾驶≠自动驾驶。",
       "summary": "B站视频",
       "source": "Bilibili",
-      "date": "2026-12-01",
-      "url": "https://www.bilibili.com/video/BV1uz1ezCEwd"
+      "date": "2026-12-02",
+      "url": "https://www.bilibili.com/video/BV1iz1kz1Ej4"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1Q2hw6qEPy",
-      "title": "【B站】用特斯拉满血FSD连续自动驾驶24小时会发生什么？",
-      "summary": "B站视频",
-      "source": "Bilibili",
+      "id": "https://www.theverge.com/transportation/1048349/waymo-taps-amds-chips-to-help-power-its-robotaxi-brain",
+      "title": "Waymo taps AMD’s chips to help power its robotaxi ‘brain’.",
+      "summary": "We already knew Waymo was using AMD’s chips, but the new agreement finally clarifies the chipmaker’s exact role. Waymo says it’s deploying AMD’s energy-efficient, high-performance x86 embedded process...",
+      "source": "The Verge",
       "date": "2026-12-01",
-      "url": "https://www.bilibili.com/video/BV1Q2hw6qEPy"
+      "url": "https://www.theverge.com/transportation/1048349/waymo-taps-amds-chips-to-help-power-its-robotaxi-brain"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1drK6zMEu9",
-      "title": "【B站】死亡搁浅2 如和开启自动驾驶",
-      "summary": "B站视频",
-      "source": "Bilibili",
+      "id": "https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/kodiak-ai-publishes-2026-voluntary-safety-self-assessment-as-it-prepares-to-launch-unsupervised-autonomous-highway-operations-by-end-of-year/2481181",
+      "title": "Kodiak AI Publishes 2026 Voluntary Safety Self-Assessment As It Prepares To Launch Unsupervised Autonomous Highway Operations By End Of Year",
+      "summary": "The Safety Report details the rigorous engineering, testing and operational protocols behind the company’s autonomous driving technology...",
+      "source": "The Manila Times",
       "date": "2026-12-01",
-      "url": "https://www.bilibili.com/video/BV1drK6zMEu9"
+      "url": "https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/kodiak-ai-publishes-2026-voluntary-safety-self-assessment-as-it-prepares-to-launch-unsupervised-autonomous-highway-operations-by-end-of-year/2481181"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+      "title": "Xpeng wants to sell its Turing AI chips to rivals",
+      "summary": "Xpeng is opening its Turing chips, AI models and autonomous-driving systems to outside partners, including automakers and robotics companies....",
+      "source": "CNBC",
+      "date": "2026-12-01",
+      "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html"
     },
     {
       "id": "https://timesofindia.indiatimes.com/city/allahabad/mnnit-technocrats-build-self-driving-six-seater-for-campus/articleshow/136300481.cms",
@@ -236,30 +261,6 @@
       "source": "TechStartups.com",
       "date": "2026-11-24",
       "url": "https://techstartups.com/2026/11/24/south-korean-ai-startup-whereable-ai-raises-2-26m-to-bring-autonomous-driving-to-industrial-sites/"
-    },
-    {
-      "id": "https://www.europesays.com/3389505/",
-      "title": "Free rides, real data: Maltese island’s autonomous bus pilot puts the public in the driver’s seat",
-      "summary": "The metaCCAZE project has launched Gozo’s first self-driving bus service, offering free public rides while researchers collect passenger feedback to shape the...",
-      "source": "EUROPE SAYS",
-      "date": "2026-11-21",
-      "url": "https://www.europesays.com/3389505/"
-    },
-    {
-      "id": "https://www.tribuneindia.com/news/business/beyond-a-media-tour-vinfasts-v-creator-all-star-summit-2026-brings-global-technology-leaders-together-to-debate-the-future-of-mobility/",
-      "title": "Creator All Star Summit 2026 Brings Global Technology Leaders Together to Debate the Future of Mobility",
-      "summary": "Nha Trang [Vietnam], November 20: As the global automotive industry confronts one of its most consequential technological transitions, the debate is shifting beyond electrification. Artificial intelli...",
-      "source": "The Tribune",
-      "date": "2026-11-20",
-      "url": "https://www.tribuneindia.com/news/business/beyond-a-media-tour-vinfasts-v-creator-all-star-summit-2026-brings-global-technology-leaders-together-to-debate-the-future-of-mobility/"
-    },
-    {
-      "id": "https://www.aninews.in/news/business/beyond-a-media-tour-vinfasts-v-creator-all-star-summit-2026-brings-global-technology-leaders-together-to-debate-the-future-of-mobility20261120102124/",
-      "title": "Beyond a Media Tour: VinFast's V-Creator All Star Summit 2026 Brings Global Technology Leaders Together to Debate the Future of Mobility",
-      "summary": "Nha Trang [Vietnam], November 20: As the global automotive industry confronts one of its most consequential technological transitions, the debate is shifting beyond electrification. Artificial intelli...",
-      "source": "ANI (Asian News International)",
-      "date": "2026-11-20",
-      "url": "https://www.aninews.in/news/business/beyond-a-media-tour-vinfasts-v-creator-all-star-summit-2026-brings-global-technology-leaders-together-to-debate-the-future-of-mobility20261120102124/"
     }
   ]
 }
