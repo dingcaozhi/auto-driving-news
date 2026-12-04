@@ -1,146 +1,175 @@
 {
-  "lastUpdated": "2026-12-02 21:12:37",
-  "totalCount": 30,
+  "lastUpdated": "2026-12-04 00:47:45",
+  "totalCount": 28,
   "sources": {
-    "Investing_Cn": 1,
+    "Bjnews": 2,
+    "Cnblogs": 1,
+    "Zaobao": 1,
     "Smzdm": 2,
-    "21Jingji": 2,
-    "News_Baidu": 4,
-    "Nbd_Cn": 1,
-    "Iimedia_Cn": 1,
-    "Chinanews": 2,
-    "Cri_Cn": 1,
-    "Ithome": 1,
+    "News_Baidu": 9,
+    "Ithome": 2,
+    "21Jingji": 1,
+    "The News International": 1,
     "TechRadar": 1,
-    "Bilibili": 5,
     "The Verge": 2,
     "The Manila Times": 2,
     "CNBC": 1,
     "Times of India": 1,
     "The Dallas Morning News": 1,
-    "NDTV Profit": 1,
-    "TechStartups.com": 1
+    "NDTV Profit": 1
   },
   "news": [
     {
-      "id": "https://cn.investing.com/news/stock-market-news/article-3695353",
-      "title": "英伟达(NVDA.US)华盛顿GTC奏响“AI商业化狂想曲”! Rubin月出货逾千柜 智能体加速渗透 物理AI拉开生产率变革序幕",
-      "summary": "英伟达(NVDA.US)华盛顿GTC奏响“AI商业化狂想曲”! Rubin月出货逾千柜 智能体加速渗透 物理AI拉开生产率变革序幕...",
-      "source": "Investing_Cn",
-      "date": "2026-12-02",
-      "url": "https://cn.investing.com/news/stock-market-news/article-3695353"
+      "id": "https://www.bjnews.com.cn/detail/1796299141129400.html",
+      "title": "感受“变老”和视障，在这里可体验特殊群体的“出行难”",
+      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
+      "source": "Bjnews",
+      "date": "2026-12-03",
+      "url": "https://www.bjnews.com.cn/detail/1796299141129400.html"
     },
     {
-      "id": "https://post.smzdm.com/p/axk69npd/",
-      "title": "年底买车先别掏钱！这5款重磅新车扎堆上市，L3智驾成标配",
-      "summary": "年底想换车的兄弟姐妹们，听我一句劝，先把手里的钱捂热了，千万别急着掏！刚刚结束的广州车展，说白了就像是个吊胃口的预告片，真正憋大招的狠角色，全都在12月扎堆亮相。这波新车不仅数量多，而且个个都是把配置拉满的“卷王”。尤其是以前大家觉得遥不可及的L3级自动......",
+      "id": "https://www.cnblogs.com/buchizicai/p/23620311",
+      "title": "LangChain新版-记忆与 RAG：短期、长期、静态上下文全解、MCP - 不吃紫菜",
+      "summary": "模型不会记得你昨天说过什么，也不知道你公司内部文档写了什么——这两件事都得自己接。本篇：先讲三种上下文——短期记忆（runtime context，对话历史怎么裁剪与摘要）、长期记忆（store，跨会话怎么存、什么时机写入）、静态上下文（static，系统提示与工具说明）；再讲 RAG 全链路：文档......",
+      "source": "Cnblogs",
+      "date": "2026-12-03",
+      "url": "https://www.cnblogs.com/buchizicai/p/23620311"
+    },
+    {
+      "id": "https://www.zaobao.com.sg/news/singapore/story20261203-10101066",
+      "title": "陆交局持续打击霸王车 九司机被捕车辆遭扣押",
+      "summary": "刑罚提高后仍有人以身试法，陆路交通管理局在我国两个陆路关卡展开执法行动，逮捕九名非法提供跨境载客服务的司机，他们所驾驶的车辆也被扣押。...",
+      "source": "Zaobao",
+      "date": "2026-12-03",
+      "url": "https://www.zaobao.com.sg/news/singapore/story20261203-10101066"
+    },
+    {
+      "id": "https://post.smzdm.com/p/a6z5qz2n/",
+      "title": "官宣2027年亮相的ALPINA B7/XB7，和普通7系、X7有什么不一样",
+      "summary": "12月3日凌晨（北京时间），宝马集团官方确认了收编ALPINA后的首批量产车规划：2027年率先推出BMW ALPINA B7轿车，同年稍晚带来XB7 SUV。先把最容易被误读的一件事说清楚——这两款......",
       "source": "Smzdm",
-      "date": "2026-12-02",
-      "url": "https://post.smzdm.com/p/axk69npd/"
+      "date": "2026-12-03",
+      "url": "https://post.smzdm.com/p/a6z5qz2n/"
     },
     {
-      "id": "https://www.21jingji.com/article/20261202/herald/146695adff4b171b34a05be19e19eb9e.html",
-      "title": "黄仁勋接受美国国会闭门问询；OpenAI预计今年“烧钱”450亿美元 | 科股快报",
-      "summary": "NewsData报道",
-      "source": "21Jingji",
-      "date": "2026-12-02",
-      "url": "https://www.21jingji.com/article/20261202/herald/146695adff4b171b34a05be19e19eb9e.html"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1883453220202443045",
-      "title": "当年捕虫做标本的少年 如今和老师同台授课——记遵义..",
+      "id": "http://baijiahao.baidu.com/s?id=1883547050646990728",
+      "title": "何小鹏：小鹏人形机器人定价将超30万元，利润率可能..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-02",
-      "url": "http://baijiahao.baidu.com/s?id=1883453220202443045"
+      "date": "2026-12-03",
+      "url": "http://baijiahao.baidu.com/s?id=1883547050646990728"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1883432954601652437",
-      "title": "防御性驾驶科普+辅助驾驶体验双管齐下：为新手上路筑..",
+      "id": "http://baijiahao.baidu.com/s?id=1883555983106148841",
+      "title": "越来越多中国城市应用全自动无人驾驶地铁",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-02",
-      "url": "http://baijiahao.baidu.com/s?id=1883432954601652437"
+      "date": "2026-12-03",
+      "url": "http://baijiahao.baidu.com/s?id=1883555983106148841"
     },
     {
-      "id": "https://www.21jingji.com/article/20261202/herald/8c490dd72c1d7f4cdc1d332f5fbe2c3c.html",
-      "title": "梅州：一出客家山歌剧的文化远航",
+      "id": "http://baijiahao.baidu.com/s?id=1883556395845744612",
+      "title": "济南起步区发布第二批场景清单，将打造全空间无人体系..",
       "summary": "NewsData报道",
-      "source": "21Jingji",
-      "date": "2026-12-02",
-      "url": "https://www.21jingji.com/article/20261202/herald/8c490dd72c1d7f4cdc1d332f5fbe2c3c.html"
+      "source": "News_Baidu",
+      "date": "2026-12-03",
+      "url": "http://baijiahao.baidu.com/s?id=1883556395845744612"
     },
     {
-      "id": "https://post.smzdm.com/p/al34n3z8/",
-      "title": "芯片、算法、整车架构全栈自研！比亚迪拿下时速120公里L3自动驾驶测试牌照",
-      "summary": "快科技12月2日消息，比亚迪汽车今日宣布，已获得时速120公里的L3级自动驾驶测试牌照，目前多辆L3级自动驾驶车型已批量投入道路实测。从官方公布的图片来看，此次投入测试的车辆为腾势N9，车身采用蓝色涂......",
+      "id": "http://baijiahao.baidu.com/s?id=1883556582423776719",
+      "title": "感受“变老”和视障，在这里可体验特殊群体的“出行难..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-03",
+      "url": "http://baijiahao.baidu.com/s?id=1883556582423776719"
+    },
+    {
+      "id": "https://post.smzdm.com/p/apqw2qpw/",
+      "title": "第一集就要打码，网飞成人美剧太生猛了",
+      "summary": "Netflix的成人美剧《狩猎之妻》第二季全集上线，光是剧情设定就相当抓人。富太太圈、开放式婚姻、禁忌恋情、悬疑命案……各种元素混杂在一起，狗血又上头。该剧改编自梅·科布的同名畅销小说。故事的女主苏菲......",
       "source": "Smzdm",
-      "date": "2026-12-02",
-      "url": "https://post.smzdm.com/p/al34n3z8/"
+      "date": "2026-12-03",
+      "url": "https://post.smzdm.com/p/apqw2qpw/"
     },
     {
-      "id": "https://www.nbd.com.cn/articles/2026-12-02/4665693.html",
-      "title": "批量实车已上路实测！比亚迪官宣获批时速120km L3路测牌照",
-      "summary": "12月2日，比亚迪发布消息称，获批L3路测牌照允许速度提升至120km/h，且已投入批量实车上路实测。据悉，比亚迪120km/h L3自动驾驶车辆已于11月30日批量上路测试。“整套方案基于整车智能路...",
-      "source": "Nbd_Cn",
-      "date": "2026-12-02",
-      "url": "https://www.nbd.com.cn/articles/2026-12-02/4665693.html"
-    },
-    {
-      "id": "https://www.iimedia.cn/c1061/121114.html",
-      "title": "2026年中国消费者对新能源电动车价格内卷的担忧：减配降本顾虑突出，贬值与售后保障受关注",
-      "summary": "艾媒数据中心（data.iimedia.cn）显示，2026年消费者认为新能源电动车价格内卷最可能带来车企减配降本、品质缩水，新车贬值快和售后体系不完善也被较多提及，仅少数消费者认为没有问题。...",
-      "source": "Iimedia_Cn",
-      "date": "2026-12-02",
-      "url": "https://www.iimedia.cn/c1061/121114.html"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1883450537221141598",
-      "title": "魏庆坡：辅助驾驶的技术风险，如何兜底？｜京华学记",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-02",
-      "url": "http://baijiahao.baidu.com/s?id=1883450537221141598"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-02/10741405.shtml",
-      "title": "“钢铁丝路”跑出东北振兴加速度",
-      "summary": "作为东北地区规模最大的国家级中欧班列枢纽，中欧班列(沈阳)集结中心自2023年3月投运以来，已累计往返开行班列2400余列、运输货物超25万标箱，单日最高往返开行9列，箱均货值达7万美元。...",
-      "source": "Chinanews",
-      "date": "2026-12-02",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741405.shtml"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1883449019601892829",
-      "title": "中国之声一线调研：小切口、微改造，江苏南京如何畅通..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-02",
-      "url": "http://baijiahao.baidu.com/s?id=1883449019601892829"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/sh/2026/12-02/10741396.shtml",
-      "title": "交通事故定责凭事实 这几起案例把“谁违法谁担责”说明白了",
-      "summary": "今天是第十五个“全国交通安全日”，主题为“文明交通 共启新程”，一起来关注交通安全。出了交通事故，责任怎么算？近段时间，有多个交警定责的释法说理视频被网友纷纷转发并点赞。这几起事故都是由于其中一方交通违法导致的，交警现场作出了全责认定，并进行了明确的解释：“谁违法谁担责”。...",
-      "source": "Chinanews",
-      "date": "2026-12-02",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-02/10741396.shtml"
-    },
-    {
-      "id": "https://news.cri.cn/20261202/9bebd3da-b615-4dc8-9b5d-34e5c9cdde00.html",
-      "title": "【好评中国】创新潮涌千行百业，正是中国经济底气所在",
-      "summary": "临近年底，人们对经济的讨论更多。经济更“新”，成为清晰特点。 先看制造业领域，国家统计局11月30日公布的数据显示，11月份中国制造业采购经理指数（PMI）为49.4%，比上月上升0.1个百分点，制造业景气水平略有回升。其中，高技术制...",
-      "source": "Cri_Cn",
-      "date": "2026-12-02",
-      "url": "https://news.cri.cn/20261202/9bebd3da-b615-4dc8-9b5d-34e5c9cdde00.html"
-    },
-    {
-      "id": "https://www.ithome.com/1/035/794.htm",
-      "title": "全新智己 LS9 更多信息公布，12 月 10 日亮相",
-      "summary": "IT之家 12 月 2 日消息，智己汽车今日公布了全新智己 LS9 的更多配置信息，该车将于 12 月 10 日正式亮相。该车将全系标配三激光全维感知系统、IM AD zeta 辅助驾驶 Momenta 世界模型、宁德时代骁遥增程大电池、千问大模型赋能 IM Claw 智能体等。 IT之家注意到，全新智己 LS9 宣称是全球首款搭载 Momenta 世界模型的三激光科技旗舰，全系标配全线控底盘。内...",
+      "id": "https://www.ithome.com/1/036/590.htm",
+      "title": "全自动无人驾驶地铁加速普及：全国 25 城累计开通 71 条，总里程超 2000 公里",
+      "summary": "IT之家 12 月 3 日消息，据新华社今日报道，随着天津地铁 8 号线及延伸线于 11 月 28 日正式开通初期运营，成为天津首条采用 GoA4 级全自动无人驾驶技术的地铁线路，我国已经有越来越多城市应用全自动无人驾驶地铁。 中国城市轨道交通协会数据显示，截至 2026 年 6 月 30 日，中国内地已有北京、上海、深圳等 25 个城市累计开通全自动运行城轨交通线路 71 条，已投入运营的全自动...",
       "source": "Ithome",
+      "date": "2026-12-03",
+      "url": "https://www.ithome.com/1/036/590.htm"
+    },
+    {
+      "id": "https://www.bjnews.com.cn/detail/1796296862129369.html",
+      "title": "告别非法营运：海南一家旅行社如何以合规运力护航小团用车？",
+      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
+      "source": "Bjnews",
+      "date": "2026-12-03",
+      "url": "https://www.bjnews.com.cn/detail/1796296862129369.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883554112660846338",
+      "title": "一米深水池破浪前行！走进猛士试车场，看国产电动越野..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-03",
+      "url": "http://baijiahao.baidu.com/s?id=1883554112660846338"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883554413931500743",
+      "title": "教育需要“生动起来”！济南高新区多所学校把育人现场..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-03",
+      "url": "http://baijiahao.baidu.com/s?id=1883554413931500743"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883480757471092247",
+      "title": "马斯克的Terafab被传“进度赶不上雄心” 或需..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-03",
+      "url": "http://baijiahao.baidu.com/s?id=1883480757471092247"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883524044067600263",
+      "title": "生益科技：公司取得更多高端存储、智能驾驶、光模块、..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-03",
+      "url": "http://baijiahao.baidu.com/s?id=1883524044067600263"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261203/herald/3dadf0686ab3fba6a974b01ca83e29a6.html",
+      "title": "宝马新世代加速落地，2027年前近20款新车将登陆中国市场",
+      "summary": "NewsData报道",
+      "source": "21Jingji",
+      "date": "2026-12-03",
+      "url": "https://www.21jingji.com/article/20261203/herald/3dadf0686ab3fba6a974b01ca83e29a6.html"
+    },
+    {
+      "id": "https://www.ithome.com/1/036/583.htm",
+      "title": "中国质量协会：2026 年燃油汽车用户满意度 81 分持平，智能化故障占比过半",
+      "summary": "IT之家 12 月 3 日消息，12 月 3 日，中国质量协会发布 2026 年中国燃油汽车行业用户满意度指数（CACSI）测评结果，该调查面向国内已购车的燃油汽车用户开展。 据官方公布信息，2026 年燃油汽车行业用户满意度指数为 81 分（IT之家注：满分 100 分），与上年持平，保持历史最高水平。用户忠诚度得分为 79 分，与上年持平；抱怨率为 13%，较上年上升 4 个百分点。用户预期质...",
+      "source": "Ithome",
+      "date": "2026-12-03",
+      "url": "https://www.ithome.com/1/036/583.htm"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883550187322195631",
+      "title": "2026年“湖北工匠杯”技能大赛 第五届全省数字技..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-03",
+      "url": "http://baijiahao.baidu.com/s?id=1883550187322195631"
+    },
+    {
+      "id": "https://www.thenews.com.pk/latest/1426098-motional-launches-fully-driverless-robotaxis-on-uber-in-las-vegas",
+      "title": "Motional launches fully driverless Robotaxis on Uber in Las Vegas",
+      "summary": "Hyundai-backed Motional started completely autonomous paid cab trips on Uber’s platform in Las Vegas on Wednesday, debuting its self-driving taxi service without human safety operators.A......",
+      "source": "The News International",
       "date": "2026-12-02",
-      "url": "https://www.ithome.com/1/035/794.htm"
+      "url": "https://www.thenews.com.pk/latest/1426098-motional-launches-fully-driverless-robotaxis-on-uber-in-las-vegas"
     },
     {
       "id": "https://www.techradar.com/vehicle-tech/self-driving-vehicles/new-york-bans-monthly-subscription-fees-for-built-in-car-features-but-autonomous-driving-is-a-glaring-loophole",
@@ -149,46 +178,6 @@
       "source": "TechRadar",
       "date": "2026-12-02",
       "url": "https://www.techradar.com/vehicle-tech/self-driving-vehicles/new-york-bans-monthly-subscription-fees-for-built-in-car-features-but-autonomous-driving-is-a-glaring-loophole"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV1fZ1ez8ErZ",
-      "title": "【B站】L3？无人？中国辅助驾驶，明年有多强？",
-      "summary": "高精地图、无图全国开，BEV＋Transformer、端到端，VLA、世界模型。这几年，辅助驾驶从市区主路，到郊区小路，从只能应对这样的场景，到这样的全场景通行。到今年，甚至还能这样（语音控制路边停车）、这样（人机共驾）。所以，今天的主题只有一个？中国辅助驾驶，明年会怎么发展？2026广州国际车展，...",
-      "source": "Bilibili",
-      "date": "2026-12-02",
-      "url": "https://www.bilibili.com/video/BV1fZ1ez8ErZ"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV1do18zyEez",
-      "title": "【B站】2026智驾神话排行榜，哪些智驾可以认证L3L4自动驾驶一目了然",
-      "summary": "B站视频",
-      "source": "Bilibili",
-      "date": "2026-12-02",
-      "url": "https://www.bilibili.com/video/BV1do18zyEez"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV13osx64EhN",
-      "title": "【B站】【GTA6】自动驾驶开启方法",
-      "summary": "B站视频",
-      "source": "Bilibili",
-      "date": "2026-12-02",
-      "url": "https://www.bilibili.com/video/BV13osx64EhN"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV1PR1iz3EjJ",
-      "title": "【B站】辅助驾驶≠自动驾驶。“躺平式”开车要不得！支持南宁交警",
-      "summary": "B站视频",
-      "source": "Bilibili",
-      "date": "2026-12-02",
-      "url": "https://www.bilibili.com/video/BV1PR1iz3EjJ"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV1iz1kz1Ej4",
-      "title": "【B站】“躺平式开车”要不得！高速路上，男子闭眼开车被举报，交警：罚！安全提醒：辅助驾驶≠自动驾驶。",
-      "summary": "B站视频",
-      "source": "Bilibili",
-      "date": "2026-12-02",
-      "url": "https://www.bilibili.com/video/BV1iz1kz1Ej4"
     },
     {
       "id": "https://www.theverge.com/transportation/1048349/waymo-taps-amds-chips-to-help-power-its-robotaxi-brain",
@@ -253,14 +242,6 @@
       "source": "The Manila Times",
       "date": "2026-11-25",
       "url": "https://www.manilatimes.net/2026/11/25/tmt-newswire/pr-newswire/cidi-unveils-expanded-heavy-duty-embodied-ai-portfolio-at-bauma-china-2026-extending-automation-from-surface-mining-to-underground-operations/2477732"
-    },
-    {
-      "id": "https://techstartups.com/2026/11/24/south-korean-ai-startup-whereable-ai-raises-2-26m-to-bring-autonomous-driving-to-industrial-sites/",
-      "title": "South Korean AI startup whereable.ai raises $2.26M to bring autonomous driving to industrial sites",
-      "summary": "Autonomous driving has largely been associated with robotaxis and self-driving cars, but a South Korean AI startup sees an opportunity in places far removed from public roads: shipyards, airports, and...",
-      "source": "TechStartups.com",
-      "date": "2026-11-24",
-      "url": "https://techstartups.com/2026/11/24/south-korean-ai-startup-whereable-ai-raises-2-26m-to-bring-autonomous-driving-to-industrial-sites/"
     }
   ]
 }
