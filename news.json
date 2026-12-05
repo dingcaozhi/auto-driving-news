@@ -1,167 +1,215 @@
 {
-  "lastUpdated": "2026-12-04 00:47:45",
-  "totalCount": 28,
+  "lastUpdated": "2026-12-05 07:14:37",
+  "totalCount": 32,
   "sources": {
+    "Bilibili": 5,
+    "Smzdm": 6,
+    "News_Baidu": 3,
+    "Nbd_Cn": 2,
+    "21Jingji": 4,
     "Bjnews": 2,
-    "Cnblogs": 1,
-    "Zaobao": 1,
-    "Smzdm": 2,
-    "News_Baidu": 9,
-    "Ithome": 2,
-    "21Jingji": 1,
+    "iTWire": 1,
+    "CNET": 1,
     "The News International": 1,
     "TechRadar": 1,
     "The Verge": 2,
-    "The Manila Times": 2,
+    "The Manila Times": 1,
     "CNBC": 1,
     "Times of India": 1,
-    "The Dallas Morning News": 1,
-    "NDTV Profit": 1
+    "The Dallas Morning News": 1
   },
   "news": [
     {
-      "id": "https://www.bjnews.com.cn/detail/1796299141129400.html",
-      "title": "感受“变老”和视障，在这里可体验特殊群体的“出行难”",
-      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
-      "source": "Bjnews",
-      "date": "2026-12-03",
-      "url": "https://www.bjnews.com.cn/detail/1796299141129400.html"
+      "id": "https://www.bilibili.com/video/BV1ockxzdEeJ",
+      "title": "【B站】“智动驾驶”，不是自动驾驶！",
+      "summary": "-...",
+      "source": "Bilibili",
+      "date": "2026-12-05",
+      "url": "https://www.bilibili.com/video/BV1ockxzdEeJ"
     },
     {
-      "id": "https://www.cnblogs.com/buchizicai/p/23620311",
-      "title": "LangChain新版-记忆与 RAG：短期、长期、静态上下文全解、MCP - 不吃紫菜",
-      "summary": "模型不会记得你昨天说过什么，也不知道你公司内部文档写了什么——这两件事都得自己接。本篇：先讲三种上下文——短期记忆（runtime context，对话历史怎么裁剪与摘要）、长期记忆（store，跨会话怎么存、什么时机写入）、静态上下文（static，系统提示与工具说明）；再讲 RAG 全链路：文档......",
-      "source": "Cnblogs",
-      "date": "2026-12-03",
-      "url": "https://www.cnblogs.com/buchizicai/p/23620311"
+      "id": "https://www.bilibili.com/video/BV13osx64EhN",
+      "title": "【B站】【GTA6】自动驾驶开启方法",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-12-05",
+      "url": "https://www.bilibili.com/video/BV13osx64EhN"
     },
     {
-      "id": "https://www.zaobao.com.sg/news/singapore/story20261203-10101066",
-      "title": "陆交局持续打击霸王车 九司机被捕车辆遭扣押",
-      "summary": "刑罚提高后仍有人以身试法，陆路交通管理局在我国两个陆路关卡展开执法行动，逮捕九名非法提供跨境载客服务的司机，他们所驾驶的车辆也被扣押。...",
-      "source": "Zaobao",
-      "date": "2026-12-03",
-      "url": "https://www.zaobao.com.sg/news/singapore/story20261203-10101066"
+      "id": "https://www.bilibili.com/video/BV1MqkszVEky",
+      "title": "【B站】【萌新入门】18分钟带你学会波音737自动驾驶",
+      "summary": "相比空客，波音的驾驶舱看起来更乱，从头顶到座位旁边全是开关和按钮，遮光板中间那块自动驾驶面板反而很容易被萌新忽略。这期从左到右讲一遍波音 737 的自动驾驶面板 MCP：F/D、A/T ARM、TO/GA 和 CMD 怎么用；速度和高度都拧好了，飞机为什么既不加速也不爬升；HDG SEL、LNAV、...",
+      "source": "Bilibili",
+      "date": "2026-12-05",
+      "url": "https://www.bilibili.com/video/BV1MqkszVEky"
     },
     {
-      "id": "https://post.smzdm.com/p/a6z5qz2n/",
-      "title": "官宣2027年亮相的ALPINA B7/XB7，和普通7系、X7有什么不一样",
-      "summary": "12月3日凌晨（北京时间），宝马集团官方确认了收编ALPINA后的首批量产车规划：2027年率先推出BMW ALPINA B7轿车，同年稍晚带来XB7 SUV。先把最容易被误读的一件事说清楚——这两款......",
+      "id": "https://www.bilibili.com/video/BV16okszbEPn",
+      "title": "【B站】历史时刻 ！特斯拉FSD正式落地国内#特斯拉fsd自动驾驶 #特斯拉fsd国内落地 #特费电#焕新modely",
+      "summary": "-...",
+      "source": "Bilibili",
+      "date": "2026-12-05",
+      "url": "https://www.bilibili.com/video/BV16okszbEPn"
+    },
+    {
+      "id": "https://www.bilibili.com/video/BV12nkWzNEQx",
+      "title": "【B站】自研技术护航高速自动驾驶，比亚迪L3要来了喔！",
+      "summary": "-...",
+      "source": "Bilibili",
+      "date": "2026-12-05",
+      "url": "https://www.bilibili.com/video/BV12nkWzNEQx"
+    },
+    {
+      "id": "https://post.smzdm.com/p/aqrkgk92/",
+      "title": "FSD真来了，但特斯拉自己先不提\"自动驾驶\"：64000买断，HW3车主没份",
+      "summary": "12月4日傍晚开始，特斯拉车友群彻底忙起来了。官方推送了2026.26.300.12和2026.14.300.0两个版本的更新公告，这次更新的主角，就是等了很久的「特斯拉辅助驾驶」——也就是大家嘴里的......",
       "source": "Smzdm",
-      "date": "2026-12-03",
-      "url": "https://post.smzdm.com/p/a6z5qz2n/"
+      "date": "2026-12-04",
+      "url": "https://post.smzdm.com/p/aqrkgk92/"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1883547050646990728",
-      "title": "何小鹏：小鹏人形机器人定价将超30万元，利润率可能..",
+      "id": "http://baijiahao.baidu.com/s?id=1883659497227935480",
+      "title": "英伟达跌超7%，预计推迟提交季报！美科技股集体重挫",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-03",
-      "url": "http://baijiahao.baidu.com/s?id=1883547050646990728"
+      "date": "2026-12-04",
+      "url": "http://baijiahao.baidu.com/s?id=1883659497227935480"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1883555983106148841",
-      "title": "越来越多中国城市应用全自动无人驾驶地铁",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-03",
-      "url": "http://baijiahao.baidu.com/s?id=1883555983106148841"
+      "id": "https://www.nbd.com.cn/articles/2026-12-05/4668903.html",
+      "title": "特斯拉中国辅助驾驶套件开放：售价6.4万元，Model 3、Model Y等10个车型版本可开通",
+      "summary": "记者|刘曦编辑|段炼 裴健如 向江林 校对|金冥羽12月4日，《每日经济新闻》记者在特斯拉中国官网查阅发现，特斯拉中国更新了“特斯拉辅助驾驶”（即特斯拉FSD中国版本）功能适用车型名单。根据特斯拉方面...",
+      "source": "Nbd_Cn",
+      "date": "2026-12-04",
+      "url": "https://www.nbd.com.cn/articles/2026-12-05/4668903.html"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1883556395845744612",
-      "title": "济南起步区发布第二批场景清单，将打造全空间无人体系..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-03",
-      "url": "http://baijiahao.baidu.com/s?id=1883556395845744612"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1883556582423776719",
-      "title": "感受“变老”和视障，在这里可体验特殊群体的“出行难..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-03",
-      "url": "http://baijiahao.baidu.com/s?id=1883556582423776719"
-    },
-    {
-      "id": "https://post.smzdm.com/p/apqw2qpw/",
-      "title": "第一集就要打码，网飞成人美剧太生猛了",
-      "summary": "Netflix的成人美剧《狩猎之妻》第二季全集上线，光是剧情设定就相当抓人。富太太圈、开放式婚姻、禁忌恋情、悬疑命案……各种元素混杂在一起，狗血又上头。该剧改编自梅·科布的同名畅销小说。故事的女主苏菲......",
-      "source": "Smzdm",
-      "date": "2026-12-03",
-      "url": "https://post.smzdm.com/p/apqw2qpw/"
-    },
-    {
-      "id": "https://www.ithome.com/1/036/590.htm",
-      "title": "全自动无人驾驶地铁加速普及：全国 25 城累计开通 71 条，总里程超 2000 公里",
-      "summary": "IT之家 12 月 3 日消息，据新华社今日报道，随着天津地铁 8 号线及延伸线于 11 月 28 日正式开通初期运营，成为天津首条采用 GoA4 级全自动无人驾驶技术的地铁线路，我国已经有越来越多城市应用全自动无人驾驶地铁。 中国城市轨道交通协会数据显示，截至 2026 年 6 月 30 日，中国内地已有北京、上海、深圳等 25 个城市累计开通全自动运行城轨交通线路 71 条，已投入运营的全自动...",
-      "source": "Ithome",
-      "date": "2026-12-03",
-      "url": "https://www.ithome.com/1/036/590.htm"
-    },
-    {
-      "id": "https://www.bjnews.com.cn/detail/1796296862129369.html",
-      "title": "告别非法营运：海南一家旅行社如何以合规运力护航小团用车？",
-      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
-      "source": "Bjnews",
-      "date": "2026-12-03",
-      "url": "https://www.bjnews.com.cn/detail/1796296862129369.html"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1883554112660846338",
-      "title": "一米深水池破浪前行！走进猛士试车场，看国产电动越野..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-03",
-      "url": "http://baijiahao.baidu.com/s?id=1883554112660846338"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1883554413931500743",
-      "title": "教育需要“生动起来”！济南高新区多所学校把育人现场..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-03",
-      "url": "http://baijiahao.baidu.com/s?id=1883554413931500743"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1883480757471092247",
-      "title": "马斯克的Terafab被传“进度赶不上雄心” 或需..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-03",
-      "url": "http://baijiahao.baidu.com/s?id=1883480757471092247"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1883524044067600263",
-      "title": "生益科技：公司取得更多高端存储、智能驾驶、光模块、..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-03",
-      "url": "http://baijiahao.baidu.com/s?id=1883524044067600263"
-    },
-    {
-      "id": "https://www.21jingji.com/article/20261203/herald/3dadf0686ab3fba6a974b01ca83e29a6.html",
-      "title": "宝马新世代加速落地，2027年前近20款新车将登陆中国市场",
+      "id": "https://www.21jingji.com/article/20261205/d455b08aba94cc14c790d3a6c9cde3ca.html",
+      "title": "马斯克放下了汽车的故事 讲起了机器人、芯片与能源",
       "summary": "NewsData报道",
       "source": "21Jingji",
-      "date": "2026-12-03",
-      "url": "https://www.21jingji.com/article/20261203/herald/3dadf0686ab3fba6a974b01ca83e29a6.html"
+      "date": "2026-12-04",
+      "url": "https://www.21jingji.com/article/20261205/d455b08aba94cc14c790d3a6c9cde3ca.html"
     },
     {
-      "id": "https://www.ithome.com/1/036/583.htm",
-      "title": "中国质量协会：2026 年燃油汽车用户满意度 81 分持平，智能化故障占比过半",
-      "summary": "IT之家 12 月 3 日消息，12 月 3 日，中国质量协会发布 2026 年中国燃油汽车行业用户满意度指数（CACSI）测评结果，该调查面向国内已购车的燃油汽车用户开展。 据官方公布信息，2026 年燃油汽车行业用户满意度指数为 81 分（IT之家注：满分 100 分），与上年持平，保持历史最高水平。用户忠诚度得分为 79 分，与上年持平；抱怨率为 13%，较上年上升 4 个百分点。用户预期质...",
-      "source": "Ithome",
-      "date": "2026-12-03",
-      "url": "https://www.ithome.com/1/036/583.htm"
+      "id": "https://post.smzdm.com/p/ak8o4op9/",
+      "title": "迪迪虾上车！比亚迪方程豹S/SGT首次OTA推送：8项新增与15项优化都改了什么",
+      "summary": "12月4日，比亚迪方程豹汽车宣布方程S与方程SGT首次OTA正式开启推送：这轮更新包含8项新增功能与15项优化，主角是新增的比亚迪超级AI智能体迪迪虾，音乐App三分屏、DMS座椅自调节等座舱升级也在清单之内，目前全国分批陆续下发。距离9月16日双车上市......",
+      "source": "Smzdm",
+      "date": "2026-12-04",
+      "url": "https://post.smzdm.com/p/ak8o4op9/"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1883550187322195631",
-      "title": "2026年“湖北工匠杯”技能大赛 第五届全省数字技..",
+      "id": "https://post.smzdm.com/p/a95kekzo/",
+      "title": "别克发布会喊出坚决不做增程MPV，可买MPV的人真被亏电伤过吗",
+      "summary": "12月4日，全新别克至境世家上市，36.99万到46.99万，三个版本。发布会我全程看完了，价格本身不算意外，真正让我坐直的是台上那句：坚决不做增程MPV。一家做了快三十年MPV的公司，把矛头对准了现在一大半国产旗舰新能源MPV在用的架构，话说得很满，现......",
+      "source": "Smzdm",
+      "date": "2026-12-04",
+      "url": "https://post.smzdm.com/p/a95kekzo/"
+    },
+    {
+      "id": "https://post.smzdm.com/p/aqrkgzo7/",
+      "title": "理想i8实测：家庭出行真香",
+      "summary": "一、车型简介我动了再买一辆车的念头，是因为开着原来的纯电轿跑带娃跑了几次长途。平时开着挺好，一家人坐久了就有点憋屈。我们家出门多半是两个大人带一个小朋友，我一开始就想找辆大一点的五座 SUV，三个人坐，怎么也够了。看车时坐了坐六座，第二排那两个独立座椅......",
+      "source": "Smzdm",
+      "date": "2026-12-04",
+      "url": "https://post.smzdm.com/p/aqrkgzo7/"
+    },
+    {
+      "id": "https://www.bjnews.com.cn/detail/1796391875129325.html",
+      "title": "一条产业创新走廊，如何托举“中国车谷”？",
+      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
+      "source": "Bjnews",
+      "date": "2026-12-04",
+      "url": "https://www.bjnews.com.cn/detail/1796391875129325.html"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261205/21cb3f3c6da63e50d65e66d3cc85d08a.html",
+      "title": "新势力11月销量： 零跑破11万，小鹏首超6万，理想重回4万线",
+      "summary": "NewsData报道",
+      "source": "21Jingji",
+      "date": "2026-12-04",
+      "url": "https://www.21jingji.com/article/20261205/21cb3f3c6da63e50d65e66d3cc85d08a.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883663289927920155",
+      "title": "上海地铁21号线首批列车全新亮相",
       "summary": "NewsData报道",
       "source": "News_Baidu",
+      "date": "2026-12-04",
+      "url": "http://baijiahao.baidu.com/s?id=1883663289927920155"
+    },
+    {
+      "id": "https://post.smzdm.com/p/aggoxon7/",
+      "title": "特斯拉FSD首批仅开放HW4车型：10款车型卡生产日期，HW3车主暂时无缘",
+      "summary": "12月4日晚，特斯拉中国开始分批推送2026.26.300.12、2026.14.300.5两个版本的OTA更新，升级内容正是车主等了数年的「特斯拉辅助驾驶」。但这套功能不是所有车都能解锁：首批仅面向......",
+      "source": "Smzdm",
+      "date": "2026-12-04",
+      "url": "https://post.smzdm.com/p/aggoxon7/"
+    },
+    {
+      "id": "https://www.bjnews.com.cn/detail/1796384687168969.html",
+      "title": "宝来已“无车可订”，新能源浪潮下“一代神车”退场",
+      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
+      "source": "Bjnews",
+      "date": "2026-12-04",
+      "url": "https://www.bjnews.com.cn/detail/1796384687168969.html"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261204/herald/d95bfb8b050773277c1cf6b9fc74a3ef.html",
+      "title": "我国系统布局“人工智能+自然资源”创新应用，2030年将实现全链条融合",
+      "summary": "NewsData报道",
+      "source": "21Jingji",
+      "date": "2026-12-04",
+      "url": "https://www.21jingji.com/article/20261204/herald/d95bfb8b050773277c1cf6b9fc74a3ef.html"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261204/herald/2163fb75b1fb233960bac3606fd3178d.html",
+      "title": "五一视界在深圳发布多项物理AI新品",
+      "summary": "NewsData报道",
+      "source": "21Jingji",
+      "date": "2026-12-04",
+      "url": "https://www.21jingji.com/article/20261204/herald/2163fb75b1fb233960bac3606fd3178d.html"
+    },
+    {
+      "id": "https://www.nbd.com.cn/articles/2026-12-04/4668516.html",
+      "title": "FSD来了！特斯拉中国辅助驾驶套件开放：10个车型版本可开通，售价6.4万元",
+      "summary": "12月4日，《每日经济新闻》记者在特斯拉中国官网查阅发现，特斯拉中国更新了“特斯拉辅助驾驶”（即特斯拉FSD中国版本）功能适用车型名单。根据特斯拉方面披露的信息，即日起，符合开通条件且已完成车辆交付及...",
+      "source": "Nbd_Cn",
+      "date": "2026-12-04",
+      "url": "https://www.nbd.com.cn/articles/2026-12-04/4668516.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883652512001814085",
+      "title": "约会哈尔滨 冰雪暖世界丨全力保障城市运行安全有序 ..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-04",
+      "url": "http://baijiahao.baidu.com/s?id=1883652512001814085"
+    },
+    {
+      "id": "https://post.smzdm.com/p/ad7ovo4k/",
+      "title": "美光不做手机闪存了，哪些手机还会用它的存储",
+      "summary": "美光退出的只是手机的\"容量\"，不是手机里所有的美光芯片。在12月初的瑞银全球科技与AI大会上，美光CEO桑杰·梅赫罗特拉明确表示，公司已经降低了移动NAND业务的战略优先级、目前基本退出这一市场，业务重心转向固态硬盘、尤其是数据中心SSD。也就是说，决定......",
+      "source": "Smzdm",
+      "date": "2026-12-04",
+      "url": "https://post.smzdm.com/p/ad7ovo4k/"
+    },
+    {
+      "id": "https://itwire.com/guest-articles/company-news/hpe-accelerates-secure-self-driving-networking-with-new-agentic-ai-and-security-innovations",
+      "title": "HPE accelerates secure, self-driving networking with new agentic AI and security innovations",
+      "summary": "Expanded networking portfolio delivers trusted autonomous operations, end-to-end assurance, and industry-first1 agentic access switch for distributed intelligence and control....",
+      "source": "iTWire",
+      "date": "2026-12-04",
+      "url": "https://itwire.com/guest-articles/company-news/hpe-accelerates-secure-self-driving-networking-with-new-agentic-ai-and-security-innovations"
+    },
+    {
+      "id": "https://www.cnet.com/home/electric-vehicles/ford-fathom-ev-latitude-ai-hands-free-highway-assist-data-centers/",
+      "title": "Ford Fathom EV to Feature Ramp",
+      "summary": "Ford’s Latitude AI subsidiary says over-the-air updates will extend hands-free driving to more roads after launch, building toward point-to-point autonomous trips....",
+      "source": "CNET",
       "date": "2026-12-03",
-      "url": "http://baijiahao.baidu.com/s?id=1883550187322195631"
+      "url": "https://www.cnet.com/home/electric-vehicles/ford-fathom-ev-latitude-ai-hands-free-highway-assist-data-centers/"
     },
     {
       "id": "https://www.thenews.com.pk/latest/1426098-motional-launches-fully-driverless-robotaxis-on-uber-in-las-vegas",
@@ -210,38 +258,6 @@
       "source": "Times of India",
       "date": "2026-11-30",
       "url": "https://timesofindia.indiatimes.com/city/allahabad/mnnit-technocrats-build-self-driving-six-seater-for-campus/articleshow/136300481.cms"
-    },
-    {
-      "id": "https://www.dallasnews.com/news/public-safety/article/dallas-autonomous-vehicles-22527346.php",
-      "title": "driving cars filling Dallas streets",
-      "summary": "Dallas has six autonomous vehicle companies operating or testing in the city, records show, with more services and vehicles on the way....",
-      "source": "The Dallas Morning News",
-      "date": "2026-11-30",
-      "url": "https://www.dallasnews.com/news/public-safety/article/dallas-autonomous-vehicles-22527346.php"
-    },
-    {
-      "id": "https://www.theverge.com/transportation/1042151/waymo-highway-ban-ai-safety-recalls",
-      "title": "Waymo conquered city streets - why does it keep stumbling on freeways?",
-      "summary": "Waymo has paused US freeway rides after a California DMV ban and 11 construction-zone violations exposed high-speed blind spots in its autonomous driving....",
-      "source": "The Verge",
-      "date": "2026-11-26",
-      "url": "https://www.theverge.com/transportation/1042151/waymo-highway-ban-ai-safety-recalls"
-    },
-    {
-      "id": "https://www.ndtvprofit.com/business/this-self-driving-excavators-startup-is-worth-4-1-billion-two-years-after-it-started-12375911",
-      "title": "This Self-Driving Excavators Startup Is Worth $4.1 Billion Two Years After It Started",
-      "summary": "Vehicles fitted with Bedrock’s autonomous-driving tech are now commercially operating at several places in the US, including a Nevada-based water treatment facility....",
-      "source": "NDTV Profit",
-      "date": "2026-11-25",
-      "url": "https://www.ndtvprofit.com/business/this-self-driving-excavators-startup-is-worth-4-1-billion-two-years-after-it-started-12375911"
-    },
-    {
-      "id": "https://www.manilatimes.net/2026/11/25/tmt-newswire/pr-newswire/cidi-unveils-expanded-heavy-duty-embodied-ai-portfolio-at-bauma-china-2026-extending-automation-from-surface-mining-to-underground-operations/2477732",
-      "title": "CiDi Unveils Expanded Heavy-Duty Embodied AI Portfolio at bauma CHINA 2026, Extending Automation from Surface Mining to Underground Operations",
-      "summary": "**media[1324269]**New product portfolio including autonomous freight truck, cabless electric mining truck, mining agent, underground drilling robot and V2X solutions showcase CiDi's expanding capabili...",
-      "source": "The Manila Times",
-      "date": "2026-11-25",
-      "url": "https://www.manilatimes.net/2026/11/25/tmt-newswire/pr-newswire/cidi-unveils-expanded-heavy-duty-embodied-ai-portfolio-at-bauma-china-2026-extending-automation-from-surface-mining-to-underground-operations/2477732"
     }
   ]
 }
