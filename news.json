@@ -1,13 +1,15 @@
 {
-  "lastUpdated": "2026-12-06 07:01:11",
-  "totalCount": 23,
+  "lastUpdated": "2026-12-07 07:38:22",
+  "totalCount": 33,
   "sources": {
-    "Smzdm": 2,
-    "News_Baidu": 5,
-    "Eeo": 2,
-    "Zaobao": 1,
-    "Bjnews": 2,
-    "Ithome": 1,
+    "Bilibili": 5,
+    "News_Baidu": 12,
+    "Rfi_Fr": 1,
+    "Bjnews": 1,
+    "Nbd_Cn": 1,
+    "Smzdm": 1,
+    "Chinanews": 1,
+    "21Jingji": 1,
     "iTWire": 1,
     "CNET": 1,
     "The News International": 1,
@@ -20,108 +22,188 @@
   },
   "news": [
     {
-      "id": "https://post.smzdm.com/p/apqwz5z2/",
-      "title": "马斯克回应“冯骥之问”：全民高收入离普通人有多远",
-      "summary": "当地时间12月3日，特斯拉在得州奥斯汀举行2026年度股东大会。马斯克在会上谈机器人、自动驾驶，表示他们正在创造一个富足非凡的未来。对\"AI接管工作后人靠什么生活\"这个被冯骥8000字长文点燃的问题，他给出了明确表述：“超级智能和机器人技术光明的一面令人......",
-      "source": "Smzdm",
-      "date": "2026-12-05",
-      "url": "https://post.smzdm.com/p/apqwz5z2/"
+      "id": "https://www.bilibili.com/video/BV1ockxzdEeJ",
+      "title": "【B站】“智动驾驶”，不是自动驾驶！",
+      "summary": "-...",
+      "source": "Bilibili",
+      "date": "2026-12-07",
+      "url": "https://www.bilibili.com/video/BV1ockxzdEeJ"
     },
     {
-      "id": "https://post.smzdm.com/p/axk60p23/",
-      "title": "时速120公里比亚迪L3实测！自研技术护航高速自动驾驶",
-      "summary": "跑过高速的朋友都算过一笔账，车开60公里每小时，一秒往前走16米；一旦拉到高速限速120公里，一眨眼就飞出去了33米多！以前不少L3测试还在低速路段小心试水，12月2日比亚迪却直接拿到120km/h的L3自动驾驶测试牌照，把大批实车开上了高速实测。速度翻......",
-      "source": "Smzdm",
-      "date": "2026-12-05",
-      "url": "https://post.smzdm.com/p/axk60p23/"
+      "id": "https://www.bilibili.com/video/BV1Q2hw6qEPy",
+      "title": "【B站】用特斯拉满血FSD连续自动驾驶24小时会发生什么？",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-12-07",
+      "url": "https://www.bilibili.com/video/BV1Q2hw6qEPy"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1883744936267322210",
-      "title": "在皮尔巴拉看中澳携手“绿”动矿山",
+      "id": "https://www.bilibili.com/video/BV1CXCgzfEub",
+      "title": "【B站】比亚迪不装了！4nm 璇玑 A3 +千线激光雷达，120km/h L3自动驾驶上路实测",
+      "summary": "自研技术护航高速自动驾驶...",
+      "source": "Bilibili",
+      "date": "2026-12-07",
+      "url": "https://www.bilibili.com/video/BV1CXCgzfEub"
+    },
+    {
+      "id": "https://www.bilibili.com/video/BV1RqcNzxENr",
+      "title": "【B站】【硬核】2026自动驾驶技术全景：世界模型、VLA与车路协同",
+      "summary": "你以为自动驾驶的终极对决，是特斯拉的摄像头和Waymo的激光雷达之争？恰恰相反。这背后，是一场关于AI大脑的认知革命。朋友们，欢迎来到数字学府，让知识看得见，听得懂。今天，我们将一起潜入2026年的科技前沿，揭开自动驾驶技术全景的神秘面纱，看看当汽车拥有了“预见未来”的大脑，我们的出行将被如何彻底重...",
+      "source": "Bilibili",
+      "date": "2026-12-07",
+      "url": "https://www.bilibili.com/video/BV1RqcNzxENr"
+    },
+    {
+      "id": "https://www.bilibili.com/video/BV1MqkszVEky",
+      "title": "【B站】【萌新入门】18分钟带你学会波音737自动驾驶",
+      "summary": "相比空客，波音的驾驶舱看起来更乱，从头顶到座位旁边全是开关和按钮，遮光板中间那块自动驾驶面板反而很容易被萌新忽略。这期从左到右讲一遍波音 737 的自动驾驶面板 MCP：F/D、A/T ARM、TO/GA 和 CMD 怎么用；速度和高度都拧好了，飞机为什么既不加速也不爬升；HDG SEL、LNAV、...",
+      "source": "Bilibili",
+      "date": "2026-12-07",
+      "url": "https://www.bilibili.com/video/BV1MqkszVEky"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883358726596493020",
+      "title": "我在现场｜在戈壁大漠 看神舟起落",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-05",
-      "url": "http://baijiahao.baidu.com/s?id=1883744936267322210"
+      "date": "2026-12-06",
+      "url": "http://baijiahao.baidu.com/s?id=1883358726596493020"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1883748781043594701",
-      "title": "早新闻｜世界最快高铁列车完成设计定型",
+      "id": "http://baijiahao.baidu.com/s?id=1883446213175152076",
+      "title": "九识高阶防御驾驶方案全量上车 L4智驾迈向安全4...",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-05",
-      "url": "http://baijiahao.baidu.com/s?id=1883748781043594701"
+      "date": "2026-12-06",
+      "url": "http://baijiahao.baidu.com/s?id=1883446213175152076"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1883623244322801194",
-      "title": "法国时评人贝特朗：“这里是地球上被谣言抹黑最多的地..",
+      "id": "http://baijiahao.baidu.com/s?id=1883835593035349925",
+      "title": "全球媒体聚焦︱中国航展开幕在即 外媒关注中国航空航..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-05",
-      "url": "http://baijiahao.baidu.com/s?id=1883623244322801194"
+      "date": "2026-12-06",
+      "url": "http://baijiahao.baidu.com/s?id=1883835593035349925"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1883708530778129589",
-      "title": "球迷注意！川超赛事周边易堵路段公布，这样走最顺畅",
+      "id": "http://baijiahao.baidu.com/s?id=1883848199509933272",
+      "title": "面对面丨为国试剑！从脸盆加油到新型战机翱翔 专访空..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-05",
-      "url": "http://baijiahao.baidu.com/s?id=1883708530778129589"
+      "date": "2026-12-06",
+      "url": "http://baijiahao.baidu.com/s?id=1883848199509933272"
     },
     {
-      "id": "http://www.eeo.com.cn/2026/1205/1114815.shtml",
-      "title": "专访汇川吉少俊：大吨位工程机械电动化，不能只靠换大电池",
-      "summary": "随着AI技术向工业领域渗透，“无人驾驶”成为工程机械智能化的热议方向。但在吉少俊看来，无人驾驶只是AI应用的分支之一，对于强生产属性的工程机械而言，AI的核心价值首先要回归作业效率与运营安全的本质。...",
-      "source": "Eeo",
-      "date": "2026-12-05",
-      "url": "http://www.eeo.com.cn/2026/1205/1114815.shtml"
+      "id": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261206-%E5%89%8D%E5%A4%A7%E4%BC%97ceo%E8%BF%AA%E6%96%AF%E6%8F%AD%E5%BC%80%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%A5%87%E8%BF%B9%E7%9A%84%E5%8F%A6%E4%B8%80%E9%9D%A2-%E4%BA%A7%E8%83%BD%E8%BF%87%E5%89%A9100",
+      "title": "前大众CEO迪斯揭开中国汽车奇迹的另一面：“产能过剩100%”",
+      "summary": "面对中国车企在欧洲市场的快速扩张与激烈价格战，大众汽车集团前CEO、现任英飞凌监事会主席赫伯特·迪斯（Herbert Diess）近日在接受《法兰克福评论报》所属媒体Ippen. Media采访时表示，欧洲无需对中国车企的竞争力过度恐慌——许多中国制造商实际上并不赚钱，甚至已处于倒闭边缘。...",
+      "source": "Rfi_Fr",
+      "date": "2026-12-06",
+      "url": "https://www.rfi.fr/cn/%E6%AC%A7%E6%B4%B2/20261206-%E5%89%8D%E5%A4%A7%E4%BC%97ceo%E8%BF%AA%E6%96%AF%E6%8F%AD%E5%BC%80%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E5%A5%87%E8%BF%B9%E7%9A%84%E5%8F%A6%E4%B8%80%E9%9D%A2-%E4%BA%A7%E8%83%BD%E8%BF%87%E5%89%A9100"
     },
     {
-      "id": "http://www.eeo.com.cn/2026/1205/1114814.shtml",
-      "title": "纳芯微王升杨：物理AI落地带来更多机会，但公司不会降低汽车业务投入",
-      "summary": "王升杨表示，纳芯微坚持继续把半数以上研发资源投向汽车，理由是这个行业的结构性机会没有改变，智能化升级后单车模拟及混合信号芯片价值量可达三四千元人民币，对应全球近4000亿元市场。...",
-      "source": "Eeo",
-      "date": "2026-12-05",
-      "url": "http://www.eeo.com.cn/2026/1205/1114814.shtml"
-    },
-    {
-      "id": "https://www.zaobao.com.sg/news/singapore/story20261205-10110612",
-      "title": "【红蚂蚁】首份自驾车报告出炉 你的疑虑消除了吗？",
+      "id": "http://baijiahao.baidu.com/s?id=1883829716943187057",
+      "title": "时光相册｜珠海航展30年，这些“首次”你还记得吗",
       "summary": "NewsData报道",
-      "source": "Zaobao",
-      "date": "2026-12-05",
-      "url": "https://www.zaobao.com.sg/news/singapore/story20261205-10110612"
+      "source": "News_Baidu",
+      "date": "2026-12-06",
+      "url": "http://baijiahao.baidu.com/s?id=1883829716943187057"
     },
     {
-      "id": "https://www.bjnews.com.cn/detail/1796451491129560.html",
-      "title": "沈海高速大量车辆滞留隧道内 事故路段仍封闭",
+      "id": "http://baijiahao.baidu.com/s?id=1883828621162923995",
+      "title": "时光相册丨珠海航展30年，这些“首次”你还记得吗",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-06",
+      "url": "http://baijiahao.baidu.com/s?id=1883828621162923995"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883839410848214597",
+      "title": "长空列阵 逐梦蓝天——从中国航展30年看人民空军跨..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-06",
+      "url": "http://baijiahao.baidu.com/s?id=1883839410848214597"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883827626893889843",
+      "title": "凌晨4点，“00后”民警发了朋友圈",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-06",
+      "url": "http://baijiahao.baidu.com/s?id=1883827626893889843"
+    },
+    {
+      "id": "https://www.bjnews.com.cn/detail/1796565989169587.html",
+      "title": "酒驾被暂扣驾照后尚未处理就再次醉驾，一司机被北京警方刑拘",
       "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
       "source": "Bjnews",
-      "date": "2026-12-05",
-      "url": "https://www.bjnews.com.cn/detail/1796451491129560.html"
+      "date": "2026-12-06",
+      "url": "https://www.bjnews.com.cn/detail/1796565989169587.html"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1883738527412555450",
-      "title": "恺望数据创始人兼CEO于旭：单月新增订单超亿元 高..",
+      "id": "http://baijiahao.baidu.com/s?id=1883610269104421221",
+      "title": "技术向善亟须大众参与——《AI伦理十日谈》编后",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-05",
-      "url": "http://baijiahao.baidu.com/s?id=1883738527412555450"
+      "date": "2026-12-06",
+      "url": "http://baijiahao.baidu.com/s?id=1883610269104421221"
     },
     {
-      "id": "https://www.bjnews.com.cn/detail/1796475235129791.html",
-      "title": "搭载华为乾崑智驾与全域800V平台，奥迪Q6L e-tron家族覆盖多元纯电出行场景",
-      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
-      "source": "Bjnews",
-      "date": "2026-12-05",
-      "url": "https://www.bjnews.com.cn/detail/1796475235129791.html"
+      "id": "https://www.nbd.com.cn/articles/2026-12-07/4671303.html",
+      "title": "沈海高速起火事故中，一大巴司机发现险情与乘务员紧急叫醒全车乘客，确认都安全后才撤，乘务员：再晚一点我也出不来了，这是我的本职工作",
+      "summary": "沈海高速起火事故中，一大巴司机发现险情与乘务员紧急叫醒全车乘客，确认都安全后才撤，乘务员：再晚一点我也出不来了，这是我的本职工作...",
+      "source": "Nbd_Cn",
+      "date": "2026-12-06",
+      "url": "https://www.nbd.com.cn/articles/2026-12-07/4671303.html"
     },
     {
-      "id": "https://www.ithome.com/1/037/547.htm",
-      "title": "广汽埃安隔空喊话特斯拉比拼辅助驾驶：马斯克称“智驾纽北 2.0”很酷，埃安 N60 曾实现智驾纽北零接管",
-      "summary": "IT之家 12 月 5 日消息，针对特斯拉辅助驾驶（对应 FSD V14.3.8）进入中国市场后的实测表现，广汽集团昊铂埃安 BU 副总裁杨龙今日在微博上公开回应，宣布埃安“应战”，并表示将马上为测试人员提供测试车辆。 在此之前，汽车博主“智能车研究所”在特斯拉辅助驾驶国行版推送当晚，使用一辆 2023 款特斯拉 Model 3 后轮驱动焕新版，在“智驾纽北”路线上完成了夜间一镜到底实测。相关视频...",
-      "source": "Ithome",
-      "date": "2026-12-05",
-      "url": "https://www.ithome.com/1/037/547.htm"
+      "id": "https://post.smzdm.com/p/anv5dgl0/",
+      "title": "吉利发布新车：12月6日正式上市，14.77万元起",
+      "summary": "12月6日消息，吉利旗下星越 L PLUS正式上市，限时先享价14.77万元起。该车是中大型旗舰大五座智混SUV，全系都是i-HEV油电混动，虽然不是绿牌新能源车，但是它的配置很豪华，有空气悬架、后轮转向和激光雷达高阶智驾，包括座舱芯片也是8295旗舰芯......",
+      "source": "Smzdm",
+      "date": "2026-12-06",
+      "url": "https://post.smzdm.com/p/anv5dgl0/"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883837386860673585",
+      "title": "甘肃成县：守好通行路 护好赶路人",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-06",
+      "url": "http://baijiahao.baidu.com/s?id=1883837386860673585"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883835378566796720",
+      "title": "满意，写在烟火人间——邵阳市消防救援支队三年“积跬..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-06",
+      "url": "http://baijiahao.baidu.com/s?id=1883835378566796720"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883833742735206302",
+      "title": "晶采观察｜开局之年新兴赛道活力涌现 澎湃中国经济持..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-06",
+      "url": "http://baijiahao.baidu.com/s?id=1883833742735206302"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/cj/2026/12-06/10743912.shtml",
+      "title": "晶采观察丨开局之年新兴赛道活力涌现 澎湃中国经济持强劲动能",
+      "summary": "这几天，不少人在等珠海航展开幕，期待飞行表演，等候新装备亮相。这场还未启幕的蓝天盛会，背后是一股正在崛起的新力量，也串联起全年中国经济的清晰脉络。这股力量，就是中国经济的新动能：不再依靠扩张规模、铺大摊子，而是依托技术突破、持续创新与稳固的产业链，培育实实在在的新增量。...",
+      "source": "Chinanews",
+      "date": "2026-12-06",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743912.shtml"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261206/herald/1ccc6ad3c9667621aec9a421310a4396.html",
+      "title": "全国首个通港超算跨境专线再扩容，广州超算服务港澳及海外科研团队近500家",
+      "summary": "NewsData报道",
+      "source": "21Jingji",
+      "date": "2026-12-06",
+      "url": "https://www.21jingji.com/article/20261206/herald/1ccc6ad3c9667621aec9a421310a4396.html"
     },
     {
       "id": "https://itwire.com/guest-articles/company-news/hpe-accelerates-secure-self-driving-networking-with-new-agentic-ai-and-security-innovations",
@@ -178,30 +260,6 @@
       "source": "CNBC",
       "date": "2026-12-01",
       "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html"
-    },
-    {
-      "id": "https://timesofindia.indiatimes.com/city/allahabad/mnnit-technocrats-build-self-driving-six-seater-for-campus/articleshow/136300481.cms",
-      "title": "MNNIT technocrats build self-driving six-seater for campus",
-      "summary": "MNNIT students develop CART-95, a six-seater autonomous campus vehicle using LiDAR, precision GPS and AI, showcased at Global Alumni Convention 2026....",
-      "source": "Times of India",
-      "date": "2026-11-30",
-      "url": "https://timesofindia.indiatimes.com/city/allahabad/mnnit-technocrats-build-self-driving-six-seater-for-campus/articleshow/136300481.cms"
-    },
-    {
-      "id": "https://www.dallasnews.com/news/public-safety/article/dallas-autonomous-vehicles-22527346.php",
-      "title": "driving cars filling Dallas streets",
-      "summary": "Dallas has six autonomous vehicle companies operating or testing in the city, records show, with more services and vehicles on the way....",
-      "source": "The Dallas Morning News",
-      "date": "2026-11-30",
-      "url": "https://www.dallasnews.com/news/public-safety/article/dallas-autonomous-vehicles-22527346.php"
-    },
-    {
-      "id": "https://www.theverge.com/transportation/1042151/waymo-highway-ban-ai-safety-recalls",
-      "title": "Waymo conquered city streets - why does it keep stumbling on freeways?",
-      "summary": "Waymo has paused US freeway rides after a California DMV ban and 11 construction-zone violations exposed high-speed blind spots in its autonomous driving....",
-      "source": "The Verge",
-      "date": "2026-11-26",
-      "url": "https://www.theverge.com/transportation/1042151/waymo-highway-ban-ai-safety-recalls"
     }
   ]
 }
