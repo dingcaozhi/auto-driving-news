@@ -1,193 +1,209 @@
 {
-  "lastUpdated": "2026-12-08 10:40:37",
-  "totalCount": 38,
+  "lastUpdated": "2026-12-09 10:53:47",
+  "totalCount": 33,
   "sources": {
     "Bilibili": 5,
-    "Nbd_Cn": 1,
-    "Smzdm": 5,
+    "Chineseherald_Co_Nz": 2,
+    "News_Baidu": 9,
+    "Gmw": 2,
     "Smm_Cn": 2,
-    "Abc_Net": 1,
-    "News_Baidu": 2,
-    "Investing_Cn": 1,
-    "Gmw": 1,
-    "Seeking Alpha": 2,
-    "EUROPE SAYS": 1,
+    "Hupu": 1,
+    "21Jingji": 1,
+    "Nbd_Cn": 1,
     "iTWire": 1,
-    "Investor's Business Daily": 1,
     "CNET": 1,
-    "BGR": 1,
     "The News International": 1,
     "TechRadar": 1,
-    "InvenGlobal": 2,
     "The Verge": 2,
     "The Manila Times": 1,
     "CNBC": 1,
     "Times of India": 1,
-    "The Dallas Morning News": 1,
-    "The Canberra Times": 1,
-    "Los Angeles Times": 1,
-    "Business Insider": 1
+    "The Dallas Morning News": 1
   },
   "news": [
     {
-      "id": "https://www.bilibili.com/video/BV1cikUzwENS",
-      "title": "【B站】男子高速路开着“智驾”人却睡着，经过借道施工路段时，径直冲入施工区域，撞得车子腾空而起。交警提醒：智能驾驶不是自动驾驶，一定时刻保持清醒，盯紧路况！",
+      "id": "https://www.bilibili.com/video/BV1q2kDzwEXp",
+      "title": "【B站】自动驾驶+自动躲怪+瞬间加速",
+      "summary": "-...",
+      "source": "Bilibili",
+      "date": "2026-12-09",
+      "url": "https://www.bilibili.com/video/BV1q2kDzwEXp"
+    },
+    {
+      "id": "https://www.bilibili.com/video/BV17yCFzxE74",
+      "title": "【B站】马斯克将推出，完全自动驾驶运输车！外形简直太科幻了！",
       "summary": "B站视频",
       "source": "Bilibili",
-      "date": "2026-12-08",
-      "url": "https://www.bilibili.com/video/BV1cikUzwENS"
+      "date": "2026-12-09",
+      "url": "https://www.bilibili.com/video/BV17yCFzxE74"
+    },
+    {
+      "id": "https://www.bilibili.com/video/BV1Q2hw6qEPy",
+      "title": "【B站】用特斯拉满血FSD连续自动驾驶24小时会发生什么？",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-12-09",
+      "url": "https://www.bilibili.com/video/BV1Q2hw6qEPy"
+    },
+    {
+      "id": "https://www.bilibili.com/video/BV19gCFzmEUQ",
+      "title": "【B站】特斯拉 FSD v14 正式版来了，中国智驾还领先吗？",
+      "summary": "特斯拉 FSD v14 正式入华！周末在42Mark 智驾科目三魔鬼路中夜战华为 ADS5，白天对照国内 12 套智驾及人驾，再结合美国、韩国的亲身体验，本期视频我们聊聊 FSD v14 正式版的阉割、水土不服、实力与价格。6.4 万元的 FSD，到底在中国什么水平？值不值得买？...",
+      "source": "Bilibili",
+      "date": "2026-12-09",
+      "url": "https://www.bilibili.com/video/BV19gCFzmEUQ"
     },
     {
       "id": "https://www.bilibili.com/video/BV13osx64EhN",
       "title": "【B站】【GTA6】自动驾驶开启方法",
       "summary": "B站视频",
       "source": "Bilibili",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "url": "https://www.bilibili.com/video/BV13osx64EhN"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1x9kQzjErS",
-      "title": "【B站】特斯拉FSD V14正式落地！是纯血版吗？国产智驾能应对吗？",
-      "summary": "特斯拉 FSD V14 在国内正式推送！买断价6万4，它到了国内开得怎么样，哪些老车能升级？\n这期从首批公开路测聊起，拆解特斯拉的纯视觉方案，再看看华为、小鹏、理想、比亚迪各自走了什么路...",
-      "source": "Bilibili",
+      "id": "https://www.chineseherald.co.nz/news/international/spain-year-end-security-concerns/",
+      "title": "从打劫食品店，到校门口砸车，西班牙年底治安堪忧？",
+      "summary": "NewsData报道",
+      "source": "Chineseherald_Co_Nz",
       "date": "2026-12-08",
-      "url": "https://www.bilibili.com/video/BV1x9kQzjErS"
+      "url": "https://www.chineseherald.co.nz/news/international/spain-year-end-security-concerns/"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1ockxzdEeJ",
-      "title": "【B站】“智动驾驶”，不是自动驾驶！",
-      "summary": "-...",
-      "source": "Bilibili",
-      "date": "2026-12-08",
-      "url": "https://www.bilibili.com/video/BV1ockxzdEeJ"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV1RqcNzxENr",
-      "title": "【B站】【硬核】2026自动驾驶技术全景：世界模型、VLA与车路协同",
-      "summary": "你以为自动驾驶的终极对决，是特斯拉的摄像头和Waymo的激光雷达之争？恰恰相反。这背后，是一场关于AI大脑的认知革命。朋友们，欢迎来到数字学府，让知识看得见，听得懂。今天，我们将一起潜入2026年的科技前沿，揭开自动驾驶技术全景的神秘面纱，看看当汽车拥有了“预见未来”的大脑，我们的出行将被如何彻底重...",
-      "source": "Bilibili",
-      "date": "2026-12-08",
-      "url": "https://www.bilibili.com/video/BV1RqcNzxENr"
-    },
-    {
-      "id": "https://www.nbd.com.cn/articles/2026-12-07/4672153.html",
-      "title": "霍尔木兹海峡三艘油轮爆炸；与SpaceX终止合并谈判，特斯拉跌超10%；中科院通报有偿进入“中国天眼”；央行连续25个月增持黄金丨每经早参",
-      "summary": "霍尔木兹海峡三艘油轮爆炸；与SpaceX终止合并谈判，特斯拉跌超10%；中科院通报有偿进入“中国天眼”；央行连续25个月增持黄金丨每经早参...",
-      "source": "Nbd_Cn",
-      "date": "2026-12-07",
-      "url": "https://www.nbd.com.cn/articles/2026-12-07/4672153.html"
-    },
-    {
-      "id": "https://post.smzdm.com/p/arzlpm3g/",
-      "title": "马斯克两家公司谈崩了：特斯拉与SpaceX终止合并，3.4万亿美元大案卡在了估值上",
-      "summary": "当地时间12月7日，特斯拉与SpaceX分别向美国证券交易委员会提交文件，宣布终止潜在业务合并的谈判，双方为此成立的特别委员会随即解散，特斯拉聘请的顾问也已终止聘用。双方给出的理由几乎一致：特斯拉文件......",
-      "source": "Smzdm",
-      "date": "2026-12-07",
-      "url": "https://post.smzdm.com/p/arzlpm3g/"
-    },
-    {
-      "id": "https://news.smm.cn/news/OEH2CKGDEKTJDTTVCVYVYPKIUD4O5FTCMNWIXUI",
-      "title": "AI数据中心狂囤存储芯片 全球车企重金保供严防新一轮“缺芯”",
-      "summary": "全球汽车制造商正投入巨额资金，竭力避免再度陷入半导体短缺的困境。 人工智能数据中心的需求激增，引发存储芯片出现罕见的供应紧张。福特、本田等车企今年合计耗费数亿美元，全力保障零部件供应。斯巴鲁因芯片库存不足，今秋被迫让其美国唯一工厂停产数日。与此同时，芯片制造商对汽车行业缺乏同情，其产能正优先流向出价...",
-      "source": "Smm_Cn",
-      "date": "2026-12-07",
-      "url": "https://news.smm.cn/news/OEH2CKGDEKTJDTTVCVYVYPKIUD4O5FTCMNWIXUI"
-    },
-    {
-      "id": "https://www.abc.net.au/chinese/2026-12-08/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107470352",
-      "title": "美中科技战扩展至人形机器人领域 中国企业主导全球市场",
-      "summary": "它们曾与海地的士兵并肩行动,在日本搬运行李，还在迪拜协助警方巡逻。 如今，中国中央电视台（CCTV）播出的最新画面让外界得以一窥北京眼中这项技术的未来——人形机器人士兵。 这款机器人由国有军工企业中国北方工业集团（Norinco）生产，画面显示它匍匐钻过铁丝网，并与四足“机器狼”一起投放模拟炸药。 报道没有说明这款机器人能否自主作业，也没有透露已生产多少台。 这段画面公开的几天前，中国刚宣布对重型...",
-      "source": "Abc_Net",
-      "date": "2026-12-07",
-      "url": "https://www.abc.net.au/chinese/2026-12-08/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107470352"
-    },
-    {
-      "id": "https://post.smzdm.com/p/ak8odq9r/",
-      "title": "马斯克自己的两家公司，为什么合并也谈不拢？",
-      "summary": "2026年12月7日（美东时间），特斯拉和SpaceX分别向美国SEC提交文件，宣布终止两家公司之间的业务合并谈判，理由是未能就包括估值在内的交易条款达成一致，特斯拉同步解散了负责此事的特别委员会并终止顾问聘用。这桩据英国《金融时报》报道涉及约3.5万亿......",
-      "source": "Smzdm",
-      "date": "2026-12-07",
-      "url": "https://post.smzdm.com/p/ak8odq9r/"
-    },
-    {
-      "id": "https://news.smm.cn/news/RBDEYFM3FFODVNS5SHF3VPCQWIXKZVT5DVFVTIY",
-      "title": "比亚迪：海外新能源汽车渗透率约15% 对公司而言是巨大的机遇",
-      "summary": "SMM 12月8日讯：近日，比亚迪发布投资者活动记录表，其中被问及对全球汽车市场的整体看法，比亚迪表示，对于比亚迪而言，我们是全球新能源汽车的领导者。我们不仅按“中国与海外”来划分市场，更按“新能源汽车与传统燃油车”来看待。今年中国市场的新能源汽车渗透率已经超过60%。这意味着市场和消费者越来越青睐...",
-      "source": "Smm_Cn",
-      "date": "2026-12-07",
-      "url": "https://news.smm.cn/news/RBDEYFM3FFODVNS5SHF3VPCQWIXKZVT5DVFVTIY"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1883928057133434344",
-      "title": "珠海航展首日！首次向公众开放的183珠海舰有哪些升..",
+      "id": "http://baijiahao.baidu.com/s?id=1884023522608372845",
+      "title": "马斯克最新访谈释放重磅预言：AI奇点已经到来 Sp..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-07",
-      "url": "http://baijiahao.baidu.com/s?id=1883928057133434344"
+      "date": "2026-12-08",
+      "url": "http://baijiahao.baidu.com/s?id=1884023522608372845"
     },
     {
-      "id": "https://cn.investing.com/news/transcripts/article-93CH-3703317",
-      "title": "Cartrack出席Raymond James大会：聚焦增长、AI与战略深耕",
-      "summary": "NewsData报道",
-      "source": "Investing_Cn",
-      "date": "2026-12-07",
-      "url": "https://cn.investing.com/news/transcripts/article-93CH-3703317"
-    },
-    {
-      "id": "https://post.smzdm.com/p/al34qrk8/",
-      "title": "长春工厂产能利用率跌破10%：奥迪电动车还能买吗？先把工厂和车分开",
-      "summary": "还能买，但你得先把两件事分开：长春工厂的低开工，不等于你买的车会没人管，更不等于奥迪退出中国；它真正改变的是价格和风险结构——现在你可以用很低的折扣买到一辆奥迪电动车，代价是接受残值跌得更快和产品线收缩的不确定性。11月23日德国《商报》报道后，这座奥迪......",
-      "source": "Smzdm",
-      "date": "2026-12-07",
-      "url": "https://post.smzdm.com/p/al34qrk8/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/axk643m9/",
-      "title": "特斯拉与SpaceX终止合并谈判：史上最大并购为何卡在估值上",
-      "summary": "特斯拉和SpaceX的世纪合并，黄了。2026年12月7日，马斯克旗下的电动汽车公司与火箭公司分别向美国证券交易委员会（SEC）提交文件，宣布终止有关潜在业务合并的谈判；两家各自成立的特别委员会一直在......",
-      "source": "Smzdm",
-      "date": "2026-12-07",
-      "url": "https://post.smzdm.com/p/axk643m9/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/ak8odqv8/",
-      "title": "铁皮终于有脸了，失落节点C-14值不值16,500日元",
-      "summary": "11 月下旬，Takara Tomy 的失落节点 C-14 铁皮在日本开卖，官方定价 16,500 日元，按现在的汇率折人民币六百八上下。这只铁皮最扎眼的地方，是它终于长了一张脸。那张官图我看第一眼也愣了一下，可动反倒排在后面。失落节点是 Missing......",
-      "source": "Smzdm",
-      "date": "2026-12-07",
-      "url": "https://post.smzdm.com/p/ak8odqv8/"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1883934898733575690",
-      "title": "视频丨陆海空三军现役主战装备集中亮相 珠海航展开幕..",
+      "id": "http://baijiahao.baidu.com/s?id=1884024426218639248",
+      "title": "视频丨小时候骑在父亲肩上仰望 长大后他驾战鹰飞过家..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-07",
-      "url": "http://baijiahao.baidu.com/s?id=1883934898733575690"
+      "date": "2026-12-08",
+      "url": "http://baijiahao.baidu.com/s?id=1884024426218639248"
     },
     {
-      "id": "https://news.gmw.cn/2026-12/08/content_39143200.htm",
-      "title": "以党的组织优势提升高校人才链韧性",
-      "summary": "以党的组织优势提升高校人才链韧性【建设教育强国·教育笔谈】作者：姜泽廷（中国政法大学党委书记）党的二十届五中全会对健全严密组织体系、...",
+      "id": "http://baijiahao.baidu.com/s?id=1884030617860231432",
+      "title": "港股市场明年IPO活跃度或延续",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-08",
+      "url": "http://baijiahao.baidu.com/s?id=1884030617860231432"
+    },
+    {
+      "id": "https://news.gmw.cn/2026-12/09/content_39144890.htm",
+      "title": "产业兴 百姓富 家园美——甘肃临夏州加快推动高质量发展",
+      "summary": "“花儿嘛爱的是青山，牛羊嘛爱的是草山；老百姓获得的幸福感，来自嘛美临夏的发展……”一首歌道出了甘肃省临夏州各族群众的心声。...",
       "source": "Gmw",
-      "date": "2026-12-07",
-      "url": "https://news.gmw.cn/2026-12/08/content_39143200.htm"
+      "date": "2026-12-08",
+      "url": "https://news.gmw.cn/2026-12/09/content_39144890.htm"
     },
     {
-      "id": "https://seekingalpha.com/article/4975514-spacex-tesla-merger-called-off-time-to-buy-both",
-      "title": "SpaceX-Tesla Merger Called Off: Time To Buy Both",
-      "summary": "Tesla, Inc., and SpaceX bullcase after merger talks end over valuation: FSD supports Tesla's 64.11x 2029 multiple; orbital data centers support SpaceX's 14.24x....",
-      "source": "Seeking Alpha",
-      "date": "2026-12-07",
-      "url": "https://seekingalpha.com/article/4975514-spacex-tesla-merger-called-off-time-to-buy-both"
+      "id": "https://news.gmw.cn/2026-12/09/content_39144895.htm",
+      "title": "乘“新”而上 向“优”而行——中国经济展现强大韧性与活力",
+      "summary": "NewsData报道",
+      "source": "Gmw",
+      "date": "2026-12-08",
+      "url": "https://news.gmw.cn/2026-12/09/content_39144895.htm"
     },
     {
-      "id": "https://www.europesays.com/3426802/",
-      "title": "Elon Musk Confirms Tesla HW3 Vehicles Will Not Receive FSD Upgrade - Official Scam Admission",
-      "summary": "Great news! Chinese users have finally received the FSD rollout:...",
-      "source": "EUROPE SAYS",
-      "date": "2026-12-07",
-      "url": "https://www.europesays.com/3426802/"
+      "id": "http://baijiahao.baidu.com/s?id=1883972935584013604",
+      "title": "冲刺万亿，南昌招商为何盯上“三类资本”",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-08",
+      "url": "http://baijiahao.baidu.com/s?id=1883972935584013604"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884029833703546189",
+      "title": "视频丨中国航展迎来专业观众开放日 多领域创新成果首..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-08",
+      "url": "http://baijiahao.baidu.com/s?id=1884029833703546189"
+    },
+    {
+      "id": "https://news.smm.cn/news/HJMFIUKOEYGCP63LAE42XFR4JNCBXALAF3D4XOA",
+      "title": "【SMM钢铁】日本14家车企将统一钢铁、再生塑料与线束规格",
+      "summary": "日本汽车工业协会（JAMA）14家会员车企于11月19日宣布，将与零部件供应商共同制定钢铁、再生塑料与线束的通用规格。驱动因素在于复杂度：日本车型使用的线束规格约达7万种，每一种变体都需要专用工装和作业指令，且线束装配仍大量依赖人工，规格越多，出错概率与成本就越高。在钢铁方面，若多家车企向钢厂采购同一牌号与规格，钢厂可更高效地安排生产并减少材料浪费。标准还细化到混动与电动车高压线束所用橙色的色号等...",
+      "source": "Smm_Cn",
+      "date": "2026-12-08",
+      "url": "https://news.smm.cn/news/HJMFIUKOEYGCP63LAE42XFR4JNCBXALAF3D4XOA"
+    },
+    {
+      "id": "https://news.smm.cn/news/YNOAMQJZN7F2GN4ZNQRYEKHQ6HD7URB74G2BCWY",
+      "title": "机器人预期加持 电机板块逆势上涨 华新精科、迪贝电气涨停【SMM快讯】",
+      "summary": "SMM12月9日讯： 12月9日，A股三大指数集体走弱，电机板块逆势走强。截至当日13:17分左右，电机Ⅱ行业板块涨1.13%，华新精科、迪贝电气涨停，中电电机、江苏雷利、卧龙电驱、奕帆传动以及方正电机等涨幅居前。人形机器人量产预期升温、部分资金从整机切向关节电机等上游零部件，是本轮电机板块逆势走强...",
+      "source": "Smm_Cn",
+      "date": "2026-12-08",
+      "url": "https://news.smm.cn/news/YNOAMQJZN7F2GN4ZNQRYEKHQ6HD7URB74G2BCWY"
+    },
+    {
+      "id": "https://www.chineseherald.co.nz/news/lifestyle/learner-drivers-overhaul/",
+      "title": "新西兰驾考迎重大改革！Learner驾照持有时间减半",
+      "summary": "通过新推出的认证驾驶课程，新手司机持有学习驾照（Learner Licence）的最短时间将从12个月减半至6个月。...",
+      "source": "Chineseherald_Co_Nz",
+      "date": "2026-12-08",
+      "url": "https://www.chineseherald.co.nz/news/lifestyle/learner-drivers-overhaul/"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884017139049672834",
+      "title": "风雪为令，湖北交警斗冰雪、保畅通",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-08",
+      "url": "http://baijiahao.baidu.com/s?id=1884017139049672834"
+    },
+    {
+      "id": "https://bbs.hupu.com/644510036.html",
+      "title": "[流言板]太阳报独家：虽无球迷围堵，曼联仍让球员驾车“分散到场”",
+      "summary": "虎扑12月09日讯 太阳报曼联首席记者SamuelLuckhurst的独家报道，曼联球员各自驾车前往老特拉福德球场，备战对阵莱比锡...",
+      "source": "Hupu",
+      "date": "2026-12-08",
+      "url": "https://bbs.hupu.com/644510036.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884020661063082492",
+      "title": "万水千山的跋涉，只为落地有声的兑现",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-08",
+      "url": "http://baijiahao.baidu.com/s?id=1884020661063082492"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884027215581947241",
+      "title": "凌晨1点，一外卖小哥冲进派出所，从包里接连掏出两个..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-08",
+      "url": "http://baijiahao.baidu.com/s?id=1884027215581947241"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1883998902513603337",
+      "title": "以雪为令！定西公安浴“雪”奋战保平安",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-08",
+      "url": "http://baijiahao.baidu.com/s?id=1883998902513603337"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261209/c9b9d1489b04a45c796f1eefb7e62446.html",
+      "title": "前三季增量相当于一中等国家年GDP总量 中国经济的潜力与底气",
+      "summary": "NewsData报道",
+      "source": "21Jingji",
+      "date": "2026-12-08",
+      "url": "https://www.21jingji.com/article/20261209/c9b9d1489b04a45c796f1eefb7e62446.html"
+    },
+    {
+      "id": "https://www.nbd.com.cn/articles/2026-12-08/4673218.html",
+      "title": "造车下半场，广东拿什么争“第一”？",
+      "summary": "图片来源：摄图网_373171096AI浪潮下，造车的下半场是智能化。12月4日，特斯拉相关辅助驾驶功能完成国内审批，并通过OTA正式向用户推送。在此之前的2026广州车展上，问界、启境等多个汽车品牌...",
+      "source": "Nbd_Cn",
+      "date": "2026-12-08",
+      "url": "https://www.nbd.com.cn/articles/2026-12-08/4673218.html"
     },
     {
       "id": "https://itwire.com/guest-articles/company-news/hpe-accelerates-secure-self-driving-networking-with-new-agentic-ai-and-security-innovations",
@@ -198,36 +214,12 @@
       "url": "https://itwire.com/guest-articles/company-news/hpe-accelerates-secure-self-driving-networking-with-new-agentic-ai-and-security-innovations"
     },
     {
-      "id": "https://www.investors.com/news/tesla-fsd-full-self-driving-elon-musk-china-robotaxi-autonomous-vehicle/",
-      "title": "Tesla FSD Nears China Launch; Elon Musk Makes HW3 Promise",
-      "summary": "The updates are initial efforts to settle long-standing questions about the development of Tesla's self-driving software....",
-      "source": "Investor's Business Daily",
-      "date": "2026-12-04",
-      "url": "https://www.investors.com/news/tesla-fsd-full-self-driving-elon-musk-china-robotaxi-autonomous-vehicle/"
-    },
-    {
       "id": "https://www.cnet.com/home/electric-vehicles/ford-fathom-ev-latitude-ai-hands-free-highway-assist-data-centers/",
       "title": "Ford Fathom EV to Feature Ramp",
       "summary": "Ford’s Latitude AI subsidiary says over-the-air updates will extend hands-free driving to more roads after launch, building toward point-to-point autonomous trips....",
       "source": "CNET",
       "date": "2026-12-03",
       "url": "https://www.cnet.com/home/electric-vehicles/ford-fathom-ev-latitude-ai-hands-free-highway-assist-data-centers/"
-    },
-    {
-      "id": "https://seekingalpha.com/article/4974547-tesla-betting-on-unwritten-spacex-terms",
-      "title": "Tesla: Betting On Unwritten SpaceX Terms",
-      "summary": "Tesla, Inc.'s improving business, $20 billion 2026 capex guidance, and 1.74 million FSD subscribers are set against uncertain SpaceX merger terms....",
-      "source": "Seeking Alpha",
-      "date": "2026-12-03",
-      "url": "https://seekingalpha.com/article/4974547-tesla-betting-on-unwritten-spacex-terms"
-    },
-    {
-      "id": "https://www.bgr.com/2331925/tesla-self-driving-senior-drivers-safety-record-explained/",
-      "title": "Tesla's FSD Feature May Be Popular With Seniors, But You Should Know About Its Safety Record",
-      "summary": "Tesla's FSD feature is popular with seniors, but its safety record may be enough to raise concerns. Hundreds of accidents have occurred with FSD engaged....",
-      "source": "BGR",
-      "date": "2026-12-03",
-      "url": "https://www.bgr.com/2331925/tesla-self-driving-senior-drivers-safety-record-explained/"
     },
     {
       "id": "https://www.thenews.com.pk/latest/1426098-motional-launches-fully-driverless-robotaxis-on-uber-in-las-vegas",
@@ -246,28 +238,28 @@
       "url": "https://www.techradar.com/vehicle-tech/self-driving-vehicles/new-york-bans-monthly-subscription-fees-for-built-in-car-features-but-autonomous-driving-is-a-glaring-loophole"
     },
     {
-      "id": "https://www.invenglobal.com/articles/29389/using-same-technique-as-tesla-fsd-groktimus-plays-diablo-iv-by-watching-the-screen",
-      "title": "Using Same Technique as Tesla FSD, 'Groktimus' Plays Diablo IV by Watching the Screen",
-      "summary": "'Groktimus', a real-time computer-use model jointly developed by SpaceX Superintelligence and Tesla Superintelligence, played the new season of Diablo IV live....",
-      "source": "InvenGlobal",
-      "date": "2026-12-02",
-      "url": "https://www.invenglobal.com/articles/29389/using-same-technique-as-tesla-fsd-groktimus-plays-diablo-iv-by-watching-the-screen"
-    },
-    {
-      "id": "https://www.invenglobal.com/articles/29389/using-the-same-technique-as-tesla-fsd-groktimus-plays-diablo-iv-by-watching-the-screen",
-      "title": "Using the Same Technique as Tesla FSD, 'Groktimus' Plays Diablo IV by Watching the Screen",
-      "summary": "'Groktimus', a real-time computer-use model jointly developed by SpaceX Super Intelligence and Tesla Super Intelligence, played the new season of 'Diablo IV' live....",
-      "source": "InvenGlobal",
-      "date": "2026-12-02",
-      "url": "https://www.invenglobal.com/articles/29389/using-the-same-technique-as-tesla-fsd-groktimus-plays-diablo-iv-by-watching-the-screen"
-    },
-    {
       "id": "https://www.theverge.com/transportation/1048349/waymo-taps-amds-chips-to-help-power-its-robotaxi-brain",
       "title": "Waymo taps AMD’s chips to help power its robotaxi ‘brain’.",
       "summary": "We already knew Waymo was using AMD’s chips, but the new agreement finally clarifies the chipmaker’s exact role. Waymo says it’s deploying AMD’s energy-efficient, high-performance x86 embedded process...",
       "source": "The Verge",
       "date": "2026-12-01",
       "url": "https://www.theverge.com/transportation/1048349/waymo-taps-amds-chips-to-help-power-its-robotaxi-brain"
+    },
+    {
+      "id": "https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/kodiak-ai-publishes-2026-voluntary-safety-self-assessment-as-it-prepares-to-launch-unsupervised-autonomous-highway-operations-by-end-of-year/2481181",
+      "title": "Kodiak AI Publishes 2026 Voluntary Safety Self-Assessment As It Prepares To Launch Unsupervised Autonomous Highway Operations By End Of Year",
+      "summary": "The Safety Report details the rigorous engineering, testing and operational protocols behind the company’s autonomous driving technology...",
+      "source": "The Manila Times",
+      "date": "2026-12-01",
+      "url": "https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/kodiak-ai-publishes-2026-voluntary-safety-self-assessment-as-it-prepares-to-launch-unsupervised-autonomous-highway-operations-by-end-of-year/2481181"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+      "title": "Xpeng wants to sell its Turing AI chips to rivals",
+      "summary": "Xpeng is opening its Turing chips, AI models and autonomous-driving systems to outside partners, including automakers and robotics companies....",
+      "source": "CNBC",
+      "date": "2026-12-01",
+      "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html"
     }
   ]
 }
