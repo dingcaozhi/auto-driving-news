@@ -1,213 +1,143 @@
 {
-  "lastUpdated": "2026-12-10 14:06:03",
-  "totalCount": 33,
+  "lastUpdated": "2026-12-11 14:41:38",
+  "totalCount": 23,
   "sources": {
-    "21Jingji": 1,
-    "Smzdm": 5,
-    "Ithome": 2,
+    "Prnasia": 2,
     "News_Baidu": 3,
-    "Smm_Cn": 1,
-    "99_Cn": 1,
-    "Zaobao": 1,
-    "Chinanews": 1,
-    "Southcn": 1,
-    "Fx168News": 1,
-    "Jiemian": 1,
-    "Bilibili": 5,
+    "Chinanews": 3,
+    "Jiemian": 2,
+    "Iimedia_Cn": 1,
+    "Woshipm": 1,
+    "21Jingji": 1,
+    "CNET": 2,
+    "The Financial Express": 1,
     "The Manila Times": 2,
     "iTWire": 1,
-    "CNET": 1,
     "The News International": 1,
     "TechRadar": 1,
     "The Verge": 1,
-    "CNBC": 1,
-    "Times of India": 1,
-    "The Dallas Morning News": 1
+    "CNBC": 1
   },
   "news": [
     {
-      "id": "https://www.21jingji.com/article/20261210/herald/f39f10c82277aeb413d004cbe42e4cb9.html",
-      "title": "“为了抢票定了8个闹钟”！从军迷狂欢到全民奔赴，中国航展为何“一票难求”？",
-      "summary": "NewsData报道",
-      "source": "21Jingji",
-      "date": "2026-12-10",
-      "url": "https://www.21jingji.com/article/20261210/herald/f39f10c82277aeb413d004cbe42e4cb9.html"
+      "id": "https://www.prnasia.com/story/560218-1.shtml",
+      "title": "Elektrobit 亮相 CES 2027，展示软件定义智能出行新进展",
+      "summary": "现场演示将呈现整车厂如何依托开放软件底座、集成自动化与虚拟化技术，对现有车辆架构进行现代化升级，解锁更多智能出行新场景 德国纽伦堡2026年12月11日 /美通社/ -- 在 2027 年国际消费电子展（CES 2027）上，Elektrobit 将展示汽车制造商如何依托久经汽车行业验证的软件底座，推动现有车辆架构持续演进，并将智能软件规模化应用于软件定义汽车（SDV）及其他软件定义机器中。 El...",
+      "source": "Prnasia",
+      "date": "2026-12-11",
+      "url": "https://www.prnasia.com/story/560218-1.shtml"
     },
     {
-      "id": "https://post.smzdm.com/p/a70gnpmd/",
-      "title": "6.4万、没有订阅：特斯拉国行FSD只给HW4，还要等2到6周",
-      "summary": "12月4日晚上，特斯拉中国开始分批推送新版软件，版本号 2026.26.300.12 和 2026.14.300.5。憋了多年的那套东西终于落地，但名字换了——官方现在叫它「特斯拉辅助驾驶套件」。理由很硬：L2 级，不允许用\"自动驾驶\"这个词。知乎钛媒体......",
-      "source": "Smzdm",
-      "date": "2026-12-10",
-      "url": "https://post.smzdm.com/p/a70gnpmd/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/am9o83ok/",
-      "title": "8.5米的大块头也能自己开了！文远知行发布L4级无人巴士 用了8颗激光雷达",
-      "summary": "快科技12月10日消息，据文远知行官方消息，12月9日，文远知行携手广州公交集团下属智驾未来、广汽领程、厦门金旅，正式发布新一代L4级自动驾驶巴士Robobus LQR。与常见的小型无人接驳车不同，L......",
-      "source": "Smzdm",
-      "date": "2026-12-10",
-      "url": "https://post.smzdm.com/p/am9o83ok/"
-    },
-    {
-      "id": "https://www.ithome.com/1/039/618.htm",
-      "title": "文远知行发布升级版 RobobusLQR，有望成为广州自动驾驶公交主力车型",
-      "summary": "IT之家 12 月 10 日消息，12 月 9 日，文远知行联合广州公交集团下属智驾未来、广汽领程、厦门金旅，正式发布升级版 RobobusLQR。 据介绍，新品围绕真实公交运营需求，LQR 在第一代车型基础上完成系统迭代、空间优化与安全冗余升级。8.5 米车身提供宽敞的乘坐空间，满足城市公交的运载需求。垂直化车头设计进一步优化视野、减少视觉盲区，更好适应复杂城市道路。 同时，LQR 配置 4 颗...",
-      "source": "Ithome",
-      "date": "2026-12-10",
-      "url": "https://www.ithome.com/1/039/618.htm"
-    },
-    {
-      "id": "https://post.smzdm.com/p/al34l880/",
-      "title": "欧洲最新E-NCAP测试成绩出炉！6款中国车集体拿五星 欧洲一本土品牌垫底",
-      "summary": "快科技12月10日消息，日前，欧洲新车安全评鉴协会（Euro NCAP）公布了最新一批汽车安全测试成绩，共有12款车型参与测试，其中11款获得最高五星安全评级。中国汽车品牌此次表现亮眼，参与测试的6款......",
-      "source": "Smzdm",
-      "date": "2026-12-10",
-      "url": "https://post.smzdm.com/p/al34l880/"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1884149952758312100",
-      "title": "“为了抢票定了8个闹钟”！从军迷狂欢到全民奔赴，中..",
+      "id": "http://baijiahao.baidu.com/s?id=1884241465456806462",
+      "title": "云岩经开区“双引擎”驱动产业突围成势",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-10",
-      "url": "http://baijiahao.baidu.com/s?id=1884149952758312100"
+      "date": "2026-12-11",
+      "url": "http://baijiahao.baidu.com/s?id=1884241465456806462"
     },
     {
-      "id": "https://news.smm.cn/news/ZCNVZL5CMP2YJUF64HXFVKLFIZMZEOUVS7WVXQA",
-      "title": "【12.10锂电快讯】山东：推进低空装备等项目建设 常态化开展新型电池等产业对接",
-      "summary": "【天能股份：新技术、新赛道的培育周期普遍较长，部分业务尚处在培育爬坡阶段】天能股份在2026年第三季度业绩说明会中介绍，公司上市以来布局氢能、锂电、钠电、储能等方向，是基于动力电池行业长期技术迭代趋势所做的战略储备。新技术、新赛道的培育周期普遍较长，前期需要持续投入研发、产能与市场验证，目前部分业务...",
-      "source": "Smm_Cn",
-      "date": "2026-12-10",
-      "url": "https://news.smm.cn/news/ZCNVZL5CMP2YJUF64HXFVKLFIZMZEOUVS7WVXQA"
-    },
-    {
-      "id": "https://nv.99.com.cn/nxxl/3145991.htm",
-      "title": "美国人的典型性格特点？文化观察与理性认知",
-      "summary": "不少国内民众对美国人的性格认知多来自好莱坞影视剧、网络碎片化内容，很容易形成“非黑即白”的片面判断。实际上美国人的性格形成受清教传统、移民文化、社会制度等多重因素影响，存在鲜明的共性特征与个体差异，本文将通过结构化梳理，帮助读者建立对美国人性格的理性、全面认知。 美国人真的都崇尚个人主义吗？ 个人主义的文化根源:根据皮尤研究中心2023年全球价值观调查数据，78%的美国成年受访者认为“个人自主选择...",
-      "source": "99_Cn",
-      "date": "2026-12-10",
-      "url": "https://nv.99.com.cn/nxxl/3145991.htm"
-    },
-    {
-      "id": "https://www.ithome.com/1/039/606.htm",
-      "title": "本田 6 年来首次换帅：49 岁四竈真人将于 2027 年 4 月 1 日出任社长",
-      "summary": "IT之家 12 月 10 日消息，本田今日宣布，董事会已决定由现任董事、执行役四竈真人出任董事、代表执行役社长，现任社长三部敏宏转任董事、会长，两项人事均于 2027 年 4 月 1 日生效。 据《读卖新闻》《朝日新闻》报道，四竈真人现年 49 岁，2002 年加入本田，长期在开发部门任职。他先从事发动机开发，之后转任自动驾驶技术开发负责人，并在 2021 年为 L3 级自动驾驶技术的实用化做出了...",
-      "source": "Ithome",
-      "date": "2026-12-10",
-      "url": "https://www.ithome.com/1/039/606.htm"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1884145003197209478",
-      "title": "广袤县域，消费更融合（大数据观察·县..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-10",
-      "url": "http://baijiahao.baidu.com/s?id=1884145003197209478"
-    },
-    {
-      "id": "https://www.zaobao.com.sg/news/china/story20261210-10132035",
-      "title": "美众院通过法案 拟禁止中国汽车进入美国至少至2042年",
-      "summary": "美国众议院通过一项获两党支持的法案，拟禁止中国汽车在美国进口、销售或生产至少15年，以保护美国本土汽车产业及维护国家安全。但法案在参议院仍面临阻力，能否最终成法尚不明朗。...",
-      "source": "Zaobao",
-      "date": "2026-12-10",
-      "url": "https://www.zaobao.com.sg/news/china/story20261210-10132035"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/gn/2026/12-10/10745912.shtml",
-      "title": "从中国航展看强军之路",
-      "summary": "空军歼-35A中型隐身战斗机、陆军直-20突击型直升机、海军歼-15T舰载战斗机……当战机列阵，铁翼破云，发动机的轰鸣再次震动珠海金湾机场上空，第十六届中国航展于12月7日正式开幕，成为世界瞩目的焦点。...",
+      "id": "https://www.chinanews.com.cn/sh/2026/12-11/10746715.shtml",
+      "title": "西藏拉萨：严查交通违法乱象 筑牢道路安全防线",
+      "summary": "中新网拉萨12月11日电 (贡嘎来松)10日，西藏自治区拉萨市公安局举行“严查交通违法乱象筑牢道路安全防线”新闻发布会，通报全市道路交通安全治理工作情况。拉萨市公安局党委副书记、新闻发言人梁光文介绍，今年拉萨交管部门坚持人民至上、生命至上，统筹防风险、保安全、护畅通、惠民生，推动交通治理由单一路面管控向多部门源头协同治理转变，全市道路交通安全形势持续稳定向好。...",
       "source": "Chinanews",
-      "date": "2026-12-10",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745912.shtml"
+      "date": "2026-12-11",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746715.shtml"
     },
     {
-      "id": "https://news.southcn.com/node_26a1a987ce/00330f4375.shtml",
-      "title": "新装备扎堆首展首飞！珠海航展看见航空新高度",
-      "summary": "NewsData报道",
-      "source": "Southcn",
-      "date": "2026-12-10",
-      "url": "https://news.southcn.com/node_26a1a987ce/00330f4375.shtml"
+      "id": "https://www.chinanews.com.cn/cj/2026/12-11/10746704.shtml",
+      "title": "“入世”二十五载，中国与世界关系实现历史性跨越——从开放市场、融入世界到赋能全球",
+      "summary": "2001年11月10日，多哈湾畔，随着会议主席手中的“入世槌”落下，世界贸易组织第四届部长级会议通过中国加入世贸组织的决定。同年12月11日，中国正式成为世贸组织第143个成员。...",
+      "source": "Chinanews",
+      "date": "2026-12-11",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746704.shtml"
     },
     {
-      "id": "https://www.fx168news.com/article/1124608",
-      "title": "美联储，重磅！美股V型反弹；黄仁勋，年薪砍至1美元；中东大资本，加仓中国资产-FX168",
-      "summary": "来源：光大证券微资讯热点聚焦1、北京时间12月10日凌晨3点，美联储以12比0的投票结果宣布，加息25个基点至4.00%—4.25%。这是美联储继9月加息、10月暂停后再次收紧货币政策。最新点阵图显示，美联储明年还将加息两次，合计50个基点；甚至有8名美联储官员预计明年累计加...",
-      "source": "Fx168News",
-      "date": "2026-12-10",
-      "url": "https://www.fx168news.com/article/1124608"
-    },
-    {
-      "id": "https://post.smzdm.com/p/awwmzz82/",
-      "title": "曾让李斌一口气跑1044公里！卫蓝新能源固态电池飞行实测 无人机续航直接翻倍",
-      "summary": "快科技12月10日消息，据卫蓝新能源官方公众号消息，该公司研发试制的600Wh/kg超高能量密度固态金属锂电池已顺利完成无人机飞行测试，实测续航较现有量产混合固液电池实现翻倍。此次测试于11月24日在......",
-      "source": "Smzdm",
-      "date": "2026-12-10",
-      "url": "https://post.smzdm.com/p/awwmzz82/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/a6z5009z/",
-      "title": "60分钟不起火要成强标，二手电车从此分两代",
-      "summary": "60分钟不起火要成强标，二手电车从此分两代二手电车最缺的从来不是续航，是一把能公用的尺子。12月8日，工信部就《电动汽车碰撞后安全要求》强制性国家标准公开征求意见，截止2027年1月7日。稿子里最扎眼......",
-      "source": "Smzdm",
-      "date": "2026-12-10",
-      "url": "https://post.smzdm.com/p/a6z5009z/"
-    },
-    {
-      "id": "https://www.jiemian.com/article/15424380.html",
-      "title": "汽车早报｜大众汽车集团目标短期内裁员近7500人 通用汽车CEO回应退休传闻",
+      "id": "https://www.jiemian.com/article/15433456.html",
+      "title": "珠海航展低空签约热度未减，eVTOL重心转向取证与运行体系",
       "summary": "NewsData报道",
       "source": "Jiemian",
-      "date": "2026-12-10",
-      "url": "https://www.jiemian.com/article/15424380.html"
+      "date": "2026-12-11",
+      "url": "https://www.jiemian.com/article/15433456.html"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884142118206291512",
-      "title": "山东抢滩具身智能新赛道！力争到2028年突破50项..",
+      "id": "https://www.jiemian.com/article/15433145.html",
+      "title": "智驾撞车谁买单？国内首个“智驾险”落地",
+      "summary": "从智驾期间赔偿限额翻倍到出险记录有条件豁免，专属车险不仅拓宽了保障边界，也将推动智能驾驶系统的安全表现成为车险定价的重要考量。...",
+      "source": "Jiemian",
+      "date": "2026-12-11",
+      "url": "https://www.jiemian.com/article/15433145.html"
+    },
+    {
+      "id": "https://www.prnasia.com/story/560212-1.shtml",
+      "title": "90项案例：2026机械工业创新领航案例（汽车工业领域）正式公布",
+      "summary": "北京2026年12月11日 /美通社/ -- 当前，汽车产业正加速向电气化、智能化、数字化、低碳化方向演进，技术创新与产业融合不断深化。从核心零部件技术突破，到整车研发与制造体系升级，再到绿色低碳转型和数字技术深度应用，产业链上下游正在以持续创新推动汽车工业转型升级。 2026年11月26日，2026机械工业创新领航案例（汽车工业领域）正式公布。该活动由机械工业信息研究院AI汽车制造业全媒体平台依...",
+      "source": "Prnasia",
+      "date": "2026-12-11",
+      "url": "https://www.prnasia.com/story/560212-1.shtml"
+    },
+    {
+      "id": "https://www.iimedia.cn/c400/121476.html",
+      "title": "艾媒咨询 | 规模持续扩容 中介需求旺盛——2026年留学群体消费行为调研报告",
+      "summary": "iiMedia Research（艾媒咨询）发布《规模持续扩容 中介需求旺盛——2026年留学群体消费行为调研报告》，为独立第三方消费者调研，依托艾媒CMDAS数据系统，立足留学群体消费端视角，梳理留学决策路径、中介服务需求、信息获取渠道与跨语言工具使用偏好。当前留学规模持续扩容，中介服务需求旺盛，语言障碍与信息不对称催生翻译工具等配套消费，行业正向“全链条服务+智能工具辅助”转型。2025年中国...",
+      "source": "Iimedia_Cn",
+      "date": "2026-12-11",
+      "url": "https://www.iimedia.cn/c400/121476.html"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/ll/2026/12-11/10746675.shtml",
+      "title": "向场景深处求创新（人民时评）",
+      "summary": "NewsData报道",
+      "source": "Chinanews",
+      "date": "2026-12-11",
+      "url": "https://www.chinanews.com.cn/ll/2026/12-11/10746675.shtml"
+    },
+    {
+      "id": "https://www.woshipm.com/ai/6508617.html",
+      "title": "一个真正好用的AI产品，为什么不一定需要聊天框？",
+      "summary": "2022年11月30日，ChatGPT正式发布。一个极其简单的聊天框，让普通人第一次能够如此自然地与大语言模型交互。 此后，聊天框几乎成为生成式AI产品的标配。从办公软件、企业管理系统到汽车智能座舱，越来越多的产品开始尝试接入大模型，并增加一个AI助手入口。...",
+      "source": "Woshipm",
+      "date": "2026-12-11",
+      "url": "https://www.woshipm.com/ai/6508617.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884239483836487386",
+      "title": "用光“开关”神经元 脑疾病治疗迎来新可能？独家专访..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-10",
-      "url": "http://baijiahao.baidu.com/s?id=1884142118206291512"
+      "date": "2026-12-11",
+      "url": "http://baijiahao.baidu.com/s?id=1884239483836487386"
     },
     {
-      "id": "https://www.bilibili.com/video/BV13osx64EhN",
-      "title": "【B站】【GTA6】自动驾驶开启方法",
-      "summary": "B站视频",
-      "source": "Bilibili",
-      "date": "2026-12-10",
-      "url": "https://www.bilibili.com/video/BV13osx64EhN"
+      "id": "http://baijiahao.baidu.com/s?id=1884225282364996477",
+      "title": "瞄准5000亿赛道 山东出新规给自动驾驶补上责任规..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-11",
+      "url": "http://baijiahao.baidu.com/s?id=1884225282364996477"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1q2kDzwEXp",
-      "title": "【B站】自动驾驶+自动躲怪+瞬间加速",
-      "summary": "-...",
-      "source": "Bilibili",
-      "date": "2026-12-10",
-      "url": "https://www.bilibili.com/video/BV1q2kDzwEXp"
+      "id": "https://www.21jingji.com/article/20261211/herald/4e1936824548ed1b34b437e5e779fa43.html",
+      "title": "“来南沙，创未来”加速成为新共识！湾区“棋眼”开发建设全面起势的这一年",
+      "summary": "NewsData报道",
+      "source": "21Jingji",
+      "date": "2026-12-11",
+      "url": "https://www.21jingji.com/article/20261211/herald/4e1936824548ed1b34b437e5e779fa43.html"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1Q2hw6qEPy",
-      "title": "【B站】用特斯拉满血FSD连续自动驾驶24小时会发生什么？",
-      "summary": "B站视频",
-      "source": "Bilibili",
+      "id": "https://www.cnet.com/roadshow/automobiles/first-drive-rivian-r1-r2-hands-free-autonomous-driving/",
+      "title": "Free Driving Reaches First Customers Next Week, and I Tested It",
+      "summary": "I got my hands on Rivian's new driver-supervised Point-to-Point autonomous software before it reaches beta testers next week, and immediately went hands-off....",
+      "source": "CNET",
       "date": "2026-12-10",
-      "url": "https://www.bilibili.com/video/BV1Q2hw6qEPy"
+      "url": "https://www.cnet.com/roadshow/automobiles/first-drive-rivian-r1-r2-hands-free-autonomous-driving/"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1EQs86jE2V",
-      "title": "【B站】【GTA6优化教程】下车辆不熄火/自动驾驶/驾车射击 游戏设置推荐 特殊玩法小技巧 游戏体验 保姆级讲解",
-      "summary": "【GTA6优化教程】\n游戏设置推荐 \n改善游戏体验 \n特殊玩法小技巧 \n保姆级讲解~...",
-      "source": "Bilibili",
+      "id": "https://www.financialexpress.com/business/hondas-leadership-change-amid-ev-struggleswho-is-mahito-shikama-4406153/",
+      "title": "Honda’s leadership change amid EV struggles—Who is Mahito Shikama?",
+      "summary": "Honda has named autonomous driving engineer Mahito Shikama as its next president to replace Toshihiro Mibe amid EV losses and China struggles....",
+      "source": "The Financial Express",
       "date": "2026-12-10",
-      "url": "https://www.bilibili.com/video/BV1EQs86jE2V"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV1RqcNzxENr",
-      "title": "【B站】【硬核】2026自动驾驶技术全景：世界模型、VLA与车路协同",
-      "summary": "你以为自动驾驶的终极对决，是特斯拉的摄像头和Waymo的激光雷达之争？恰恰相反。这背后，是一场关于AI大脑的认知革命。朋友们，欢迎来到数字学府，让知识看得见，听得懂。今天，我们将一起潜入2026年的科技前沿，揭开自动驾驶技术全景的神秘面纱，看看当汽车拥有了“预见未来”的大脑，我们的出行将被如何彻底重...",
-      "source": "Bilibili",
-      "date": "2026-12-10",
-      "url": "https://www.bilibili.com/video/BV1RqcNzxENr"
+      "url": "https://www.financialexpress.com/business/hondas-leadership-change-amid-ev-struggleswho-is-mahito-shikama-4406153/"
     },
     {
       "id": "https://www.manilatimes.net/2026/12/09/tmt-newswire/pr-newswire/tier-iv-to-develop-autonomous-transport-infrastructure-connecting-port-and-inland-hubs-with-suzuyo-and-suzuyo-auto-transportation-under-japanese-government-program/2486445",
@@ -264,6 +194,14 @@
       "source": "The Manila Times",
       "date": "2026-12-01",
       "url": "https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/kodiak-ai-publishes-2026-voluntary-safety-self-assessment-as-it-prepares-to-launch-unsupervised-autonomous-highway-operations-by-end-of-year/2481181"
+    },
+    {
+      "id": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+      "title": "Xpeng wants to sell its Turing AI chips to rivals",
+      "summary": "Xpeng is opening its Turing chips, AI models and autonomous-driving systems to outside partners, including automakers and robotics companies....",
+      "source": "CNBC",
+      "date": "2026-12-01",
+      "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html"
     }
   ]
 }
