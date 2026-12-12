@@ -1,127 +1,134 @@
 {
-  "lastUpdated": "2026-12-11 14:41:38",
+  "lastUpdated": "2026-12-12 14:31:03",
   "totalCount": 23,
   "sources": {
-    "Prnasia": 2,
-    "News_Baidu": 3,
-    "Chinanews": 3,
-    "Jiemian": 2,
-    "Iimedia_Cn": 1,
-    "Woshipm": 1,
-    "21Jingji": 1,
+    "Nbd_Cn": 1,
+    "News_Baidu": 5,
+    "Iimedia_Cn": 2,
+    "Ithome": 1,
+    "21Jingji": 3,
+    "Jiemian": 1,
+    "Breaking Defense": 1,
     "CNET": 2,
     "The Financial Express": 1,
     "The Manila Times": 2,
     "iTWire": 1,
     "The News International": 1,
     "TechRadar": 1,
-    "The Verge": 1,
-    "CNBC": 1
+    "The Verge": 1
   },
   "news": [
     {
-      "id": "https://www.prnasia.com/story/560218-1.shtml",
-      "title": "Elektrobit 亮相 CES 2027，展示软件定义智能出行新进展",
-      "summary": "现场演示将呈现整车厂如何依托开放软件底座、集成自动化与虚拟化技术，对现有车辆架构进行现代化升级，解锁更多智能出行新场景 德国纽伦堡2026年12月11日 /美通社/ -- 在 2027 年国际消费电子展（CES 2027）上，Elektrobit 将展示汽车制造商如何依托久经汽车行业验证的软件底座，推动现有车辆架构持续演进，并将智能软件规模化应用于软件定义汽车（SDV）及其他软件定义机器中。 El...",
-      "source": "Prnasia",
-      "date": "2026-12-11",
-      "url": "https://www.prnasia.com/story/560218-1.shtml"
+      "id": "https://www.nbd.com.cn/articles/2026-12-11/4676288.html",
+      "title": "杰创智能追溯更正2025年三类会计差错 同日修订定增预案，智算相关项目总投资额大幅增至27亿元",
+      "summary": "12月11日晚间，杰创智能（301248.SZ，股价41.52元）发布多则公告，对2026年度向特定对象发行A股股票预案进行了修订。公司宣布将“智算云服务中心建设项目”总投资金额从14.80亿元大幅调...",
+      "source": "Nbd_Cn",
+      "date": "2026-12-12",
+      "url": "https://www.nbd.com.cn/articles/2026-12-11/4676288.html"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884241465456806462",
-      "title": "云岩经开区“双引擎”驱动产业突围成势",
+      "id": "http://baijiahao.baidu.com/s?id=1884238732667920701",
+      "title": "从“超级买家”看市场之机",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-11",
-      "url": "http://baijiahao.baidu.com/s?id=1884241465456806462"
+      "date": "2026-12-12",
+      "url": "http://baijiahao.baidu.com/s?id=1884238732667920701"
     },
     {
-      "id": "https://www.chinanews.com.cn/sh/2026/12-11/10746715.shtml",
-      "title": "西藏拉萨：严查交通违法乱象 筑牢道路安全防线",
-      "summary": "中新网拉萨12月11日电 (贡嘎来松)10日，西藏自治区拉萨市公安局举行“严查交通违法乱象筑牢道路安全防线”新闻发布会，通报全市道路交通安全治理工作情况。拉萨市公安局党委副书记、新闻发言人梁光文介绍，今年拉萨交管部门坚持人民至上、生命至上，统筹防风险、保安全、护畅通、惠民生，推动交通治理由单一路面管控向多部门源头协同治理转变，全市道路交通安全形势持续稳定向好。...",
-      "source": "Chinanews",
-      "date": "2026-12-11",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-11/10746715.shtml"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-11/10746704.shtml",
-      "title": "“入世”二十五载，中国与世界关系实现历史性跨越——从开放市场、融入世界到赋能全球",
-      "summary": "2001年11月10日，多哈湾畔，随着会议主席手中的“入世槌”落下，世界贸易组织第四届部长级会议通过中国加入世贸组织的决定。同年12月11日，中国正式成为世贸组织第143个成员。...",
-      "source": "Chinanews",
-      "date": "2026-12-11",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746704.shtml"
-    },
-    {
-      "id": "https://www.jiemian.com/article/15433456.html",
-      "title": "珠海航展低空签约热度未减，eVTOL重心转向取证与运行体系",
+      "id": "http://baijiahao.baidu.com/s?id=1884333111800955328",
+      "title": "从“怕狼”到“共舞”再到“驭浪”——入世25年江苏..",
       "summary": "NewsData报道",
-      "source": "Jiemian",
-      "date": "2026-12-11",
-      "url": "https://www.jiemian.com/article/15433456.html"
+      "source": "News_Baidu",
+      "date": "2026-12-12",
+      "url": "http://baijiahao.baidu.com/s?id=1884333111800955328"
     },
     {
-      "id": "https://www.jiemian.com/article/15433145.html",
-      "title": "智驾撞车谁买单？国内首个“智驾险”落地",
-      "summary": "从智驾期间赔偿限额翻倍到出险记录有条件豁免，专属车险不仅拓宽了保障边界，也将推动智能驾驶系统的安全表现成为车险定价的重要考量。...",
-      "source": "Jiemian",
-      "date": "2026-12-11",
-      "url": "https://www.jiemian.com/article/15433145.html"
-    },
-    {
-      "id": "https://www.prnasia.com/story/560212-1.shtml",
-      "title": "90项案例：2026机械工业创新领航案例（汽车工业领域）正式公布",
-      "summary": "北京2026年12月11日 /美通社/ -- 当前，汽车产业正加速向电气化、智能化、数字化、低碳化方向演进，技术创新与产业融合不断深化。从核心零部件技术突破，到整车研发与制造体系升级，再到绿色低碳转型和数字技术深度应用，产业链上下游正在以持续创新推动汽车工业转型升级。 2026年11月26日，2026机械工业创新领航案例（汽车工业领域）正式公布。该活动由机械工业信息研究院AI汽车制造业全媒体平台依...",
-      "source": "Prnasia",
-      "date": "2026-12-11",
-      "url": "https://www.prnasia.com/story/560212-1.shtml"
-    },
-    {
-      "id": "https://www.iimedia.cn/c400/121476.html",
-      "title": "艾媒咨询 | 规模持续扩容 中介需求旺盛——2026年留学群体消费行为调研报告",
-      "summary": "iiMedia Research（艾媒咨询）发布《规模持续扩容 中介需求旺盛——2026年留学群体消费行为调研报告》，为独立第三方消费者调研，依托艾媒CMDAS数据系统，立足留学群体消费端视角，梳理留学决策路径、中介服务需求、信息获取渠道与跨语言工具使用偏好。当前留学规模持续扩容，中介服务需求旺盛，语言障碍与信息不对称催生翻译工具等配套消费，行业正向“全链条服务+智能工具辅助”转型。2025年中国...",
+      "id": "https://www.iimedia.cn/c400/121480.html",
+      "title": "艾媒咨询 | 跨城观演 票根消费 文旅联动——2026年演唱会行业消费趋势研究报告",
+      "summary": "iiMedia Research（艾媒咨询）发布《跨城观演 票根消费 文旅联动——2026年演唱会行业消费趋势研究报告》，为独立第三方消费者调研，依托艾媒CMDAS数据系统，立足消费端视角，梳理跨城观演动机、票根衍生消费、文旅联动路径及抢票与体验痛点。当前行业受益于文旅融合、交通便利与粉丝经济，演唱会正从“单一观演”向“演出+旅行+消费”复合场景转型。中国演出市场规模在经历2020年与2022年的...",
       "source": "Iimedia_Cn",
-      "date": "2026-12-11",
-      "url": "https://www.iimedia.cn/c400/121476.html"
+      "date": "2026-12-12",
+      "url": "https://www.iimedia.cn/c400/121480.html"
     },
     {
-      "id": "https://www.chinanews.com.cn/ll/2026/12-11/10746675.shtml",
-      "title": "向场景深处求创新（人民时评）",
-      "summary": "NewsData报道",
-      "source": "Chinanews",
-      "date": "2026-12-11",
-      "url": "https://www.chinanews.com.cn/ll/2026/12-11/10746675.shtml"
+      "id": "https://www.ithome.com/1/040/825.htm",
+      "title": "小米 SU7&YU7 双车 OTA 1.20 全量推送，升级覆盖领航辅助、iPhone 数字钥匙等",
+      "summary": "IT之家 12 月 12 日消息，小米汽车官微今天（12 日）上午宣布，小米 SU7&YU7 OTA 1.20 已开启全量推送。本次升级覆盖领航辅助、泊车体验、iPhone 数字钥匙、音效设置等多项功能，萌宠玩法也有新变化：全新萌宠垂耳兔 Bobi 加入，支持自定义萌宠添加至小米天际屏，还有专属音效，为萌宠定制独一无二的互动体验。 IT之家简要汇总此次 OTA 功能如下： 智能座舱方面，此次新增组...",
+      "source": "Ithome",
+      "date": "2026-12-12",
+      "url": "https://www.ithome.com/1/040/825.htm"
     },
     {
-      "id": "https://www.woshipm.com/ai/6508617.html",
-      "title": "一个真正好用的AI产品，为什么不一定需要聊天框？",
-      "summary": "2022年11月30日，ChatGPT正式发布。一个极其简单的聊天框，让普通人第一次能够如此自然地与大语言模型交互。 此后，聊天框几乎成为生成式AI产品的标配。从办公软件、企业管理系统到汽车智能座舱，越来越多的产品开始尝试接入大模型，并增加一个AI助手入口。...",
-      "source": "Woshipm",
-      "date": "2026-12-11",
-      "url": "https://www.woshipm.com/ai/6508617.html"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1884239483836487386",
-      "title": "用光“开关”神经元 脑疾病治疗迎来新可能？独家专访..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-11",
-      "url": "http://baijiahao.baidu.com/s?id=1884239483836487386"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1884225282364996477",
-      "title": "瞄准5000亿赛道 山东出新规给自动驾驶补上责任规..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-11",
-      "url": "http://baijiahao.baidu.com/s?id=1884225282364996477"
-    },
-    {
-      "id": "https://www.21jingji.com/article/20261211/herald/4e1936824548ed1b34b437e5e779fa43.html",
-      "title": "“来南沙，创未来”加速成为新共识！湾区“棋眼”开发建设全面起势的这一年",
+      "id": "https://www.21jingji.com/article/20261212/herald/8e5543d18a7800a02eec2c368e38fcac.html",
+      "title": "北京试点智能网联新能源汽车商业保险 首批共15家险企及8家车企参与",
       "summary": "NewsData报道",
       "source": "21Jingji",
+      "date": "2026-12-12",
+      "url": "https://www.21jingji.com/article/20261212/herald/8e5543d18a7800a02eec2c368e38fcac.html"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261212/herald/1488fa6c4f97ef93b4f344e6ddbf167e.html",
+      "title": "“国字号”盛会落地岭南数字创意大厦，文化产业地标初露锋芒",
+      "summary": "NewsData报道",
+      "source": "21Jingji",
+      "date": "2026-12-12",
+      "url": "https://www.21jingji.com/article/20261212/herald/1488fa6c4f97ef93b4f344e6ddbf167e.html"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261212/herald/3fb4c814e255aeb35625357e5461ed2c.html",
+      "title": "美股收盘：油价重挫助力纳指反弹 中概股迎来普涨行情",
+      "summary": "NewsData报道",
+      "source": "21Jingji",
+      "date": "2026-12-12",
+      "url": "https://www.21jingji.com/article/20261212/herald/3fb4c814e255aeb35625357e5461ed2c.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884278062951555153",
+      "title": "山东“省长杯”获奖名单出炉！无人驾驶矿车和鲁锦马面..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-12",
+      "url": "http://baijiahao.baidu.com/s?id=1884278062951555153"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884286088898600811",
+      "title": "综述丨从海湾信息技术展看AI技术产业化",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-12",
+      "url": "http://baijiahao.baidu.com/s?id=1884286088898600811"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884195162507656805",
+      "title": "半两财经｜互联网保险“不赔”“免责”到底有多少坑？..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-12",
+      "url": "http://baijiahao.baidu.com/s?id=1884195162507656805"
+    },
+    {
+      "id": "https://www.iimedia.cn/c1098/121346.html",
+      "title": "特斯拉预计机器人业务将贡献八成收入，人形机器人产业进入规模化商用前夜",
+      "summary": "特斯拉预计2027年机器人业务将贡献八成收入，人形机器人正从概念验证迈向规模化商用阶段。与此同时，国产AI芯片与本土大模型的深度协同加速产业链自主化进程，全球算力布局因地缘因素面临深度重构。这一战略转向不仅预示着科技巨头业务版图的剧烈调整，更标志着全球制造业与服务业自动化将迎来历史性产业拐点，世界经济格局或因此重塑。...",
+      "source": "Iimedia_Cn",
+      "date": "2026-12-12",
+      "url": "https://www.iimedia.cn/c1098/121346.html"
+    },
+    {
+      "id": "https://www.jiemian.com/article/15433932.html",
+      "title": "汽车早报｜卢放辞任岚图汽车董事长 阿维塔10%股权挂牌转让首轮延期",
+      "summary": "NewsData报道",
+      "source": "Jiemian",
+      "date": "2026-12-12",
+      "url": "https://www.jiemian.com/article/15433932.html"
+    },
+    {
+      "id": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/",
+      "title": "Army taps Oshkosh Defense to build autonomous vehicle platform for CAML",
+      "summary": "The autonomous mobility platform is the part of the CAML that controls the self-driving, optionally crewed base and the munitions pallet of the platform....",
+      "source": "Breaking Defense",
       "date": "2026-12-11",
-      "url": "https://www.21jingji.com/article/20261211/herald/4e1936824548ed1b34b437e5e779fa43.html"
+      "url": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/"
     },
     {
       "id": "https://www.cnet.com/roadshow/automobiles/first-drive-rivian-r1-r2-hands-free-autonomous-driving/",
@@ -194,14 +201,6 @@
       "source": "The Manila Times",
       "date": "2026-12-01",
       "url": "https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/kodiak-ai-publishes-2026-voluntary-safety-self-assessment-as-it-prepares-to-launch-unsupervised-autonomous-highway-operations-by-end-of-year/2481181"
-    },
-    {
-      "id": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
-      "title": "Xpeng wants to sell its Turing AI chips to rivals",
-      "summary": "Xpeng is opening its Turing chips, AI models and autonomous-driving systems to outside partners, including automakers and robotics companies....",
-      "source": "CNBC",
-      "date": "2026-12-01",
-      "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html"
     }
   ]
 }
