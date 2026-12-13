@@ -1,126 +1,223 @@
 {
-  "lastUpdated": "2026-12-12 14:31:03",
-  "totalCount": 23,
+  "lastUpdated": "2026-12-13 12:58:52",
+  "totalCount": 32,
   "sources": {
-    "Nbd_Cn": 1,
-    "News_Baidu": 5,
-    "Iimedia_Cn": 2,
-    "Ithome": 1,
-    "21Jingji": 3,
-    "Jiemian": 1,
+    "Qingdaonews": 1,
+    "News_Baidu": 2,
+    "Sina_Cn": 12,
+    "Bjnews": 1,
+    "People_Cn": 1,
+    "Bilibili": 5,
+    "NewsBreak": 1,
+    "Fortune": 1,
+    "The Boston Globe": 1,
     "Breaking Defense": 1,
     "CNET": 2,
     "The Financial Express": 1,
-    "The Manila Times": 2,
+    "The Manila Times": 1,
     "iTWire": 1,
-    "The News International": 1,
-    "TechRadar": 1,
-    "The Verge": 1
+    "The News International": 1
   },
   "news": [
     {
-      "id": "https://www.nbd.com.cn/articles/2026-12-11/4676288.html",
-      "title": "杰创智能追溯更正2025年三类会计差错 同日修订定增预案，智算相关项目总投资额大幅增至27亿元",
-      "summary": "12月11日晚间，杰创智能（301248.SZ，股价41.52元）发布多则公告，对2026年度向特定对象发行A股股票预案进行了修订。公司宣布将“智算云服务中心建设项目”总投资金额从14.80亿元大幅调...",
-      "source": "Nbd_Cn",
-      "date": "2026-12-12",
-      "url": "https://www.nbd.com.cn/articles/2026-12-11/4676288.html"
+      "id": "https://news.qingdaonews.com/qingdao/2026-12/13/content_23771821.htm",
+      "title": "开局“十五五” 奋斗正当时·青岛新担当 | 莱西：整零协同链上发力，共造“一辆车”",
+      "summary": "NewsData报道",
+      "source": "Qingdaonews",
+      "date": "2026-12-13",
+      "url": "https://news.qingdaonews.com/qingdao/2026-12/13/content_23771821.htm"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884238732667920701",
-      "title": "从“超级买家”看市场之机",
+      "id": "http://baijiahao.baidu.com/s?id=1884357505923213320",
+      "title": "马来西亚东海岸铁路首段开通，广州地铁提供西段维保服..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-12",
-      "url": "http://baijiahao.baidu.com/s?id=1884238732667920701"
+      "date": "2026-12-13",
+      "url": "http://baijiahao.baidu.com/s?id=1884357505923213320"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884333111800955328",
-      "title": "从“怕狼”到“共舞”再到“驭浪”——入世25年江苏..",
+      "id": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcyipp3670148.d.html?vt=4",
+      "title": "俄罗斯‘勇士’飞过珠海上空时，为什么中国观众既为苏-35C鼓掌，又默默举起手机拍下歼-35A停机坪上的铆钉细节？",
+      "summary": "观众给苏-35S的掌声，给的是它用矢量推力把二十多吨重型机飞成密集编队和低速机动的硬功夫；而镜头对准歼-35A的铆钉和接缝，是在确认中国自己的隐身机经得起近距离逐寸细看......",
+      "source": "Sina_Cn",
+      "date": "2026-12-13",
+      "url": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcyipp3670148.d.html?vt=4"
+    },
+    {
+      "id": "https://news.sina.cn/bignews/opinion/2026-12-13/detail-inkcycfr3726477.d.html?vt=4",
+      "title": "小米SU7智驾实线变道撞货车各方观点",
+      "summary": "观点:观点组1: 门店以‘L2全责’为由拒绝提供后台数据、技术报告及实质性协助，实质转嫁举证责任，加剧消费者维权困境观点作者：小米SU7授权门店观点内容：只要是L2级辅助驾......",
+      "source": "Sina_Cn",
+      "date": "2026-12-13",
+      "url": "https://news.sina.cn/bignews/opinion/2026-12-13/detail-inkcycfr3726477.d.html?vt=4"
+    },
+    {
+      "id": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcxwxt3778074.d.html?vt=4",
+      "title": "扎波罗热小巴被击中那一刻，无人机战争的‘平民算法’失效了吗？",
+      "summary": "无人机战争的“平民算法”并没有为平民兜底：12月11日扎波罗热一辆载客小巴被无人机击中，5名乘客当场死亡，而7月已出现首例完全自主无人机直接致平民死亡的记录，AI识别并未给民用车辆加上“安全锁”。 小巴遇袭的基本事实与伤亡口径 时间与目标：12月11日，扎波罗...",
+      "source": "Sina_Cn",
+      "date": "2026-12-13",
+      "url": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcxwxt3778074.d.html?vt=4"
+    },
+    {
+      "id": "https://news.sina.cn/gn/2026-12-13/detail-inkcypvc2173317.d.html?vt=4",
+      "title": "最先进的主战主用直升机，“挂弹”亮相",
+      "summary": "来源：中国新闻周刊 近日，第十六届中国国际航空航天博览会（中国航展）在珠海正式拉开帷幕，展会飞行表演时刻，各类各型战机轮番登场。...",
+      "source": "Sina_Cn",
+      "date": "2026-12-13",
+      "url": "https://news.sina.cn/gn/2026-12-13/detail-inkcypvc2173317.d.html?vt=4"
+    },
+    {
+      "id": "https://news.sina.cn/bignews/opinion/2026-12-13/detail-inkcxwxv5313539.d.html?vt=4",
+      "title": "小米SU7智驾实线变道撞货车引发维权风波各方观点",
+      "summary": "观点:观点组1: 小米SU7智驾事故频发折射新势力在高阶宣传与基础能力之间存在严重割裂，技术落地远未匹配营销承诺。观点作者：作者观点内容：近期辅助驾驶事故集中于小米......",
+      "source": "Sina_Cn",
+      "date": "2026-12-13",
+      "url": "https://news.sina.cn/bignews/opinion/2026-12-13/detail-inkcxwxv5313539.d.html?vt=4"
+    },
+    {
+      "id": "https://news.sina.cn/2026-12-13/detail-inkcycfn4732325.d.html?vt=4",
+      "title": "福州顺风车司机猥亵女乘客被行拘6日，平台已永久封禁其实名关联账号",
+      "summary": "12月11日，福建省福州市女子小梦（化名）向澎湃新闻反映，她凌晨搭乘滴滴顺风车回家时，被司机诱导取消平台订单私下交易。途中司机将车驶入偏僻无灯小路，对她实施猥亵。当地警方已对涉事司机处以行政拘留六日。小梦质疑平台处置滞后，司机账号未在她首次投诉后立刻“冻结”。...",
+      "source": "Sina_Cn",
+      "date": "2026-12-13",
+      "url": "https://news.sina.cn/2026-12-13/detail-inkcycfn4732325.d.html?vt=4"
+    },
+    {
+      "id": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcycfn4711095.d.html?vt=4",
+      "title": "当L2系统在实线段自主变道且全程零预警，这到底是驾驶员失察，还是辅助驾驶越过了‘辅助’的伦理红线？",
+      "summary": "法律上驾驶员仍是L2事故的第一责任人，但驾驶员全责不等于系统无责——若小米SU7在实线自主变道且全程零预警属实，这已不只是驾驶员失察，而是辅助系统主动做出违章动作、又没给接管窗口，越过了“辅助不添乱”的边界。 事故经过与已确认回应 事发经过：2026年10月，...",
+      "source": "Sina_Cn",
+      "date": "2026-12-13",
+      "url": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcycfn4711095.d.html?vt=4"
+    },
+    {
+      "id": "https://www.bjnews.com.cn/detail/1797150844189707.html",
+      "title": "新华语典·“典”藏北京｜跨越百年：老京张遇上新算力",
+      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
+      "source": "Bjnews",
+      "date": "2026-12-13",
+      "url": "https://www.bjnews.com.cn/detail/1797150844189707.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884416142830665953",
+      "title": "聚焦冰雪天气｜战冰雪、保畅通，湖北出动一万余警力",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-12",
-      "url": "http://baijiahao.baidu.com/s?id=1884333111800955328"
+      "date": "2026-12-13",
+      "url": "http://baijiahao.baidu.com/s?id=1884416142830665953"
     },
     {
-      "id": "https://www.iimedia.cn/c400/121480.html",
-      "title": "艾媒咨询 | 跨城观演 票根消费 文旅联动——2026年演唱会行业消费趋势研究报告",
-      "summary": "iiMedia Research（艾媒咨询）发布《跨城观演 票根消费 文旅联动——2026年演唱会行业消费趋势研究报告》，为独立第三方消费者调研，依托艾媒CMDAS数据系统，立足消费端视角，梳理跨城观演动机、票根衍生消费、文旅联动路径及抢票与体验痛点。当前行业受益于文旅融合、交通便利与粉丝经济，演唱会正从“单一观演”向“演出+旅行+消费”复合场景转型。中国演出市场规模在经历2020年与2022年的...",
-      "source": "Iimedia_Cn",
-      "date": "2026-12-12",
-      "url": "https://www.iimedia.cn/c400/121480.html"
+      "id": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcycfr3752111.d.html?vt=4",
+      "title": "俄罗斯‘勇士’飞过珠海上空时，苏-35C的尾迹与歼-35A的静默停机坪并置——冷战遗产与新质战力同框，我们该如何读懂这场没有硝烟的‘空中外交’？",
+      "summary": "俄罗斯“勇士”队的苏-35S在珠海航展上以6机同步横滚、郁金香散开等超机动动作飞越金湾上空，而歼-35A则以真机形态静静停在1号馆中央任人近观——一架靠矢量推力“秀肌肉”......",
+      "source": "Sina_Cn",
+      "date": "2026-12-13",
+      "url": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcycfr3752111.d.html?vt=4"
     },
     {
-      "id": "https://www.ithome.com/1/040/825.htm",
-      "title": "小米 SU7&YU7 双车 OTA 1.20 全量推送，升级覆盖领航辅助、iPhone 数字钥匙等",
-      "summary": "IT之家 12 月 12 日消息，小米汽车官微今天（12 日）上午宣布，小米 SU7&YU7 OTA 1.20 已开启全量推送。本次升级覆盖领航辅助、泊车体验、iPhone 数字钥匙、音效设置等多项功能，萌宠玩法也有新变化：全新萌宠垂耳兔 Bobi 加入，支持自定义萌宠添加至小米天际屏，还有专属音效，为萌宠定制独一无二的互动体验。 IT之家简要汇总此次 OTA 功能如下： 智能座舱方面，此次新增组...",
-      "source": "Ithome",
-      "date": "2026-12-12",
-      "url": "https://www.ithome.com/1/040/825.htm"
+      "id": "http://finance.people.com.cn/n1/2026/1213/c1004-40850212.html",
+      "title": "甘肃庆阳：黄土塬上“种”算力--经济·科技--人民网",
+      "summary": "本报记者尚杰王冰雅本报通讯员李红军虽是寒冬，可在陇东的董志塬上，一座座数据中心里，机房内服务器高速运转，数据流跨越山海，在全国算力网络中奔涌。2021年12月，国家发展改革委等四部委批复甘肃启动全国一...",
+      "source": "People_Cn",
+      "date": "2026-12-13",
+      "url": "http://finance.people.com.cn/n1/2026/1213/c1004-40850212.html"
     },
     {
-      "id": "https://www.21jingji.com/article/20261212/herald/8e5543d18a7800a02eec2c368e38fcac.html",
-      "title": "北京试点智能网联新能源汽车商业保险 首批共15家险企及8家车企参与",
-      "summary": "NewsData报道",
-      "source": "21Jingji",
-      "date": "2026-12-12",
-      "url": "https://www.21jingji.com/article/20261212/herald/8e5543d18a7800a02eec2c368e38fcac.html"
+      "id": "https://news.sina.cn/bignews/opinion/2026-12-13/detail-inkcxwxt3799862.d.html?vt=4",
+      "title": "歼-35A震撼首秀 空军体系化作战全面亮相各方观点",
+      "summary": "观点:观点组1: 中国航空装备已全面迈入体系融合、数智驱动、自主可控的新发展阶段。观点作者：石汉娟观点内容：空军装备建设正加快实现从‘要素叠加’到‘体系融合’的跃升；数......",
+      "source": "Sina_Cn",
+      "date": "2026-12-13",
+      "url": "https://news.sina.cn/bignews/opinion/2026-12-13/detail-inkcxwxt3799862.d.html?vt=4"
     },
     {
-      "id": "https://www.21jingji.com/article/20261212/herald/1488fa6c4f97ef93b4f344e6ddbf167e.html",
-      "title": "“国字号”盛会落地岭南数字创意大厦，文化产业地标初露锋芒",
-      "summary": "NewsData报道",
-      "source": "21Jingji",
-      "date": "2026-12-12",
-      "url": "https://www.21jingji.com/article/20261212/herald/1488fa6c4f97ef93b4f344e6ddbf167e.html"
+      "id": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcycfn4712947.d.html?vt=4",
+      "title": "当车门因低压断电无法开启、起火成因未明、制动异常存疑——智能汽车的‘黑匣子’该由谁来解密？",
+      "summary": "按现行规定，智能汽车的EDR原始数据由车企加密管控，公安交管和司法鉴定机构可凭文书调取，普通车主没有直接读取权限——这正是“装得上、打不开”的症结所在。 黑匣子能回答哪些疑问 制动异常：EDR记录碰撞前5秒至碰撞后250毫秒的车速、制动踏板、加速踏板、安全带和...",
+      "source": "Sina_Cn",
+      "date": "2026-12-13",
+      "url": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcycfn4712947.d.html?vt=4"
     },
     {
-      "id": "https://www.21jingji.com/article/20261212/herald/3fb4c814e255aeb35625357e5461ed2c.html",
-      "title": "美股收盘：油价重挫助力纳指反弹 中概股迎来普涨行情",
-      "summary": "NewsData报道",
-      "source": "21Jingji",
-      "date": "2026-12-12",
-      "url": "https://www.21jingji.com/article/20261212/herald/3fb4c814e255aeb35625357e5461ed2c.html"
+      "id": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcxwxq4784345.d.html?vt=4",
+      "title": "销量冲进国产前三的小米SU7，为何刚过交付峰值就遭遇智驾信任滑坡？是技术爬坡期的阵痛，还是高调宣传与基础能力之间的断层？",
+      "summary": "小米SU7的智驾信任滑坡不是单一技术故障，而是技术长尾与宣传预期错位叠加：自动泊车BUG、高速NOA误识别和实线变道撞货车等个案接连出现，把L2辅助驾驶的责任边界推到台前。 销量进前列后，交付放量放大了智驾个案 排名口径：2026年5月SU7月销24023辆守...",
+      "source": "Sina_Cn",
+      "date": "2026-12-13",
+      "url": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcxwxq4784345.d.html?vt=4"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884278062951555153",
-      "title": "山东“省长杯”获奖名单出炉！无人驾驶矿车和鲁锦马面..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-12",
-      "url": "http://baijiahao.baidu.com/s?id=1884278062951555153"
+      "id": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcxwxt3799102.d.html?vt=4",
+      "title": "俄罗斯“勇士”飞越珠海金湾，阿联酋“骑士”驾驶中国L-15E腾空而起——当三支外军飞行表演队同台献技，中国航展正如何悄然升级为全球空中力量对话的‘非正式外交场’？",
+      "summary": "本届中国航展上，阿联酋“骑士”时隔12年重返珠海、7架全面换装中国L-15E，与俄罗斯“勇士”、中国空军“八一”同场，2016年后首次两外军同场；这让珠海把装备展示......",
+      "source": "Sina_Cn",
+      "date": "2026-12-13",
+      "url": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcxwxt3799102.d.html?vt=4"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884286088898600811",
-      "title": "综述丨从海湾信息技术展看AI技术产业化",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-12",
-      "url": "http://baijiahao.baidu.com/s?id=1884286088898600811"
+      "id": "https://www.bilibili.com/video/BV141CyzaEF2",
+      "title": "【B站】汽车如何实现自动驾驶",
+      "summary": "自动驾驶分为哪些级别，当前的智能驾驶发展到哪个阶段，实现自动驾驶的原理是啥，一起来看看吧...",
+      "source": "Bilibili",
+      "date": "2026-12-13",
+      "url": "https://www.bilibili.com/video/BV141CyzaEF2"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884195162507656805",
-      "title": "半两财经｜互联网保险“不赔”“免责”到底有多少坑？..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-12",
-      "url": "http://baijiahao.baidu.com/s?id=1884195162507656805"
+      "id": "https://www.bilibili.com/video/BV1Q2hw6qEPy",
+      "title": "【B站】用特斯拉满血FSD连续自动驾驶24小时会发生什么？",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-12-13",
+      "url": "https://www.bilibili.com/video/BV1Q2hw6qEPy"
     },
     {
-      "id": "https://www.iimedia.cn/c1098/121346.html",
-      "title": "特斯拉预计机器人业务将贡献八成收入，人形机器人产业进入规模化商用前夜",
-      "summary": "特斯拉预计2027年机器人业务将贡献八成收入，人形机器人正从概念验证迈向规模化商用阶段。与此同时，国产AI芯片与本土大模型的深度协同加速产业链自主化进程，全球算力布局因地缘因素面临深度重构。这一战略转向不仅预示着科技巨头业务版图的剧烈调整，更标志着全球制造业与服务业自动化将迎来历史性产业拐点，世界经济格局或因此重塑。...",
-      "source": "Iimedia_Cn",
-      "date": "2026-12-12",
-      "url": "https://www.iimedia.cn/c1098/121346.html"
+      "id": "https://www.bilibili.com/video/BV1AAtr68Eq2",
+      "title": "【B站】懒人福音：自动驾驶模组！",
+      "summary": "游戏：僵尸毁灭工程、projectzomboid\n模组：DerpyAutodrive\nID：3775160975\nBGM：雨后和猫，作者Idbony...",
+      "source": "Bilibili",
+      "date": "2026-12-13",
+      "url": "https://www.bilibili.com/video/BV1AAtr68Eq2"
     },
     {
-      "id": "https://www.jiemian.com/article/15433932.html",
-      "title": "汽车早报｜卢放辞任岚图汽车董事长 阿维塔10%股权挂牌转让首轮延期",
-      "summary": "NewsData报道",
-      "source": "Jiemian",
+      "id": "https://www.bilibili.com/video/BV1RqcNzxENr",
+      "title": "【B站】【硬核】2026自动驾驶技术全景：世界模型、VLA与车路协同",
+      "summary": "你以为自动驾驶的终极对决，是特斯拉的摄像头和Waymo的激光雷达之争？恰恰相反。这背后，是一场关于AI大脑的认知革命。朋友们，欢迎来到数字学府，让知识看得见，听得懂。今天，我们将一起潜入2026年的科技前沿，揭开自动驾驶技术全景的神秘面纱，看看当汽车拥有了“预见未来”的大脑，我们的出行将被如何彻底重...",
+      "source": "Bilibili",
+      "date": "2026-12-13",
+      "url": "https://www.bilibili.com/video/BV1RqcNzxENr"
+    },
+    {
+      "id": "https://www.bilibili.com/video/BV1TdCtzDEjs",
+      "title": "【B站】你敢尝试无人驾驶吗？",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-12-13",
+      "url": "https://www.bilibili.com/video/BV1TdCtzDEjs"
+    },
+    {
+      "id": "https://www.newsbreak.com/fortune-561435/5065774290050-rivian-spent-four-years-and-hundreds-of-millions-building-its-own-ai-chip-ceo-rj-scaringe-says-it-s-the-key-to-winning-evs",
+      "title": "Rivian spent four years and hundreds of millions building its own AI chip. CEO RJ Scaringe says it’s the key to winning EVs",
+      "summary": "Scaringe made an expensive bet to build the entire autonomous driving “tech stack” in-house, from the AI models to the silicon chips....",
+      "source": "NewsBreak",
       "date": "2026-12-12",
-      "url": "https://www.jiemian.com/article/15433932.html"
+      "url": "https://www.newsbreak.com/fortune-561435/5065774290050-rivian-spent-four-years-and-hundreds-of-millions-building-its-own-ai-chip-ceo-rj-scaringe-says-it-s-the-key-to-winning-evs"
+    },
+    {
+      "id": "https://fortune.com/2026/12/12/rivian-ceo-rj-scaringe/",
+      "title": "Why Rivian CEO RJ Scaringe believes winning in self-driving is key to winning in electric vehicles",
+      "summary": "Scaringe made an expensive bet to build the entire autonomous driving “tech stack” in-house, from the AI models to the silicon chips....",
+      "source": "Fortune",
+      "date": "2026-12-12",
+      "url": "https://fortune.com/2026/12/12/rivian-ceo-rj-scaringe/"
+    },
+    {
+      "id": "https://www.bostonglobe.com/2026/12/12/opinion/letters-self-driving-cars-greater-boston-landscape/",
+      "title": "That hum you hear - it’s the advance of self-driving cars",
+      "summary": "Andrew Miller's Ideas piece on how autonomous vehicles could change the Greater Boston landscape stirred a range of reactions from readers....",
+      "source": "The Boston Globe",
+      "date": "2026-12-12",
+      "url": "https://www.bostonglobe.com/2026/12/12/opinion/letters-self-driving-cars-greater-boston-landscape/"
     },
     {
       "id": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/",
@@ -161,46 +258,6 @@
       "source": "iTWire",
       "date": "2026-12-04",
       "url": "https://itwire.com/guest-articles/company-news/hpe-accelerates-secure-self-driving-networking-with-new-agentic-ai-and-security-innovations"
-    },
-    {
-      "id": "https://www.cnet.com/home/electric-vehicles/ford-fathom-ev-latitude-ai-hands-free-highway-assist-data-centers/",
-      "title": "Ford Fathom EV to Feature Ramp",
-      "summary": "Ford’s Latitude AI subsidiary says over-the-air updates will extend hands-free driving to more roads after launch, building toward point-to-point autonomous trips....",
-      "source": "CNET",
-      "date": "2026-12-03",
-      "url": "https://www.cnet.com/home/electric-vehicles/ford-fathom-ev-latitude-ai-hands-free-highway-assist-data-centers/"
-    },
-    {
-      "id": "https://www.thenews.com.pk/latest/1426098-motional-launches-fully-driverless-robotaxis-on-uber-in-las-vegas",
-      "title": "Motional launches fully driverless Robotaxis on Uber in Las Vegas",
-      "summary": "Hyundai-backed Motional started completely autonomous paid cab trips on Uber’s platform in Las Vegas on Wednesday, debuting its self-driving taxi service without human safety operators.A......",
-      "source": "The News International",
-      "date": "2026-12-02",
-      "url": "https://www.thenews.com.pk/latest/1426098-motional-launches-fully-driverless-robotaxis-on-uber-in-las-vegas"
-    },
-    {
-      "id": "https://www.techradar.com/vehicle-tech/self-driving-vehicles/new-york-bans-monthly-subscription-fees-for-built-in-car-features-but-autonomous-driving-is-a-glaring-loophole",
-      "title": "New York bans monthly subscription fees for “built-in” car features - but autonomous driving is a glaring loophole",
-      "summary": "Move has been made to prevent built-in features from requiring monthly payments...",
-      "source": "TechRadar",
-      "date": "2026-12-02",
-      "url": "https://www.techradar.com/vehicle-tech/self-driving-vehicles/new-york-bans-monthly-subscription-fees-for-built-in-car-features-but-autonomous-driving-is-a-glaring-loophole"
-    },
-    {
-      "id": "https://www.theverge.com/transportation/1048349/waymo-taps-amds-chips-to-help-power-its-robotaxi-brain",
-      "title": "Waymo taps AMD’s chips to help power its robotaxi ‘brain’.",
-      "summary": "We already knew Waymo was using AMD’s chips, but the new agreement finally clarifies the chipmaker’s exact role. Waymo says it’s deploying AMD’s energy-efficient, high-performance x86 embedded process...",
-      "source": "The Verge",
-      "date": "2026-12-01",
-      "url": "https://www.theverge.com/transportation/1048349/waymo-taps-amds-chips-to-help-power-its-robotaxi-brain"
-    },
-    {
-      "id": "https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/kodiak-ai-publishes-2026-voluntary-safety-self-assessment-as-it-prepares-to-launch-unsupervised-autonomous-highway-operations-by-end-of-year/2481181",
-      "title": "Kodiak AI Publishes 2026 Voluntary Safety Self-Assessment As It Prepares To Launch Unsupervised Autonomous Highway Operations By End Of Year",
-      "summary": "The Safety Report details the rigorous engineering, testing and operational protocols behind the company’s autonomous driving technology...",
-      "source": "The Manila Times",
-      "date": "2026-12-01",
-      "url": "https://www.manilatimes.net/2026/12/01/tmt-newswire/globenewswire/kodiak-ai-publishes-2026-voluntary-safety-self-assessment-as-it-prepares-to-launch-unsupervised-autonomous-highway-operations-by-end-of-year/2481181"
     }
   ]
 }
