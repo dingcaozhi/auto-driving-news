@@ -1,13 +1,17 @@
 {
-  "lastUpdated": "2026-12-13 12:58:52",
-  "totalCount": 32,
+  "lastUpdated": "2026-12-14 13:38:19",
+  "totalCount": 26,
   "sources": {
-    "Qingdaonews": 1,
-    "News_Baidu": 2,
-    "Sina_Cn": 12,
-    "Bjnews": 1,
-    "People_Cn": 1,
-    "Bilibili": 5,
+    "Nbd_Cn": 1,
+    "Chinanews": 1,
+    "News_Baidu": 5,
+    "Fx168News": 1,
+    "Ithome": 1,
+    "Intimes": 1,
+    "Smm_Cn": 3,
+    "21Jingji": 2,
+    "Sina_Cn": 1,
+    "SlashGear": 1,
     "NewsBreak": 1,
     "Fortune": 1,
     "The Boston Globe": 1,
@@ -15,185 +19,144 @@
     "CNET": 2,
     "The Financial Express": 1,
     "The Manila Times": 1,
-    "iTWire": 1,
-    "The News International": 1
+    "iTWire": 1
   },
   "news": [
     {
-      "id": "https://news.qingdaonews.com/qingdao/2026-12/13/content_23771821.htm",
-      "title": "开局“十五五” 奋斗正当时·青岛新担当 | 莱西：整零协同链上发力，共造“一辆车”",
+      "id": "https://www.nbd.com.cn/articles/2026-12-14/4677482.html",
+      "title": "轻舟智航L2与L4双发力，站稳2026头部梯队",
+      "summary": "中国智能驾驶产业正从功能上车竞速转入规模上量兑现的新阶段。据中国汽车工业协会数据，2026年前三季度，城市NOA标配和选配搭载量为288.79万辆，其中第三方供应商方案149.76万辆，占比约51.9...",
+      "source": "Nbd_Cn",
+      "date": "2026-12-14",
+      "url": "https://www.nbd.com.cn/articles/2026-12-14/4677482.html"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/sh/2026/12-14/10748097.shtml",
+      "title": "租赁网约车，维权有点难",
       "summary": "NewsData报道",
-      "source": "Qingdaonews",
-      "date": "2026-12-13",
-      "url": "https://news.qingdaonews.com/qingdao/2026-12/13/content_23771821.htm"
+      "source": "Chinanews",
+      "date": "2026-12-14",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748097.shtml"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884357505923213320",
-      "title": "马来西亚东海岸铁路首段开通，广州地铁提供西段维保服..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-13",
-      "url": "http://baijiahao.baidu.com/s?id=1884357505923213320"
-    },
-    {
-      "id": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcyipp3670148.d.html?vt=4",
-      "title": "俄罗斯‘勇士’飞过珠海上空时，为什么中国观众既为苏-35C鼓掌，又默默举起手机拍下歼-35A停机坪上的铆钉细节？",
-      "summary": "观众给苏-35S的掌声，给的是它用矢量推力把二十多吨重型机飞成密集编队和低速机动的硬功夫；而镜头对准歼-35A的铆钉和接缝，是在确认中国自己的隐身机经得起近距离逐寸细看......",
-      "source": "Sina_Cn",
-      "date": "2026-12-13",
-      "url": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcyipp3670148.d.html?vt=4"
-    },
-    {
-      "id": "https://news.sina.cn/bignews/opinion/2026-12-13/detail-inkcycfr3726477.d.html?vt=4",
-      "title": "小米SU7智驾实线变道撞货车各方观点",
-      "summary": "观点:观点组1: 门店以‘L2全责’为由拒绝提供后台数据、技术报告及实质性协助，实质转嫁举证责任，加剧消费者维权困境观点作者：小米SU7授权门店观点内容：只要是L2级辅助驾......",
-      "source": "Sina_Cn",
-      "date": "2026-12-13",
-      "url": "https://news.sina.cn/bignews/opinion/2026-12-13/detail-inkcycfr3726477.d.html?vt=4"
-    },
-    {
-      "id": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcxwxt3778074.d.html?vt=4",
-      "title": "扎波罗热小巴被击中那一刻，无人机战争的‘平民算法’失效了吗？",
-      "summary": "无人机战争的“平民算法”并没有为平民兜底：12月11日扎波罗热一辆载客小巴被无人机击中，5名乘客当场死亡，而7月已出现首例完全自主无人机直接致平民死亡的记录，AI识别并未给民用车辆加上“安全锁”。 小巴遇袭的基本事实与伤亡口径 时间与目标：12月11日，扎波罗...",
-      "source": "Sina_Cn",
-      "date": "2026-12-13",
-      "url": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcxwxt3778074.d.html?vt=4"
-    },
-    {
-      "id": "https://news.sina.cn/gn/2026-12-13/detail-inkcypvc2173317.d.html?vt=4",
-      "title": "最先进的主战主用直升机，“挂弹”亮相",
-      "summary": "来源：中国新闻周刊 近日，第十六届中国国际航空航天博览会（中国航展）在珠海正式拉开帷幕，展会飞行表演时刻，各类各型战机轮番登场。...",
-      "source": "Sina_Cn",
-      "date": "2026-12-13",
-      "url": "https://news.sina.cn/gn/2026-12-13/detail-inkcypvc2173317.d.html?vt=4"
-    },
-    {
-      "id": "https://news.sina.cn/bignews/opinion/2026-12-13/detail-inkcxwxv5313539.d.html?vt=4",
-      "title": "小米SU7智驾实线变道撞货车引发维权风波各方观点",
-      "summary": "观点:观点组1: 小米SU7智驾事故频发折射新势力在高阶宣传与基础能力之间存在严重割裂，技术落地远未匹配营销承诺。观点作者：作者观点内容：近期辅助驾驶事故集中于小米......",
-      "source": "Sina_Cn",
-      "date": "2026-12-13",
-      "url": "https://news.sina.cn/bignews/opinion/2026-12-13/detail-inkcxwxv5313539.d.html?vt=4"
-    },
-    {
-      "id": "https://news.sina.cn/2026-12-13/detail-inkcycfn4732325.d.html?vt=4",
-      "title": "福州顺风车司机猥亵女乘客被行拘6日，平台已永久封禁其实名关联账号",
-      "summary": "12月11日，福建省福州市女子小梦（化名）向澎湃新闻反映，她凌晨搭乘滴滴顺风车回家时，被司机诱导取消平台订单私下交易。途中司机将车驶入偏僻无灯小路，对她实施猥亵。当地警方已对涉事司机处以行政拘留六日。小梦质疑平台处置滞后，司机账号未在她首次投诉后立刻“冻结”。...",
-      "source": "Sina_Cn",
-      "date": "2026-12-13",
-      "url": "https://news.sina.cn/2026-12-13/detail-inkcycfn4732325.d.html?vt=4"
-    },
-    {
-      "id": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcycfn4711095.d.html?vt=4",
-      "title": "当L2系统在实线段自主变道且全程零预警，这到底是驾驶员失察，还是辅助驾驶越过了‘辅助’的伦理红线？",
-      "summary": "法律上驾驶员仍是L2事故的第一责任人，但驾驶员全责不等于系统无责——若小米SU7在实线自主变道且全程零预警属实，这已不只是驾驶员失察，而是辅助系统主动做出违章动作、又没给接管窗口，越过了“辅助不添乱”的边界。 事故经过与已确认回应 事发经过：2026年10月，...",
-      "source": "Sina_Cn",
-      "date": "2026-12-13",
-      "url": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcycfn4711095.d.html?vt=4"
-    },
-    {
-      "id": "https://www.bjnews.com.cn/detail/1797150844189707.html",
-      "title": "新华语典·“典”藏北京｜跨越百年：老京张遇上新算力",
-      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
-      "source": "Bjnews",
-      "date": "2026-12-13",
-      "url": "https://www.bjnews.com.cn/detail/1797150844189707.html"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1884416142830665953",
-      "title": "聚焦冰雪天气｜战冰雪、保畅通，湖北出动一万余警力",
+      "id": "http://baijiahao.baidu.com/s?id=1884506200825635881",
+      "title": "视频丨前一秒热血，下一秒泪目！本届航展直抵人心的那..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-13",
-      "url": "http://baijiahao.baidu.com/s?id=1884416142830665953"
+      "date": "2026-12-14",
+      "url": "http://baijiahao.baidu.com/s?id=1884506200825635881"
     },
     {
-      "id": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcycfr3752111.d.html?vt=4",
-      "title": "俄罗斯‘勇士’飞过珠海上空时，苏-35C的尾迹与歼-35A的静默停机坪并置——冷战遗产与新质战力同框，我们该如何读懂这场没有硝烟的‘空中外交’？",
-      "summary": "俄罗斯“勇士”队的苏-35S在珠海航展上以6机同步横滚、郁金香散开等超机动动作飞越金湾上空，而歼-35A则以真机形态静静停在1号馆中央任人近观——一架靠矢量推力“秀肌肉”......",
+      "id": "https://www.fx168news.com/article/1125673",
+      "title": "估值低位区间叠加产业预期改善，港股通汽车ETF华泰柏瑞（526020）12月14日上市-FX168",
+      "summary": "经历了2026年内的深度调整之后，港股汽车板块估值已回落至历史低位区间，而智能化与车企出海两条产业线索在当前有望向前延伸。截至2026年12月8日，恒生港股通汽车主题指数市盈率仅15.33倍，处于指数发布（2024/5/31）以来1.13%的低位区间。价格竞争、盈利下修等前期悲观...",
+      "source": "Fx168News",
+      "date": "2026-12-14",
+      "url": "https://www.fx168news.com/article/1125673"
+    },
+    {
+      "id": "https://www.ithome.com/1/041/301.htm",
+      "title": "特斯拉手机车钥匙新增防盗功能：手机静止时车辆无法启动",
+      "summary": "IT之家 12 月 14 日消息，特斯拉悄然为手机车钥匙新增了一项防盗功能：如果你的手机在一段时间内没有移动过，你的特斯拉将无法启动。 用户 @BLKMDL3 将一部备用 iPhone 遗落在他的 Model 3 中后发现了这项功能。他在 X（原推特）上表示，车子“无法启动，因为它检测到手机处于静止状态”。屏幕上弹出了“检测到手机钥匙处于静止状态”的提示，并要求他操作手机钥匙以启动车辆。 据IT之...",
+      "source": "Ithome",
+      "date": "2026-12-14",
+      "url": "https://www.ithome.com/1/041/301.htm"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884510362535214524",
+      "title": "湖北交警日均出动警力11000余人上路",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-14",
+      "url": "http://baijiahao.baidu.com/s?id=1884510362535214524"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884509448617994045",
+      "title": "完成1.4亿元种子轮融资！闵行这家企业正在寻找智能..",
+      "summary": "近日，闵行企业上海三生万智科技有限公司（简称“三生万智”）宣布完成1.4亿元种子轮融资，由中科创星领投，智微资本、永珺星芒、创合汇资本联合投资。资金将主要用于核心技术研发、首条产品管线推进及团队建设。这家成立于2026年...",
+      "source": "News_Baidu",
+      "date": "2026-12-14",
+      "url": "http://baijiahao.baidu.com/s?id=1884509448617994045"
+    },
+    {
+      "id": "https://intimes.com.my/news2a/index.php/2018-07-09-11-40-04/item/120034-2026-12-14-00-56-18",
+      "title": "以色列数千人挺内坦尼亚胡示威纵火 前部长呛：瘫痪整个国家",
+      "summary": "（综合14日电）以色列前总理内坦尼亚胡遭投票拉下台后，数千名支持者响应其号召，12日晚间涌入特拉维夫抗议，引爆激烈警民衝突。示威者在高速公路纵火、朝警方扔掷物品并吐口水，警方则出动高压水柱与闪光弹驱离，至少30人被捕，另有至少5名员警受伤，其中1人遭石块砸中。 纽约邮报报导，在与警方对峙的示威者当中，还包括内坦尼亚胡政府的前国家安全部长班格维尔，遭水砲车勐喷。就在不久前，班格维尔鼓动群众制造溷乱，...",
+      "source": "Intimes",
+      "date": "2026-12-14",
+      "url": "https://intimes.com.my/news2a/index.php/2018-07-09-11-40-04/item/120034-2026-12-14-00-56-18"
+    },
+    {
+      "id": "https://news.smm.cn/news/KCXB7BW4UJLPFMTDWBE2Y6OXCDUC5CS5R4PN56A",
+      "title": "美国BIS新规 为何智驾芯片“先慌了”？",
+      "summary": "11月19日，美国商务部工业和安全局（BIS）的新规则登上《联邦公报》，当天生效。 从管控范围来看，这是一项针对全球半导体产业链的普遍性限制。但耐人寻味的是，最先绷紧神经的，反而是智能驾驶芯片。 这一反常现象的根源，在于新规的一项关键调整：收紧了先进芯片制造环节的审查要求，取消了部分此前允许晶圆代工...",
+      "source": "Smm_Cn",
+      "date": "2026-12-14",
+      "url": "https://news.smm.cn/news/KCXB7BW4UJLPFMTDWBE2Y6OXCDUC5CS5R4PN56A"
+    },
+    {
+      "id": "https://news.smm.cn/news/OIDW6XCYLDWNYQVRQYXBO2GIKQIYBROQ6OCYHUI",
+      "title": "大众集团官宣启动定制芯片项目 力争降本15%",
+      "summary": "当地时间12月11日，大众汽车集团宣布，计划与多家国际技术合作伙伴共同开发面向下一代汽车的定制化芯片，项目命名为Lambda 51°。相关研发工作将以德国德累斯顿透明工厂（Transparent Factory）为中心展开，重点开发适用于高级驾驶辅助系统（ADAS）、信息娱乐系统、车联网及人工智能应...",
+      "source": "Smm_Cn",
+      "date": "2026-12-14",
+      "url": "https://news.smm.cn/news/OIDW6XCYLDWNYQVRQYXBO2GIKQIYBROQ6OCYHUI"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261214/herald/4960852dfcf57b60d4e3e84fd3143a11.html",
+      "title": "字节跳动组织架构调整，梁汝波挂帅大模型；创始人黄峥拟减持拼多多｜一周未来商业",
+      "summary": "NewsData报道",
+      "source": "21Jingji",
+      "date": "2026-12-14",
+      "url": "https://www.21jingji.com/article/20261214/herald/4960852dfcf57b60d4e3e84fd3143a11.html"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261214/herald/787d455ec4c809e72fdc9ddfd9742200.html",
+      "title": "“航展第一村”三代人的蓝天梦：头顶这片天，已是另一片天",
+      "summary": "NewsData报道",
+      "source": "21Jingji",
+      "date": "2026-12-14",
+      "url": "https://www.21jingji.com/article/20261214/herald/787d455ec4c809e72fdc9ddfd9742200.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884338727833907948",
+      "title": "开局起步“十五五”｜青冈：全方位守牢群众平安出行路",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-14",
+      "url": "http://baijiahao.baidu.com/s?id=1884338727833907948"
+    },
+    {
+      "id": "https://news.smm.cn/news/3LQUXYOEGHZTUBXMOQLKO3ONUAOICRHMGSS4VIY",
+      "title": "中创新航航空级电池实现310Wh/kg级量产",
+      "summary": "近日，第十六届中国国际航空航天博览会在珠海启幕。航展期间，中创新航董事长刘静瑜一行走访低空经济生态伙伴，围绕航空动力电池技术创新、产业协同及商业化应用等议题展开交流。 目前，中创新航正加快航空电动化布局。技术层面，中创新航依托全球首创的 “顶流圆柱” 电池技术打造航空专用电池，宣称已实现多项行业领先...",
+      "source": "Smm_Cn",
+      "date": "2026-12-14",
+      "url": "https://news.smm.cn/news/3LQUXYOEGHZTUBXMOQLKO3ONUAOICRHMGSS4VIY"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884505413418438431",
+      "title": "租赁网约车，维权难在哪儿",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-14",
+      "url": "http://baijiahao.baidu.com/s?id=1884505413418438431"
+    },
+    {
+      "id": "https://news.sina.cn/2026-12-14/detail-inkeawzz1710652.d.html?vt=4",
+      "title": "港股成交不足2000亿，都怪美股“加时”？",
+      "summary": "港股近期成交低迷并非主要受美股延长交易时间影响，而是与年底假期临近、次新股解禁、美联储加息及市场情绪等多重因素相关，年底“粉饰橱窗”效应预计偏弱且更多体现为局部和结构性现象。 12月14日，恒生指数上涨0.47%，报收22332点，成交额1722亿港元。12月...",
       "source": "Sina_Cn",
-      "date": "2026-12-13",
-      "url": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcycfr3752111.d.html?vt=4"
+      "date": "2026-12-14",
+      "url": "https://news.sina.cn/2026-12-14/detail-inkeawzz1710652.d.html?vt=4"
     },
     {
-      "id": "http://finance.people.com.cn/n1/2026/1213/c1004-40850212.html",
-      "title": "甘肃庆阳：黄土塬上“种”算力--经济·科技--人民网",
-      "summary": "本报记者尚杰王冰雅本报通讯员李红军虽是寒冬，可在陇东的董志塬上，一座座数据中心里，机房内服务器高速运转，数据流跨越山海，在全国算力网络中奔涌。2021年12月，国家发展改革委等四部委批复甘肃启动全国一...",
-      "source": "People_Cn",
+      "id": "https://www.slashgear.com/2344532/tesla-full-self-driving-china-launch-crashes/",
+      "title": "Tesla's 'Full Self-Driving' Feature Was Just Enabled In China, And Cars Are Already Crashing",
+      "summary": "Tesla's controversial autonomous Full Self-Driving has launched in China. Stories and videos of crashes are already racking up on social media....",
+      "source": "SlashGear",
       "date": "2026-12-13",
-      "url": "http://finance.people.com.cn/n1/2026/1213/c1004-40850212.html"
-    },
-    {
-      "id": "https://news.sina.cn/bignews/opinion/2026-12-13/detail-inkcxwxt3799862.d.html?vt=4",
-      "title": "歼-35A震撼首秀 空军体系化作战全面亮相各方观点",
-      "summary": "观点:观点组1: 中国航空装备已全面迈入体系融合、数智驱动、自主可控的新发展阶段。观点作者：石汉娟观点内容：空军装备建设正加快实现从‘要素叠加’到‘体系融合’的跃升；数......",
-      "source": "Sina_Cn",
-      "date": "2026-12-13",
-      "url": "https://news.sina.cn/bignews/opinion/2026-12-13/detail-inkcxwxt3799862.d.html?vt=4"
-    },
-    {
-      "id": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcycfn4712947.d.html?vt=4",
-      "title": "当车门因低压断电无法开启、起火成因未明、制动异常存疑——智能汽车的‘黑匣子’该由谁来解密？",
-      "summary": "按现行规定，智能汽车的EDR原始数据由车企加密管控，公安交管和司法鉴定机构可凭文书调取，普通车主没有直接读取权限——这正是“装得上、打不开”的症结所在。 黑匣子能回答哪些疑问 制动异常：EDR记录碰撞前5秒至碰撞后250毫秒的车速、制动踏板、加速踏板、安全带和...",
-      "source": "Sina_Cn",
-      "date": "2026-12-13",
-      "url": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcycfn4712947.d.html?vt=4"
-    },
-    {
-      "id": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcxwxq4784345.d.html?vt=4",
-      "title": "销量冲进国产前三的小米SU7，为何刚过交付峰值就遭遇智驾信任滑坡？是技术爬坡期的阵痛，还是高调宣传与基础能力之间的断层？",
-      "summary": "小米SU7的智驾信任滑坡不是单一技术故障，而是技术长尾与宣传预期错位叠加：自动泊车BUG、高速NOA误识别和实线变道撞货车等个案接连出现，把L2辅助驾驶的责任边界推到台前。 销量进前列后，交付放量放大了智驾个案 排名口径：2026年5月SU7月销24023辆守...",
-      "source": "Sina_Cn",
-      "date": "2026-12-13",
-      "url": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcxwxq4784345.d.html?vt=4"
-    },
-    {
-      "id": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcxwxt3799102.d.html?vt=4",
-      "title": "俄罗斯“勇士”飞越珠海金湾，阿联酋“骑士”驾驶中国L-15E腾空而起——当三支外军飞行表演队同台献技，中国航展正如何悄然升级为全球空中力量对话的‘非正式外交场’？",
-      "summary": "本届中国航展上，阿联酋“骑士”时隔12年重返珠海、7架全面换装中国L-15E，与俄罗斯“勇士”、中国空军“八一”同场，2016年后首次两外军同场；这让珠海把装备展示......",
-      "source": "Sina_Cn",
-      "date": "2026-12-13",
-      "url": "https://news.sina.cn/bignews/insight/2026-12-13/detail-inkcxwxt3799102.d.html?vt=4"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV141CyzaEF2",
-      "title": "【B站】汽车如何实现自动驾驶",
-      "summary": "自动驾驶分为哪些级别，当前的智能驾驶发展到哪个阶段，实现自动驾驶的原理是啥，一起来看看吧...",
-      "source": "Bilibili",
-      "date": "2026-12-13",
-      "url": "https://www.bilibili.com/video/BV141CyzaEF2"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV1Q2hw6qEPy",
-      "title": "【B站】用特斯拉满血FSD连续自动驾驶24小时会发生什么？",
-      "summary": "B站视频",
-      "source": "Bilibili",
-      "date": "2026-12-13",
-      "url": "https://www.bilibili.com/video/BV1Q2hw6qEPy"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV1AAtr68Eq2",
-      "title": "【B站】懒人福音：自动驾驶模组！",
-      "summary": "游戏：僵尸毁灭工程、projectzomboid\n模组：DerpyAutodrive\nID：3775160975\nBGM：雨后和猫，作者Idbony...",
-      "source": "Bilibili",
-      "date": "2026-12-13",
-      "url": "https://www.bilibili.com/video/BV1AAtr68Eq2"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV1RqcNzxENr",
-      "title": "【B站】【硬核】2026自动驾驶技术全景：世界模型、VLA与车路协同",
-      "summary": "你以为自动驾驶的终极对决，是特斯拉的摄像头和Waymo的激光雷达之争？恰恰相反。这背后，是一场关于AI大脑的认知革命。朋友们，欢迎来到数字学府，让知识看得见，听得懂。今天，我们将一起潜入2026年的科技前沿，揭开自动驾驶技术全景的神秘面纱，看看当汽车拥有了“预见未来”的大脑，我们的出行将被如何彻底重...",
-      "source": "Bilibili",
-      "date": "2026-12-13",
-      "url": "https://www.bilibili.com/video/BV1RqcNzxENr"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV1TdCtzDEjs",
-      "title": "【B站】你敢尝试无人驾驶吗？",
-      "summary": "B站视频",
-      "source": "Bilibili",
-      "date": "2026-12-13",
-      "url": "https://www.bilibili.com/video/BV1TdCtzDEjs"
+      "url": "https://www.slashgear.com/2344532/tesla-full-self-driving-china-launch-crashes/"
     },
     {
       "id": "https://www.newsbreak.com/fortune-561435/5065774290050-rivian-spent-four-years-and-hundreds-of-millions-building-its-own-ai-chip-ceo-rj-scaringe-says-it-s-the-key-to-winning-evs",
@@ -258,6 +221,14 @@
       "source": "iTWire",
       "date": "2026-12-04",
       "url": "https://itwire.com/guest-articles/company-news/hpe-accelerates-secure-self-driving-networking-with-new-agentic-ai-and-security-innovations"
+    },
+    {
+      "id": "https://www.cnet.com/home/electric-vehicles/ford-fathom-ev-latitude-ai-hands-free-highway-assist-data-centers/",
+      "title": "Ford Fathom EV to Feature Ramp",
+      "summary": "Ford’s Latitude AI subsidiary says over-the-air updates will extend hands-free driving to more roads after launch, building toward point-to-point autonomous trips....",
+      "source": "CNET",
+      "date": "2026-12-03",
+      "url": "https://www.cnet.com/home/electric-vehicles/ford-fathom-ev-latitude-ai-hands-free-highway-assist-data-centers/"
     }
   ]
 }
