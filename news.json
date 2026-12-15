@@ -1,154 +1,268 @@
 {
-  "lastUpdated": "2026-12-14 13:38:19",
-  "totalCount": 26,
+  "lastUpdated": "2026-12-15 19:16:50",
+  "totalCount": 46,
   "sources": {
+    "21Jingji": 1,
+    "Ithome": 2,
+    "News_Baidu": 12,
     "Nbd_Cn": 1,
+    "Woshipm": 1,
     "Chinanews": 1,
-    "News_Baidu": 5,
-    "Fx168News": 1,
-    "Ithome": 1,
-    "Intimes": 1,
-    "Smm_Cn": 3,
-    "21Jingji": 2,
-    "Sina_Cn": 1,
+    "Orientaldaily": 1,
+    "Smzdm": 2,
+    "Bilibili": 5,
+    "PR Newswire UK": 1,
+    "Livemint": 1,
+    "Engadget": 1,
     "SlashGear": 1,
+    "News18": 1,
     "NewsBreak": 1,
     "Fortune": 1,
     "The Boston Globe": 1,
+    "Business Insider": 1,
     "Breaking Defense": 1,
-    "CNET": 2,
+    "CNET": 1,
     "The Financial Express": 1,
     "The Manila Times": 1,
-    "iTWire": 1
+    "TechCrunch": 1,
+    "NDTV Profit": 1,
+    "Seeking Alpha": 2,
+    "EUROPE SAYS": 1,
+    "iTWire": 1,
+    "Investor's Business Daily": 1
   },
   "news": [
     {
-      "id": "https://www.nbd.com.cn/articles/2026-12-14/4677482.html",
-      "title": "轻舟智航L2与L4双发力，站稳2026头部梯队",
-      "summary": "中国智能驾驶产业正从功能上车竞速转入规模上量兑现的新阶段。据中国汽车工业协会数据，2026年前三季度，城市NOA标配和选配搭载量为288.79万辆，其中第三方供应商方案149.76万辆，占比约51.9...",
-      "source": "Nbd_Cn",
-      "date": "2026-12-14",
-      "url": "https://www.nbd.com.cn/articles/2026-12-14/4677482.html"
+      "id": "https://www.21jingji.com/article/20261215/herald/d982ca80ec470462dd00a9aa97c5140e.html",
+      "title": "东莞持续严查！一批司机被查获",
+      "summary": "东莞持续严查！一批司机被查获。秋冬时节不少人把酒精当成“暖身神器”小酌一杯增添氛围但贪杯极易意识模糊近期东莞交警持续严查酒醉驾违法行为紧盯重点路段与重点时段开展整治大家千万别心存侥幸酒后驾车下面曝光一...",
+      "source": "21Jingji",
+      "date": "2026-12-15",
+      "url": "https://www.21jingji.com/article/20261215/herald/d982ca80ec470462dd00a9aa97c5140e.html"
     },
     {
-      "id": "https://www.chinanews.com.cn/sh/2026/12-14/10748097.shtml",
-      "title": "租赁网约车，维权有点难",
-      "summary": "NewsData报道",
-      "source": "Chinanews",
-      "date": "2026-12-14",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-14/10748097.shtml"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1884506200825635881",
-      "title": "视频丨前一秒热血，下一秒泪目！本届航展直抵人心的那..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-14",
-      "url": "http://baijiahao.baidu.com/s?id=1884506200825635881"
-    },
-    {
-      "id": "https://www.fx168news.com/article/1125673",
-      "title": "估值低位区间叠加产业预期改善，港股通汽车ETF华泰柏瑞（526020）12月14日上市-FX168",
-      "summary": "经历了2026年内的深度调整之后，港股汽车板块估值已回落至历史低位区间，而智能化与车企出海两条产业线索在当前有望向前延伸。截至2026年12月8日，恒生港股通汽车主题指数市盈率仅15.33倍，处于指数发布（2024/5/31）以来1.13%的低位区间。价格竞争、盈利下修等前期悲观...",
-      "source": "Fx168News",
-      "date": "2026-12-14",
-      "url": "https://www.fx168news.com/article/1125673"
-    },
-    {
-      "id": "https://www.ithome.com/1/041/301.htm",
-      "title": "特斯拉手机车钥匙新增防盗功能：手机静止时车辆无法启动",
-      "summary": "IT之家 12 月 14 日消息，特斯拉悄然为手机车钥匙新增了一项防盗功能：如果你的手机在一段时间内没有移动过，你的特斯拉将无法启动。 用户 @BLKMDL3 将一部备用 iPhone 遗落在他的 Model 3 中后发现了这项功能。他在 X（原推特）上表示，车子“无法启动，因为它检测到手机处于静止状态”。屏幕上弹出了“检测到手机钥匙处于静止状态”的提示，并要求他操作手机钥匙以启动车辆。 据IT之...",
+      "id": "https://www.ithome.com/1/042/097.htm",
+      "title": "华为余承东：问界新 M8 和今天上市的新 M7 都是华为团队来主导的产品研发设计",
+      "summary": "IT之家 12 月 15 日现场消息，在今天的鸿蒙智行问界新 M7 发布会上，华为常务董事、产品投资评审委员会主任、终端 BG 董事长余承东登台主讲。 余承东在现场公布了问界汽车几年来取得的成绩，并表示今天上市的问界新 M7 以及上个月刚上市的问界新 M8，都是华为团队来主导的产品的研发设计。 参考IT之家此前报道，鸿蒙智行问界新 M8 旗舰 SUV 已于 11 月 13 日正式上市，采用面向 L...",
       "source": "Ithome",
-      "date": "2026-12-14",
-      "url": "https://www.ithome.com/1/041/301.htm"
+      "date": "2026-12-15",
+      "url": "https://www.ithome.com/1/042/097.htm"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884510362535214524",
-      "title": "湖北交警日均出动警力11000余人上路",
+      "id": "http://baijiahao.baidu.com/s?id=1884594500922057407",
+      "title": "以创新推动南海区域协同发展",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-14",
-      "url": "http://baijiahao.baidu.com/s?id=1884510362535214524"
+      "date": "2026-12-15",
+      "url": "http://baijiahao.baidu.com/s?id=1884594500922057407"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884509448617994045",
-      "title": "完成1.4亿元种子轮融资！闵行这家企业正在寻找智能..",
-      "summary": "近日，闵行企业上海三生万智科技有限公司（简称“三生万智”）宣布完成1.4亿元种子轮融资，由中科创星领投，智微资本、永珺星芒、创合汇资本联合投资。资金将主要用于核心技术研发、首条产品管线推进及团队建设。这家成立于2026年...",
-      "source": "News_Baidu",
-      "date": "2026-12-14",
-      "url": "http://baijiahao.baidu.com/s?id=1884509448617994045"
+      "id": "https://www.nbd.com.cn/articles/2026-12-15/4678630.html",
+      "title": "赛力斯推出物理AI品牌“AIROB” 首款消费级四足机器人将在火山引擎FORCE大会上发布",
+      "summary": "12月15日，《每日经济新闻》记者获悉，赛力斯物理AI品牌——AIROB已于12月14日正式对外公布。赛力斯方面表示，未来，AIROB将围绕工业、服务、消费三个方向展开探索，持续拓展产品矩阵，探索不同...",
+      "source": "Nbd_Cn",
+      "date": "2026-12-15",
+      "url": "https://www.nbd.com.cn/articles/2026-12-15/4678630.html"
     },
     {
-      "id": "https://intimes.com.my/news2a/index.php/2018-07-09-11-40-04/item/120034-2026-12-14-00-56-18",
-      "title": "以色列数千人挺内坦尼亚胡示威纵火 前部长呛：瘫痪整个国家",
-      "summary": "（综合14日电）以色列前总理内坦尼亚胡遭投票拉下台后，数千名支持者响应其号召，12日晚间涌入特拉维夫抗议，引爆激烈警民衝突。示威者在高速公路纵火、朝警方扔掷物品并吐口水，警方则出动高压水柱与闪光弹驱离，至少30人被捕，另有至少5名员警受伤，其中1人遭石块砸中。 纽约邮报报导，在与警方对峙的示威者当中，还包括内坦尼亚胡政府的前国家安全部长班格维尔，遭水砲车勐喷。就在不久前，班格维尔鼓动群众制造溷乱，...",
-      "source": "Intimes",
-      "date": "2026-12-14",
-      "url": "https://intimes.com.my/news2a/index.php/2018-07-09-11-40-04/item/120034-2026-12-14-00-56-18"
-    },
-    {
-      "id": "https://news.smm.cn/news/KCXB7BW4UJLPFMTDWBE2Y6OXCDUC5CS5R4PN56A",
-      "title": "美国BIS新规 为何智驾芯片“先慌了”？",
-      "summary": "11月19日，美国商务部工业和安全局（BIS）的新规则登上《联邦公报》，当天生效。 从管控范围来看，这是一项针对全球半导体产业链的普遍性限制。但耐人寻味的是，最先绷紧神经的，反而是智能驾驶芯片。 这一反常现象的根源，在于新规的一项关键调整：收紧了先进芯片制造环节的审查要求，取消了部分此前允许晶圆代工...",
-      "source": "Smm_Cn",
-      "date": "2026-12-14",
-      "url": "https://news.smm.cn/news/KCXB7BW4UJLPFMTDWBE2Y6OXCDUC5CS5R4PN56A"
-    },
-    {
-      "id": "https://news.smm.cn/news/OIDW6XCYLDWNYQVRQYXBO2GIKQIYBROQ6OCYHUI",
-      "title": "大众集团官宣启动定制芯片项目 力争降本15%",
-      "summary": "当地时间12月11日，大众汽车集团宣布，计划与多家国际技术合作伙伴共同开发面向下一代汽车的定制化芯片，项目命名为Lambda 51°。相关研发工作将以德国德累斯顿透明工厂（Transparent Factory）为中心展开，重点开发适用于高级驾驶辅助系统（ADAS）、信息娱乐系统、车联网及人工智能应...",
-      "source": "Smm_Cn",
-      "date": "2026-12-14",
-      "url": "https://news.smm.cn/news/OIDW6XCYLDWNYQVRQYXBO2GIKQIYBROQ6OCYHUI"
-    },
-    {
-      "id": "https://www.21jingji.com/article/20261214/herald/4960852dfcf57b60d4e3e84fd3143a11.html",
-      "title": "字节跳动组织架构调整，梁汝波挂帅大模型；创始人黄峥拟减持拼多多｜一周未来商业",
-      "summary": "NewsData报道",
-      "source": "21Jingji",
-      "date": "2026-12-14",
-      "url": "https://www.21jingji.com/article/20261214/herald/4960852dfcf57b60d4e3e84fd3143a11.html"
-    },
-    {
-      "id": "https://www.21jingji.com/article/20261214/herald/787d455ec4c809e72fdc9ddfd9742200.html",
-      "title": "“航展第一村”三代人的蓝天梦：头顶这片天，已是另一片天",
-      "summary": "NewsData报道",
-      "source": "21Jingji",
-      "date": "2026-12-14",
-      "url": "https://www.21jingji.com/article/20261214/herald/787d455ec4c809e72fdc9ddfd9742200.html"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1884338727833907948",
-      "title": "开局起步“十五五”｜青冈：全方位守牢群众平安出行路",
+      "id": "http://baijiahao.baidu.com/s?id=1884617064127112989",
+      "title": "深夜公交站的暖心一幕：上海“金山7路”女司机为自闭..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-14",
-      "url": "http://baijiahao.baidu.com/s?id=1884338727833907948"
+      "date": "2026-12-15",
+      "url": "http://baijiahao.baidu.com/s?id=1884617064127112989"
     },
     {
-      "id": "https://news.smm.cn/news/3LQUXYOEGHZTUBXMOQLKO3ONUAOICRHMGSS4VIY",
-      "title": "中创新航航空级电池实现310Wh/kg级量产",
-      "summary": "近日，第十六届中国国际航空航天博览会在珠海启幕。航展期间，中创新航董事长刘静瑜一行走访低空经济生态伙伴，围绕航空动力电池技术创新、产业协同及商业化应用等议题展开交流。 目前，中创新航正加快航空电动化布局。技术层面，中创新航依托全球首创的 “顶流圆柱” 电池技术打造航空专用电池，宣称已实现多项行业领先...",
-      "source": "Smm_Cn",
-      "date": "2026-12-14",
-      "url": "https://news.smm.cn/news/3LQUXYOEGHZTUBXMOQLKO3ONUAOICRHMGSS4VIY"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1884505413418438431",
-      "title": "租赁网约车，维权难在哪儿",
+      "id": "http://baijiahao.baidu.com/s?id=1884615882288423665",
+      "title": "荣军之路，你我同行：广汽荣军万里行公益行动在临沂正..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-14",
-      "url": "http://baijiahao.baidu.com/s?id=1884505413418438431"
+      "date": "2026-12-15",
+      "url": "http://baijiahao.baidu.com/s?id=1884615882288423665"
     },
     {
-      "id": "https://news.sina.cn/2026-12-14/detail-inkeawzz1710652.d.html?vt=4",
-      "title": "港股成交不足2000亿，都怪美股“加时”？",
-      "summary": "港股近期成交低迷并非主要受美股延长交易时间影响，而是与年底假期临近、次新股解禁、美联储加息及市场情绪等多重因素相关，年底“粉饰橱窗”效应预计偏弱且更多体现为局部和结构性现象。 12月14日，恒生指数上涨0.47%，报收22332点，成交额1722亿港元。12月...",
-      "source": "Sina_Cn",
+      "id": "http://baijiahao.baidu.com/s?id=1884613324640499683",
+      "title": "从“管销售”到“帮干活”：一台工作手机的AI含金量..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-15",
+      "url": "http://baijiahao.baidu.com/s?id=1884613324640499683"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884618297332056589",
+      "title": "新西兰汽车路税贴纸明年3月1日起取消 车主可在线续..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-15",
+      "url": "http://baijiahao.baidu.com/s?id=1884618297332056589"
+    },
+    {
+      "id": "https://www.ithome.com/1/041/998.htm",
+      "title": "小米公布四款车型冬季续航实测数据：全系车型通关，三款里程“破千”",
+      "summary": "IT之家 12 月 15 日消息，小米汽车今天（15 日）公布了 SU7、YU7、澎程 N70、N90 四款车型冬季高速续航实测成绩，测试全程山海关至哈尔滨高速，平均时速 104km/h、气温-5℃ 至 5℃，全系车型通关，三款里程突破千公里。 具体来看，车辆载重 3 人 +11kg 拍摄设备，驾驶模式选用“经济”，胎压 2.9bar，动能回收为标准、保持停止，空调温度自动 23℃，四车高速行驶里...",
+      "source": "Ithome",
+      "date": "2026-12-15",
+      "url": "https://www.ithome.com/1/041/998.htm"
+    },
+    {
+      "id": "https://www.woshipm.com/marketing/6510501.html",
+      "title": "JTBD的前世今生 – 人人都是产品经理",
+      "summary": "JTBD（Jobs To Be Done）理论，指“待办任务”或“待完成的工作”，由哈佛商学院教授克莱顿·克里斯坦森 (Clayton Christensen）命名并推广普及。 任务，即消费者在特定场景下希望解决的问题、生活中得到的改善，或者个体想要取得的进展...",
+      "source": "Woshipm",
+      "date": "2026-12-15",
+      "url": "https://www.woshipm.com/marketing/6510501.html"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/sh/2026/12-15/10748919.shtml",
+      "title": "4年150余起事故 票据重复露马脚 男子碰瓷骗保获刑4年",
+      "summary": "两起不同的交通事故，却出现了同一张医疗收费单据。就是这重复出现的票据，让一名兼职网约车司机露出破绽。2026年6月，天津市红桥区人民法院一审以诈骗罪判处白某有期徒刑四年，并处罚金4万元。...",
+      "source": "Chinanews",
+      "date": "2026-12-15",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748919.shtml"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884616773461398664",
+      "title": "浙江省发改委新设了一个处，为两个字",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-15",
+      "url": "http://baijiahao.baidu.com/s?id=1884616773461398664"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884616005147437139",
+      "title": "张雪机车、马拉松“破2”、国足……这些人和事，都藏..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-15",
+      "url": "http://baijiahao.baidu.com/s?id=1884616005147437139"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884605916130254440",
+      "title": "智算如何再造西部城市产业版图——“算力西行”走访调..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-15",
+      "url": "http://baijiahao.baidu.com/s?id=1884605916130254440"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884556810988671108",
+      "title": "焦点访谈丨先进制造业向“融”发力",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-15",
+      "url": "http://baijiahao.baidu.com/s?id=1884556810988671108"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884612651249166255",
+      "title": "冰雪里那声 “一二三”！群众轿车滑入边沟，公安局长..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-15",
+      "url": "http://baijiahao.baidu.com/s?id=1884612651249166255"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884610753374619059",
+      "title": "甘肃省市县三级院前急救力量全力奔赴震中 开展医疗救..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-15",
+      "url": "http://baijiahao.baidu.com/s?id=1884610753374619059"
+    },
+    {
+      "id": "https://www.orientaldaily.com.my/news/spr/2026/12/15/870564",
+      "title": "狮城政府机构内部入口网站遭入侵 逾4万7000停车纪录外泄",
+      "summary": "（新加坡15日讯）新加坡政府机构人员用来管理停车记录的内部门户网站遭到未经授权访问，超过4万7000份停车记录的相关车牌号码、停车地点和时间，及缴付的停车费金额被外泄。新加坡政府开源科技部（简称OGP）周一（14日）晚上在官方网站上发文透露，遭入侵的是停车应用Parking.sg的内部门户网站（internal portal），事件发生在本月12日，傍晚7时47分至晚上8时之间。入侵行为于当天晚上...",
+      "source": "Orientaldaily",
+      "date": "2026-12-15",
+      "url": "https://www.orientaldaily.com.my/news/spr/2026/12/15/870564"
+    },
+    {
+      "id": "https://post.smzdm.com/p/ae6o6doq/",
+      "title": "关键时刻真能救命！问界驾驶员失能辅助功能已触发超440次 成功率100%",
+      "summary": "快科技12月15日消息，今日下午，在鸿蒙智行问界新M7上市发布会上，赛力斯总裁张正萍公布了问界汽车在主动安全领域的最新成绩。张正萍透露，问界于2025年率先推出的驾驶员失能辅助功能，截至目前已累计触发......",
+      "source": "Smzdm",
+      "date": "2026-12-15",
+      "url": "https://post.smzdm.com/p/ae6o6doq/"
+    },
+    {
+      "id": "https://post.smzdm.com/p/a95k5e20/",
+      "title": "海狮08首次OTA：迪迪虾之外，这五项安全升级对上了哪些车主痛点",
+      "summary": "12月14日，比亚迪海狮08全系迎来首次OTA升级，新增15项功能、优化8项体验。迪迪虾之外真正值得追问的是安全部分：官方公告把低速紧急制动与加速踏板防误踩列为安全方面新增的两项主动安全功能。8项优化......",
+      "source": "Smzdm",
+      "date": "2026-12-15",
+      "url": "https://post.smzdm.com/p/a95k5e20/"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884614455113957935",
+      "title": "超跌后集体拉升，板块龙头2连板！",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-15",
+      "url": "http://baijiahao.baidu.com/s?id=1884614455113957935"
+    },
+    {
+      "id": "https://www.bilibili.com/video/BV1keCRzSEcG",
+      "title": "【B站】自动驾驶的开启方法",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-12-15",
+      "url": "https://www.bilibili.com/video/BV1keCRzSEcG"
+    },
+    {
+      "id": "https://www.bilibili.com/video/BV1drK6zMEu9",
+      "title": "【B站】死亡搁浅2 如和开启自动驾驶",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-12-15",
+      "url": "https://www.bilibili.com/video/BV1drK6zMEu9"
+    },
+    {
+      "id": "https://www.bilibili.com/video/BV1Q2hw6qEPy",
+      "title": "【B站】用特斯拉满血FSD连续自动驾驶24小时会发生什么？",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-12-15",
+      "url": "https://www.bilibili.com/video/BV1Q2hw6qEPy"
+    },
+    {
+      "id": "https://www.bilibili.com/video/BV1WMUuzzEAL",
+      "title": "【B站】广州无人驾驶网约车",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-12-15",
+      "url": "https://www.bilibili.com/video/BV1WMUuzzEAL"
+    },
+    {
+      "id": "https://www.bilibili.com/video/BV1AAtr68Eq2",
+      "title": "【B站】懒人福音：自动驾驶模组！",
+      "summary": "游戏：僵尸毁灭工程、projectzomboid\n模组：DerpyAutodrive\nID：3775160975\nBGM：雨后和猫，作者Idbony...",
+      "source": "Bilibili",
+      "date": "2026-12-15",
+      "url": "https://www.bilibili.com/video/BV1AAtr68Eq2"
+    },
+    {
+      "id": "https://www.prnewswire.co.uk/news-releases/huawei-stellar-ai-autonomous-driving-network-unleashes-productivity-in-the-agentic-era-302966457.html",
+      "title": "Huawei Stellar AI Autonomous Driving Network Unleashes Productivity in the Agentic Era",
+      "summary": "/PRNewswire/ -- During the Smart Campus Forum held at GITEX GLOBAL 2026, Wang Hui, President of the NCE Data Communication Domain of Huawei's Data......",
+      "source": "PR Newswire UK",
       "date": "2026-12-14",
-      "url": "https://news.sina.cn/2026-12-14/detail-inkeawzz1710652.d.html?vt=4"
+      "url": "https://www.prnewswire.co.uk/news-releases/huawei-stellar-ai-autonomous-driving-network-unleashes-productivity-in-the-agentic-era-302966457.html"
+    },
+    {
+      "id": "https://www.livemint.com/market/stock-market-news/tesla-shares-surge-6-after-last-weeks-sharp-sell-off-two-key-factors-lift-investor-optimism-11797270784686.html",
+      "title": "Tesla shares surge 6% after last week's sharp sell-off; two key factors lift investor optimism",
+      "summary": "Tesla shares rose 6% after its website listed China among markets eligible for monthly supervised FSD subscriptions. The listing does not confirm the service is available there: the Chinese site still...",
+      "source": "Livemint",
+      "date": "2026-12-14",
+      "url": "https://www.livemint.com/market/stock-market-news/tesla-shares-surge-6-after-last-weeks-sharp-sell-off-two-key-factors-lift-investor-optimism-11797270784686.html"
+    },
+    {
+      "id": "https://www.engadget.com/2339584/tesla-hidden-features-didnt-realize-existed/",
+      "title": "5 Hidden Tesla Features You Probably Didn't Realize Existed",
+      "summary": "Most people know about FSD and Sentry Mode, but these hidden features can make your Tesla more secure, more up-to-date, fresher inside and more whimsical....",
+      "source": "Engadget",
+      "date": "2026-12-14",
+      "url": "https://www.engadget.com/2339584/tesla-hidden-features-didnt-realize-existed/"
     },
     {
       "id": "https://www.slashgear.com/2344532/tesla-full-self-driving-china-launch-crashes/",
@@ -157,78 +271,6 @@
       "source": "SlashGear",
       "date": "2026-12-13",
       "url": "https://www.slashgear.com/2344532/tesla-full-self-driving-china-launch-crashes/"
-    },
-    {
-      "id": "https://www.newsbreak.com/fortune-561435/5065774290050-rivian-spent-four-years-and-hundreds-of-millions-building-its-own-ai-chip-ceo-rj-scaringe-says-it-s-the-key-to-winning-evs",
-      "title": "Rivian spent four years and hundreds of millions building its own AI chip. CEO RJ Scaringe says it’s the key to winning EVs",
-      "summary": "Scaringe made an expensive bet to build the entire autonomous driving “tech stack” in-house, from the AI models to the silicon chips....",
-      "source": "NewsBreak",
-      "date": "2026-12-12",
-      "url": "https://www.newsbreak.com/fortune-561435/5065774290050-rivian-spent-four-years-and-hundreds-of-millions-building-its-own-ai-chip-ceo-rj-scaringe-says-it-s-the-key-to-winning-evs"
-    },
-    {
-      "id": "https://fortune.com/2026/12/12/rivian-ceo-rj-scaringe/",
-      "title": "Why Rivian CEO RJ Scaringe believes winning in self-driving is key to winning in electric vehicles",
-      "summary": "Scaringe made an expensive bet to build the entire autonomous driving “tech stack” in-house, from the AI models to the silicon chips....",
-      "source": "Fortune",
-      "date": "2026-12-12",
-      "url": "https://fortune.com/2026/12/12/rivian-ceo-rj-scaringe/"
-    },
-    {
-      "id": "https://www.bostonglobe.com/2026/12/12/opinion/letters-self-driving-cars-greater-boston-landscape/",
-      "title": "That hum you hear - it’s the advance of self-driving cars",
-      "summary": "Andrew Miller's Ideas piece on how autonomous vehicles could change the Greater Boston landscape stirred a range of reactions from readers....",
-      "source": "The Boston Globe",
-      "date": "2026-12-12",
-      "url": "https://www.bostonglobe.com/2026/12/12/opinion/letters-self-driving-cars-greater-boston-landscape/"
-    },
-    {
-      "id": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/",
-      "title": "Army taps Oshkosh Defense to build autonomous vehicle platform for CAML",
-      "summary": "The autonomous mobility platform is the part of the CAML that controls the self-driving, optionally crewed base and the munitions pallet of the platform....",
-      "source": "Breaking Defense",
-      "date": "2026-12-11",
-      "url": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/"
-    },
-    {
-      "id": "https://www.cnet.com/roadshow/automobiles/first-drive-rivian-r1-r2-hands-free-autonomous-driving/",
-      "title": "Free Driving Reaches First Customers Next Week, and I Tested It",
-      "summary": "I got my hands on Rivian's new driver-supervised Point-to-Point autonomous software before it reaches beta testers next week, and immediately went hands-off....",
-      "source": "CNET",
-      "date": "2026-12-10",
-      "url": "https://www.cnet.com/roadshow/automobiles/first-drive-rivian-r1-r2-hands-free-autonomous-driving/"
-    },
-    {
-      "id": "https://www.financialexpress.com/business/hondas-leadership-change-amid-ev-struggleswho-is-mahito-shikama-4406153/",
-      "title": "Honda’s leadership change amid EV struggles—Who is Mahito Shikama?",
-      "summary": "Honda has named autonomous driving engineer Mahito Shikama as its next president to replace Toshihiro Mibe amid EV losses and China struggles....",
-      "source": "The Financial Express",
-      "date": "2026-12-10",
-      "url": "https://www.financialexpress.com/business/hondas-leadership-change-amid-ev-struggleswho-is-mahito-shikama-4406153/"
-    },
-    {
-      "id": "https://www.manilatimes.net/2026/12/09/tmt-newswire/pr-newswire/tier-iv-to-develop-autonomous-transport-infrastructure-connecting-port-and-inland-hubs-with-suzuyo-and-suzuyo-auto-transportation-under-japanese-government-program/2486445",
-      "title": "TIER IV to develop autonomous transport infrastructure connecting port and inland hubs with Suzuyo and Suzuyo Auto Transportation under Japanese government program",
-      "summary": "TOKYO, Dec. 9, 2026 /PRNewswire/ -- TIER IV, the pioneering force behind open-source software for autonomous driving, is partnering with Suzuyo and Suzuyo Auto Transportation to develop autonomous tra...",
-      "source": "The Manila Times",
-      "date": "2026-12-09",
-      "url": "https://www.manilatimes.net/2026/12/09/tmt-newswire/pr-newswire/tier-iv-to-develop-autonomous-transport-infrastructure-connecting-port-and-inland-hubs-with-suzuyo-and-suzuyo-auto-transportation-under-japanese-government-program/2486445"
-    },
-    {
-      "id": "https://itwire.com/guest-articles/company-news/hpe-accelerates-secure-self-driving-networking-with-new-agentic-ai-and-security-innovations",
-      "title": "HPE accelerates secure, self-driving networking with new agentic AI and security innovations",
-      "summary": "Expanded networking portfolio delivers trusted autonomous operations, end-to-end assurance, and industry-first1 agentic access switch for distributed intelligence and control....",
-      "source": "iTWire",
-      "date": "2026-12-04",
-      "url": "https://itwire.com/guest-articles/company-news/hpe-accelerates-secure-self-driving-networking-with-new-agentic-ai-and-security-innovations"
-    },
-    {
-      "id": "https://www.cnet.com/home/electric-vehicles/ford-fathom-ev-latitude-ai-hands-free-highway-assist-data-centers/",
-      "title": "Ford Fathom EV to Feature Ramp",
-      "summary": "Ford’s Latitude AI subsidiary says over-the-air updates will extend hands-free driving to more roads after launch, building toward point-to-point autonomous trips....",
-      "source": "CNET",
-      "date": "2026-12-03",
-      "url": "https://www.cnet.com/home/electric-vehicles/ford-fathom-ev-latitude-ai-hands-free-highway-assist-data-centers/"
     }
   ]
 }
