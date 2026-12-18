@@ -1,224 +1,169 @@
 {
-  "lastUpdated": "2026-12-17 05:30:14",
-  "totalCount": 33,
+  "lastUpdated": "2026-12-18 04:55:44",
+  "totalCount": 26,
   "sources": {
-    "Bilibili": 5,
-    "Bjnews": 1,
+    "Nbd_Cn": 1,
     "News_Baidu": 7,
-    "Prnasia": 1,
-    "Smzdm": 6,
-    "Rednet_Cn": 1,
+    "Zaobao": 1,
     "Investing_Cn": 1,
-    "Nbd_Cn": 3,
+    "21Jingji": 2,
+    "Smzdm": 2,
+    "Rednet_Cn": 1,
+    "Southcn": 1,
+    "Livemint": 1,
+    "Free Press Journal": 1,
     "India Today": 1,
     "PR Newswire UK": 1,
     "NDTV.com": 1,
     "The Manila Times": 1,
-    "The Irish Times": 1,
+    "The Irish Times": 2,
     "The Telegraph": 1,
-    "Investor's Business Daily": 1,
-    "Fortune": 1
+    "Investor's Business Daily": 1
   },
   "news": [
     {
-      "id": "https://www.bilibili.com/video/BV1keCRzSEcG",
-      "title": "【B站】自动驾驶的开启方法",
-      "summary": "B站视频",
-      "source": "Bilibili",
+      "id": "https://www.nbd.com.cn/articles/2026-12-17/4681254.html",
+      "title": "具身智能行业进入冷静期，企业如何自处？专访正行创新CEO姚颂：控制开销、加快落地",
+      "summary": "2026年的具身智能赛道，正在经历从概念狂欢向价值落地的关键转向。上半年融资热度冲高之下，通用世界模型的叙事一度被推至顶峰；进入下半年，受落地效果不及预期影响，资本快速退潮，行业集体进入冷静调整期，市...",
+      "source": "Nbd_Cn",
       "date": "2026-12-17",
-      "url": "https://www.bilibili.com/video/BV1keCRzSEcG"
+      "url": "https://www.nbd.com.cn/articles/2026-12-17/4681254.html"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1drK6zMEu9",
-      "title": "【B站】死亡搁浅2 如和开启自动驾驶",
-      "summary": "B站视频",
-      "source": "Bilibili",
+      "id": "http://baijiahao.baidu.com/s?id=1884824384968197417",
+      "title": "新能源车渗透率首次突破70%，下一程往哪里开？",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
       "date": "2026-12-17",
-      "url": "https://www.bilibili.com/video/BV1drK6zMEu9"
+      "url": "http://baijiahao.baidu.com/s?id=1884824384968197417"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1Q2hw6qEPy",
-      "title": "【B站】用特斯拉满血FSD连续自动驾驶24小时会发生什么？",
-      "summary": "B站视频",
-      "source": "Bilibili",
+      "id": "https://www.zaobao.com.sg/news/world/story20261217-10171044",
+      "title": "内坦亚胡号召新一轮反政府示威 以色列族群紧张加剧",
+      "summary": "以色列前总理内坦亚胡的右翼支持者针对阿拉伯裔公民的暴力行为愈演愈烈。内坦亚胡星期四呼吁支持者立即停止暴力行为，但同时号召民众继续举行反政府示威，推翻新总理艾森科特领导的政府。...",
+      "source": "Zaobao",
       "date": "2026-12-17",
-      "url": "https://www.bilibili.com/video/BV1Q2hw6qEPy"
+      "url": "https://www.zaobao.com.sg/news/world/story20261217-10171044"
     },
     {
-      "id": "https://www.bilibili.com/video/BV182GnzRERu",
-      "title": "【B站】【无人驾驶入门到精通！】清华大佬13集精讲，绝对通俗易懂！（感知实战、视觉定位、预测系统、路径规划、控制理论、强化学习）",
-      "summary": "白嫖课程资料+100G入门到进阶AI资源包+论文指导+kaggle组队/就业指导+技术问题答疑\n关注微信公众号：AI技术星球 发送：977 领取\n1、超详细AI学习路线\n2、OpenCV、Pytorch、YOLO等框架教程\n3、AI快速入门视频教程合集（Python基础、数学基础、NLP）附源码课件...",
-      "source": "Bilibili",
+      "id": "http://baijiahao.baidu.com/s?id=1884803337634009108",
+      "title": "谁在掌舵未来？《执牛耳者》把科学家从神坛上请了下来..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
       "date": "2026-12-17",
-      "url": "https://www.bilibili.com/video/BV182GnzRERu"
+      "url": "http://baijiahao.baidu.com/s?id=1884803337634009108"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1KD4y1v7sM",
-      "title": "【B站】自动驾驶并不复杂！五分钟带你深入了解自动驾驶技术原理！",
-      "summary": "自动驾驶并不复杂，五分钟带你深入了解自动驾驶技术原理！...",
-      "source": "Bilibili",
+      "id": "http://baijiahao.baidu.com/s?id=1884827408486526108",
+      "title": "从“空间运营”到“生态运营”，阿里首个国际OPC公..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
       "date": "2026-12-17",
-      "url": "https://www.bilibili.com/video/BV1KD4y1v7sM"
+      "url": "http://baijiahao.baidu.com/s?id=1884827408486526108"
     },
     {
-      "id": "https://www.bjnews.com.cn/detail/1797435198169751.html",
-      "title": "车辆遭扣押还被收停车费，别“一退了之”｜新京报快评",
-      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
-      "source": "Bjnews",
-      "date": "2026-12-16",
-      "url": "https://www.bjnews.com.cn/detail/1797435198169751.html"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1884720946420578339",
-      "title": "潮评丨“国模+国芯”，大有可为",
-      "summary": "NewsData报道",
+      "id": "http://baijiahao.baidu.com/s?id=1884824750896379936",
+      "title": "2027年奉贤区元旦迎新欢乐跑竞赛规程，请查收！",
+      "summary": "2027年奉贤区 元旦迎新欢乐跑竞赛规程 组织机构 指导单位：上海市奉贤区人民政府主办单位：上海市奉贤区体育局、上海市奉贤区海湾镇人民政府比赛时间与地点 领物签到：详见赛前参赛须知正式开赛：2027年1月1日09:0...",
       "source": "News_Baidu",
-      "date": "2026-12-16",
-      "url": "http://baijiahao.baidu.com/s?id=1884720946420578339"
+      "date": "2026-12-17",
+      "url": "http://baijiahao.baidu.com/s?id=1884824750896379936"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884737364498252883",
-      "title": "砸下17亿，AI给日钢带来哪些改变？",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-16",
-      "url": "http://baijiahao.baidu.com/s?id=1884737364498252883"
-    },
-    {
-      "id": "https://www.prnasia.com/story/560906-1.shtml",
-      "title": "美国及全球政府领导人将领衔CES 2027创新政策议程",
-      "summary": "内阁部长、政府高官、议员及监管机构代表将围绕人工智能与其他新兴技术展开探讨 弗吉尼亚州阿灵顿2026年12月17日 /美通社/ -- Consumer Technology Association (CTA)®公布了全球极具影响力科技盛会CES®2027的重量级政府演讲嘉宾阵容。确认出席的美国政府领导人包括：美国交通部长Sean P. Duffy、美国能源部长Chris Wright、美国参议员J...",
-      "source": "Prnasia",
-      "date": "2026-12-16",
-      "url": "https://www.prnasia.com/story/560906-1.shtml"
-    },
-    {
-      "id": "https://post.smzdm.com/p/aomg5mq7/",
-      "title": "车企扎堆官宣“获批L3”：批的是测试牌照，你的车还不能撒手",
-      "summary": "这半个月刷车圈新闻，容易产生一种错觉：L3来了。12月2日，比亚迪腾势官宣L3自动驾驶批量上路实测，牌照允许的最高测试时速120公里；12月7日，上汽奥迪E7X拿到上海L3路试牌照，用的Momenta......",
-      "source": "Smzdm",
-      "date": "2026-12-16",
-      "url": "https://post.smzdm.com/p/aomg5mq7/"
-    },
-    {
-      "id": "https://yz.rednet.cn/content/646056/50/16576242.html",
-      "title": "战风雪 斗严寒 保平安 永州公安挺膺担当_政务_永州站",
-      "summary": "NewsData报道",
-      "source": "Rednet_Cn",
-      "date": "2026-12-16",
-      "url": "https://yz.rednet.cn/content/646056/50/16576242.html"
-    },
-    {
-      "id": "https://post.smzdm.com/p/awwm6wkm/",
-      "title": "此前只给18台限量超跑用的配置，下放到飞驰意味着什么",
-      "summary": "当地时间12月15日，宾利在英国克鲁总部发布了飞驰Virtuoso系列，飞驰由此成为欧陆GT、欧陆GT敞篷版和添越之后，第四款接入该系列的车型。这套系列的核心——Naim for Mulliner音响系统——此前只属于一款车：全球限量18台的Mullin......",
-      "source": "Smzdm",
-      "date": "2026-12-16",
-      "url": "https://post.smzdm.com/p/awwm6wkm/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/a03vg3qr/",
-      "title": "华为星驰智驾上车东风奕派，和乾崑智驾到底差在哪？",
-      "summary": "12月16日的2026火山引擎FORCE大会上，东风奕派与火山引擎签署战略合作协议，同时亮出一份完整的配套阵容：首款AI轿车将聚合豆包座舱、华为星驰辅助驾驶与宁德时代电池，计划2027年上半年发布。“星驰”这个名字出现在奕派的配置表上时，用户真正想问的是......",
-      "source": "Smzdm",
-      "date": "2026-12-16",
-      "url": "https://post.smzdm.com/p/a03vg3qr/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/al340380/",
-      "title": "宾利飞驰Virtuoso典藏版音响：实际听感到底不同在哪？不是喇叭更多，是声场换了代",
-      "summary": "12月15日（英国当地时间），宾利在克鲁总部发布了飞驰Virtuoso Collection（国内称飞驰Virtuoso典藏版），这是继欧陆GT、欧陆GTC和添越之后第四款纳入该系列的车型，也让这套音响第一次进入一台四门轿车的座舱。系列的核心卖点不在车身......",
-      "source": "Smzdm",
-      "date": "2026-12-16",
-      "url": "https://post.smzdm.com/p/al340380/"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1884732983184839681",
-      "title": "风雪夜守护民生一线，金港城管全力保障城市秩序畅通",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-16",
-      "url": "http://baijiahao.baidu.com/s?id=1884732983184839681"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1884734424290774211",
-      "title": "保时捷CEO骆明楷：已明确永远不会推出纯电动版91..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-16",
-      "url": "http://baijiahao.baidu.com/s?id=1884734424290774211"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1884738184023133294",
-      "title": "风雪绽芳华，巾帼护通途！武汉青山女警迎战冰雪坚守一..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-16",
-      "url": "http://baijiahao.baidu.com/s?id=1884738184023133294"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1884743603350175744",
-      "title": "又一波冷雨明晚开启！上海交通行业推出这些举措，全力..",
-      "summary": "冷雨一整天，今天早晨本市部分地区出现了雨夹雪或冰粒，崇明还观测到了纯雪。明天白天多云为主，阳光短暂上线，大家多多珍惜明日的阳光，因为明天夜里又将开启新一轮雨水。上海交通行业积极落实各项防寒防冻举措，切实保障城市交通运行平...",
-      "source": "News_Baidu",
-      "date": "2026-12-16",
-      "url": "http://baijiahao.baidu.com/s?id=1884743603350175744"
-    },
-    {
-      "id": "https://post.smzdm.com/p/al3403p8/",
-      "title": "13.47万买埃安Ray7 EMB宁德版：“至高42500元”十二重限时权益的使用门槛逐项拆解",
-      "summary": "12月16日，埃安给Ray7新增了702后驱EMB宁德版，官方指导价14.38万元，上市限时价13.47万元。随车的\"十二重上市好礼、至高42500元上市权益、1000元锁定\"也继续沿用到新版本。先说......",
-      "source": "Smzdm",
-      "date": "2026-12-16",
-      "url": "https://post.smzdm.com/p/al3403p8/"
-    },
-    {
-      "id": "https://cn.investing.com/news/stock-market-news/article-3717462",
-      "title": "特斯拉向加州申请无人驾驶测试许可证",
+      "id": "https://cn.investing.com/news/stock-market-news/article-93CH-3719347",
+      "title": "特斯拉股价今日为何大涨？",
       "summary": "NewsData报道",
       "source": "Investing_Cn",
-      "date": "2026-12-16",
-      "url": "https://cn.investing.com/news/stock-market-news/article-3717462"
+      "date": "2026-12-17",
+      "url": "https://cn.investing.com/news/stock-market-news/article-93CH-3719347"
     },
     {
-      "id": "https://www.nbd.com.cn/articles/2026-12-16/4680335.html",
-      "title": "GPT-6.3 Astra冲击波：“杭州六小龙”密集发声，大模型对3D空间数据需求迸发",
-      "summary": "OpenAI最新发布的GPT-6.3 Astra正在引发AI行业新一轮震动，其3D能力显著增强，首次能直接感知声音和视频。12月12日，游戏科学创始人冯骥直言，看完这波“许愿”实测，脑子里第一个蹦出来...",
-      "source": "Nbd_Cn",
-      "date": "2026-12-16",
-      "url": "https://www.nbd.com.cn/articles/2026-12-16/4680335.html"
+      "id": "https://www.21jingji.com/article/20261217/herald/eb49ce303ddb59272bb9a208a9fbb23c.html",
+      "title": "上海出台“人工智能+消费”三年方案，养老机器人、自动驾驶都安排上了",
+      "summary": "上海出台“人工智能+消费”三年方案，养老机器人、自动驾驶都安排上了。从千家万户到千商万店，上海要把人工智能培育形成消费新增长点新动能，推动人工智能与消费深度融合。12月17日，上海市商务委、上海市经济...",
+      "source": "21Jingji",
+      "date": "2026-12-17",
+      "url": "https://www.21jingji.com/article/20261217/herald/eb49ce303ddb59272bb9a208a9fbb23c.html"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884740402808442337",
-      "title": "张家界交管一大队：闻雪而动全力护航",
+      "id": "http://baijiahao.baidu.com/s?id=1884827132253647035",
+      "title": "连续2天一字涨停！千里科技，回应“JEPA”模型热..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-16",
-      "url": "http://baijiahao.baidu.com/s?id=1884740402808442337"
+      "date": "2026-12-17",
+      "url": "http://baijiahao.baidu.com/s?id=1884827132253647035"
     },
     {
-      "id": "https://post.smzdm.com/p/a6z59zlo/",
-      "title": "埃安Ray7 EMB宁德版来了：13.47万，这套线控制动日常开起来哪里不一样",
-      "summary": "12月16日晚，广汽埃安给Ray7车系新增了一款\"702后驱EMB宁德版\"，指导价14.38万元，上市限时价13.47万元。名字里的\"EMB\"指电子机械制动，这款车用上的是华为DriveONE全电线控......",
+      "id": "https://post.smzdm.com/p/ad7ok9dp/",
+      "title": "摩托续保先查12123，少跑一趟是一趟",
+      "summary": "年底这波忙完，12123开始提醒一部分骑士交强险快到期了。买车那天车行收几百块代办费把事办齐，到续保才发现，这120块的保险不是想买买得上的：有人柜台跑了四趟，有人外地牌照被系统直接拒之门外，还有人找......",
       "source": "Smzdm",
-      "date": "2026-12-16",
-      "url": "https://post.smzdm.com/p/a6z59zlo/"
+      "date": "2026-12-17",
+      "url": "https://post.smzdm.com/p/ad7ok9dp/"
     },
     {
-      "id": "https://www.nbd.com.cn/articles/2026-12-16/4680349.html",
-      "title": "美联储，加息大消息；纳指高开1%，费城半导体指数大涨5%；上交所：全力维护市场稳定运行；“小作文”突袭，寒武纪紧急回应丨每经晚参",
-      "summary": "美联储，加息大消息；纳指高开1%，费城半导体指数大涨5%；上交所：全力维护市场稳定运行；“小作文”突袭，寒武纪紧急回应丨每经晚参...",
-      "source": "Nbd_Cn",
-      "date": "2026-12-16",
-      "url": "https://www.nbd.com.cn/articles/2026-12-16/4680349.html"
+      "id": "http://baijiahao.baidu.com/s?id=1884839623362304472",
+      "title": "几脚刹车、一句“我来” 把暖意留在了雪地上",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-17",
+      "url": "http://baijiahao.baidu.com/s?id=1884839623362304472"
     },
     {
-      "id": "https://www.nbd.com.cn/articles/2026-12-16/4680309.html",
-      "title": "纳指高开1%，费城半导体指数大涨5%；上交所：全力维护市场稳定运行；“小作文”突袭！寒武纪紧急回应；民航局回应“充电宝新国标”丨每经晚参",
-      "summary": "纳指高开1%，费城半导体指数大涨5%；上交所：全力维护市场稳定运行；“小作文”突袭！寒武纪紧急回应；民航局回应“充电宝新国标”丨每经晚参...",
-      "source": "Nbd_Cn",
-      "date": "2026-12-16",
-      "url": "https://www.nbd.com.cn/articles/2026-12-16/4680309.html"
+      "id": "https://yz.rednet.cn/content/646056/51/16580936.html",
+      "title": "寒潮冻雨持续！永州公安交警全力保畅护航_政务_永州站",
+      "summary": "NewsData报道",
+      "source": "Rednet_Cn",
+      "date": "2026-12-17",
+      "url": "https://yz.rednet.cn/content/646056/51/16580936.html"
+    },
+    {
+      "id": "https://news.southcn.com/node_54a44f01a2/47cb49e6ae.shtml",
+      "title": "货车侧翻司机被困 广州公交司机奋不顾身爬车撬门救人",
+      "summary": "12月17日，广州市见义勇为基金会在荔湾湖公园举行2026年第四季度见义勇为人员慰问奖励活动，包括广州市一汽巴士有限公司三分公司44路公交车驾驶员刘健在内的46人获表彰。 2026年10月3日，刘健在驾驶公交车途中，发现前方一辆大货车失控侧翻，占据了大部分车道，司机被困车内。在千钧一发之际，刘健在保持安全距离的前提下停稳车辆，确认无漏油起火风险后，爬上侧翻的货车驾驶室，奋力撬开变形的车门，协助被困...",
+      "source": "Southcn",
+      "date": "2026-12-17",
+      "url": "https://news.southcn.com/node_54a44f01a2/47cb49e6ae.shtml"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884826543175710240",
+      "title": "A股今年全年IPO有望达144只，重庆机会在哪？",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-17",
+      "url": "http://baijiahao.baidu.com/s?id=1884826543175710240"
+    },
+    {
+      "id": "https://post.smzdm.com/p/a26ql052/",
+      "title": "智己LS9 2.0上市：降2万至31.98万起，四个版本差在电池和动力",
+      "summary": "12月17日晚间，全新智己LS9 2.0正式上市，四个版本，上市权益价31.98万—36.98万元：52 Ultra航盾31.98万、52 Ultra骁遥32.78万、66 Ultra骁遥33.98万......",
+      "source": "Smzdm",
+      "date": "2026-12-17",
+      "url": "https://post.smzdm.com/p/a26ql052/"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261217/herald/61c9f9f77541ee89189ebb60b38c3115.html",
+      "title": "连续2天一字涨停！千里科技，回应“JEPA”模型热度",
+      "summary": "连续2天一字涨停！千里科技，回应“JEPA”模型热度每经记者｜黄胜每经编辑｜文多12月17日，连续两个交易日一字涨停的千里科技（601777.SH，股价7.46元，市值337.27亿元）发布《关于股票...",
+      "source": "21Jingji",
+      "date": "2026-12-17",
+      "url": "https://www.21jingji.com/article/20261217/herald/61c9f9f77541ee89189ebb60b38c3115.html"
+    },
+    {
+      "id": "https://www.livemint.com/news/trends/world-robot-olympiad-2026-anand-mahindra-cheers-team-greenbotics-gold-win-backs-india-as-global-force-in-robotics-11797502207715.html",
+      "title": "World Robot Olympiad 2026: Anand Mahindra cheers Team GREENBOTICS’ gold win, backs India as ‘global force in robotics’",
+      "summary": "Anand Mahindra also floated a lighthearted talent pitch for his company after learning the competition centers on autonomous driving....",
+      "source": "Livemint",
+      "date": "2026-12-17",
+      "url": "https://www.livemint.com/news/trends/world-robot-olympiad-2026-anand-mahindra-cheers-team-greenbotics-gold-win-backs-india-as-global-force-in-robotics-11797502207715.html"
+    },
+    {
+      "id": "https://www.freepressjournal.in/tech/three-ahmedabad-school-kids-win-gold-at-world-robot-olympiad-2026-with-self-driving-car",
+      "title": "Three Ahmedabad School Kids Win Gold At World Robot Olympiad 2026 With Self-Driving Car",
+      "summary": "Three Ahmedabad students won gold at the World Robot Olympiad 2026 in Puerto Rico with their autonomous car in the Future Engineers category. India will host the 2027 international final....",
+      "source": "Free Press Journal",
+      "date": "2026-12-17",
+      "url": "https://www.freepressjournal.in/tech/three-ahmedabad-school-kids-win-gold-at-world-robot-olympiad-2026-with-self-driving-car"
     },
     {
       "id": "https://www.indiatoday.in/education-today/news/story/world-robot-olympiad-2026-greenbotics-india-team-future-engineers-gold-medal-anand-mahindra-itspc-3062397-2026-12-16",
@@ -254,11 +199,35 @@
     },
     {
       "id": "https://www.irishtimes.com/business/2026/12/15/tesla-secures-approval-to-roll-out-assisted-driving-across-the-eu/",
-      "title": "Tesla secures approval to roll out assisted driving across the EU",
+      "title": "Tesla secures approval to roll out hands-free assisted driving across EU",
       "summary": "EU sanction will allow Tesla owners in Ireland to sign up for hands-free autonomous motoring...",
       "source": "The Irish Times",
       "date": "2026-12-15",
       "url": "https://www.irishtimes.com/business/2026/12/15/tesla-secures-approval-to-roll-out-assisted-driving-across-the-eu/"
+    },
+    {
+      "id": "https://www.irishtimes.com/business/2026/12/15/tesla-secures-approval-to-roll-out-assisted-driving-across-the-eu-clone/",
+      "title": "Tesla secures approval to roll out assisted driving across the EU",
+      "summary": "EU sanction will allow Tesla owners in Ireland to sign up for hands-free autonomous motoring...",
+      "source": "The Irish Times",
+      "date": "2026-12-15",
+      "url": "https://www.irishtimes.com/business/2026/12/15/tesla-secures-approval-to-roll-out-assisted-driving-across-the-eu-clone/"
+    },
+    {
+      "id": "https://www.telegraph.co.uk/business/2026/12/15/tesla-to-launch-self-driving-cars-in-europe-as-uk-gets-left/",
+      "title": "Tesla to launch self-driving cars in Europe as UK gets left behind",
+      "summary": "EU countries approve hands-free feature as company hits out at UK autonomous vehicle laws...",
+      "source": "The Telegraph",
+      "date": "2026-12-15",
+      "url": "https://www.telegraph.co.uk/business/2026/12/15/tesla-to-launch-self-driving-cars-in-europe-as-uk-gets-left/"
+    },
+    {
+      "id": "https://www.investors.com/news/tesla-fsd-eu-europe-approval-tsla-stock/",
+      "title": "Tesla Stock Gains After EU Approves Self-Driving Software",
+      "summary": "The European Commission voted to approve Tesla's autonomous driving software for all member countries. Tesla stock rose early Tuesday....",
+      "source": "Investor's Business Daily",
+      "date": "2026-12-15",
+      "url": "https://www.investors.com/news/tesla-fsd-eu-europe-approval-tsla-stock/"
     }
   ]
 }
