@@ -1,153 +1,229 @@
 {
-  "lastUpdated": "2026-12-18 04:55:44",
-  "totalCount": 26,
+  "lastUpdated": "2026-12-19 04:48:16",
+  "totalCount": 34,
   "sources": {
-    "Nbd_Cn": 1,
-    "News_Baidu": 7,
-    "Zaobao": 1,
-    "Investing_Cn": 1,
-    "21Jingji": 2,
-    "Smzdm": 2,
-    "Rednet_Cn": 1,
-    "Southcn": 1,
+    "Bilibili": 5,
+    "Smzdm": 7,
+    "News_Baidu": 9,
+    "21Jingji": 1,
+    "Rfi_Fr": 1,
+    "Ithome": 1,
+    "The Manila Times": 3,
     "Livemint": 1,
     "Free Press Journal": 1,
     "India Today": 1,
     "PR Newswire UK": 1,
     "NDTV.com": 1,
-    "The Manila Times": 1,
-    "The Irish Times": 2,
-    "The Telegraph": 1,
-    "Investor's Business Daily": 1
+    "The Irish Times": 2
   },
   "news": [
     {
-      "id": "https://www.nbd.com.cn/articles/2026-12-17/4681254.html",
-      "title": "具身智能行业进入冷静期，企业如何自处？专访正行创新CEO姚颂：控制开销、加快落地",
-      "summary": "2026年的具身智能赛道，正在经历从概念狂欢向价值落地的关键转向。上半年融资热度冲高之下，通用世界模型的叙事一度被推至顶峰；进入下半年，受落地效果不及预期影响，资本快速退潮，行业集体进入冷静调整期，市...",
-      "source": "Nbd_Cn",
-      "date": "2026-12-17",
-      "url": "https://www.nbd.com.cn/articles/2026-12-17/4681254.html"
+      "id": "https://www.bilibili.com/video/BV1keCRzSEcG",
+      "title": "【B站】自动驾驶的开启方法",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1keCRzSEcG"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884824384968197417",
-      "title": "新能源车渗透率首次突破70%，下一程往哪里开？",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-17",
-      "url": "http://baijiahao.baidu.com/s?id=1884824384968197417"
+      "id": "https://www.bilibili.com/video/BV1M7XZBrEdE",
+      "title": "【B站】自动驾驶轨道车",
+      "summary": "-...",
+      "source": "Bilibili",
+      "date": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1M7XZBrEdE"
     },
     {
-      "id": "https://www.zaobao.com.sg/news/world/story20261217-10171044",
-      "title": "内坦亚胡号召新一轮反政府示威 以色列族群紧张加剧",
-      "summary": "以色列前总理内坦亚胡的右翼支持者针对阿拉伯裔公民的暴力行为愈演愈烈。内坦亚胡星期四呼吁支持者立即停止暴力行为，但同时号召民众继续举行反政府示威，推翻新总理艾森科特领导的政府。...",
-      "source": "Zaobao",
-      "date": "2026-12-17",
-      "url": "https://www.zaobao.com.sg/news/world/story20261217-10171044"
+      "id": "https://www.bilibili.com/video/BV1AAtr68Eq2",
+      "title": "【B站】懒人福音：自动驾驶模组！",
+      "summary": "游戏：僵尸毁灭工程、projectzomboid\n模组：DerpyAutodrive\nID：3775160975\nBGM：雨后和猫，作者Idbony...",
+      "source": "Bilibili",
+      "date": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1AAtr68Eq2"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884803337634009108",
-      "title": "谁在掌舵未来？《执牛耳者》把科学家从神坛上请了下来..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-17",
-      "url": "http://baijiahao.baidu.com/s?id=1884803337634009108"
+      "id": "https://www.bilibili.com/video/BV1ockxzdEeJ",
+      "title": "【B站】“智动驾驶”，不是自动驾驶！",
+      "summary": "-...",
+      "source": "Bilibili",
+      "date": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV1ockxzdEeJ"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884827408486526108",
-      "title": "从“空间运营”到“生态运营”，阿里首个国际OPC公..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-17",
-      "url": "http://baijiahao.baidu.com/s?id=1884827408486526108"
+      "id": "https://www.bilibili.com/video/BV182GnzRERu",
+      "title": "【B站】【无人驾驶入门到精通！】清华大佬13集精讲，绝对通俗易懂！（感知实战、视觉定位、预测系统、路径规划、控制理论、强化学习）",
+      "summary": "白嫖课程资料+100G入门到进阶AI资源包+论文指导+kaggle组队/就业指导+技术问题答疑\n关注微信公众号：AI技术星球 发送：977 领取\n1、超详细AI学习路线\n2、OpenCV、Pytorch、YOLO等框架教程\n3、AI快速入门视频教程合集（Python基础、数学基础、NLP）附源码课件...",
+      "source": "Bilibili",
+      "date": "2026-12-19",
+      "url": "https://www.bilibili.com/video/BV182GnzRERu"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884824750896379936",
-      "title": "2027年奉贤区元旦迎新欢乐跑竞赛规程，请查收！",
-      "summary": "2027年奉贤区 元旦迎新欢乐跑竞赛规程 组织机构 指导单位：上海市奉贤区人民政府主办单位：上海市奉贤区体育局、上海市奉贤区海湾镇人民政府比赛时间与地点 领物签到：详见赛前参赛须知正式开赛：2027年1月1日09:0...",
-      "source": "News_Baidu",
-      "date": "2026-12-17",
-      "url": "http://baijiahao.baidu.com/s?id=1884824750896379936"
-    },
-    {
-      "id": "https://cn.investing.com/news/stock-market-news/article-93CH-3719347",
-      "title": "特斯拉股价今日为何大涨？",
-      "summary": "NewsData报道",
-      "source": "Investing_Cn",
-      "date": "2026-12-17",
-      "url": "https://cn.investing.com/news/stock-market-news/article-93CH-3719347"
-    },
-    {
-      "id": "https://www.21jingji.com/article/20261217/herald/eb49ce303ddb59272bb9a208a9fbb23c.html",
-      "title": "上海出台“人工智能+消费”三年方案，养老机器人、自动驾驶都安排上了",
-      "summary": "上海出台“人工智能+消费”三年方案，养老机器人、自动驾驶都安排上了。从千家万户到千商万店，上海要把人工智能培育形成消费新增长点新动能，推动人工智能与消费深度融合。12月17日，上海市商务委、上海市经济...",
-      "source": "21Jingji",
-      "date": "2026-12-17",
-      "url": "https://www.21jingji.com/article/20261217/herald/eb49ce303ddb59272bb9a208a9fbb23c.html"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1884827132253647035",
-      "title": "连续2天一字涨停！千里科技，回应“JEPA”模型热..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-17",
-      "url": "http://baijiahao.baidu.com/s?id=1884827132253647035"
-    },
-    {
-      "id": "https://post.smzdm.com/p/ad7ok9dp/",
-      "title": "摩托续保先查12123，少跑一趟是一趟",
-      "summary": "年底这波忙完，12123开始提醒一部分骑士交强险快到期了。买车那天车行收几百块代办费把事办齐，到续保才发现，这120块的保险不是想买买得上的：有人柜台跑了四趟，有人外地牌照被系统直接拒之门外，还有人找......",
+      "id": "https://post.smzdm.com/p/a26qp6od/",
+      "title": "全新ET5T静态解禁：5060mm车长，766L后备箱里还有90L暗格",
+      "summary": "全新蔚来ET5T的静态品鉴在12月18日解禁。放出来的东西分三层：一套官方口径的尺寸和容积数字，一组和沃尔沃V90CC的对照，外加坐进展车的人的体感。这些内容都出自同一场活动，数字是厂商公布的口径，不是第三方实测；动态驾驶和续航没有解禁，价格定在12月1......",
       "source": "Smzdm",
-      "date": "2026-12-17",
-      "url": "https://post.smzdm.com/p/ad7ok9dp/"
+      "date": "2026-12-18",
+      "url": "https://post.smzdm.com/p/a26qp6od/"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884839623362304472",
-      "title": "几脚刹车、一句“我来” 把暖意留在了雪地上",
+      "id": "http://baijiahao.baidu.com/s?id=1884926617895148003",
+      "title": "赵席席：练就高空“穿针引线”绝活",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-17",
-      "url": "http://baijiahao.baidu.com/s?id=1884839623362304472"
+      "date": "2026-12-18",
+      "url": "http://baijiahao.baidu.com/s?id=1884926617895148003"
     },
     {
-      "id": "https://yz.rednet.cn/content/646056/51/16580936.html",
-      "title": "寒潮冻雨持续！永州公安交警全力保畅护航_政务_永州站",
-      "summary": "NewsData报道",
-      "source": "Rednet_Cn",
-      "date": "2026-12-17",
-      "url": "https://yz.rednet.cn/content/646056/51/16580936.html"
-    },
-    {
-      "id": "https://news.southcn.com/node_54a44f01a2/47cb49e6ae.shtml",
-      "title": "货车侧翻司机被困 广州公交司机奋不顾身爬车撬门救人",
-      "summary": "12月17日，广州市见义勇为基金会在荔湾湖公园举行2026年第四季度见义勇为人员慰问奖励活动，包括广州市一汽巴士有限公司三分公司44路公交车驾驶员刘健在内的46人获表彰。 2026年10月3日，刘健在驾驶公交车途中，发现前方一辆大货车失控侧翻，占据了大部分车道，司机被困车内。在千钧一发之际，刘健在保持安全距离的前提下停稳车辆，确认无漏油起火风险后，爬上侧翻的货车驾驶室，奋力撬开变形的车门，协助被困...",
-      "source": "Southcn",
-      "date": "2026-12-17",
-      "url": "https://news.southcn.com/node_54a44f01a2/47cb49e6ae.shtml"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1884826543175710240",
-      "title": "A股今年全年IPO有望达144只，重庆机会在哪？",
+      "id": "http://baijiahao.baidu.com/s?id=1884918430514135601",
+      "title": "安徽：税护独角兽企业“高跳快跑”",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-17",
-      "url": "http://baijiahao.baidu.com/s?id=1884826543175710240"
+      "date": "2026-12-18",
+      "url": "http://baijiahao.baidu.com/s?id=1884918430514135601"
     },
     {
-      "id": "https://post.smzdm.com/p/a26ql052/",
-      "title": "智己LS9 2.0上市：降2万至31.98万起，四个版本差在电池和动力",
-      "summary": "12月17日晚间，全新智己LS9 2.0正式上市，四个版本，上市权益价31.98万—36.98万元：52 Ultra航盾31.98万、52 Ultra骁遥32.78万、66 Ultra骁遥33.98万......",
-      "source": "Smzdm",
-      "date": "2026-12-17",
-      "url": "https://post.smzdm.com/p/a26ql052/"
-    },
-    {
-      "id": "https://www.21jingji.com/article/20261217/herald/61c9f9f77541ee89189ebb60b38c3115.html",
-      "title": "连续2天一字涨停！千里科技，回应“JEPA”模型热度",
-      "summary": "连续2天一字涨停！千里科技，回应“JEPA”模型热度每经记者｜黄胜每经编辑｜文多12月17日，连续两个交易日一字涨停的千里科技（601777.SH，股价7.46元，市值337.27亿元）发布《关于股票...",
+      "id": "https://www.21jingji.com/article/20261219/c8dd4e7a3f7afeee28b22e1f2e4160b2.html",
+      "title": "魔芯科技 拿下100亿估值",
+      "summary": "魔芯科技拿下100亿估值。一位00后创立的企业，拿到约百亿元估值。11月，陈天润在乌镇演讲台上透露，今年以来，魔芯科技完成5轮融资，已募20亿元。其投资者中有华为、联想等产业顶流。他生于2000年，是...",
       "source": "21Jingji",
-      "date": "2026-12-17",
-      "url": "https://www.21jingji.com/article/20261217/herald/61c9f9f77541ee89189ebb60b38c3115.html"
+      "date": "2026-12-18",
+      "url": "https://www.21jingji.com/article/20261219/c8dd4e7a3f7afeee28b22e1f2e4160b2.html"
+    },
+    {
+      "id": "https://post.smzdm.com/p/a95k3kwe/",
+      "title": "保时捷CEO称911永不纯电，可911自己早就带电了",
+      "summary": "骆明楷说“永远不会推出纯电动版911”，这句话里其实装着三个不同的话题：911拒绝的只是“纯电”，同场带出的“涨价”是一个结构性均价目标，不是全系价签上调；至于“没有永远的燃油”，那是外人替他把话说满了。撑住“永不纯电”的四组词——今年6月他就说过同样的......",
+      "source": "Smzdm",
+      "date": "2026-12-18",
+      "url": "https://post.smzdm.com/p/a95k3kwe/"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884915428805110224",
+      "title": "文旅评说丨风雪逆行担使命 凡人微光暖张家界",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-18",
+      "url": "http://baijiahao.baidu.com/s?id=1884915428805110224"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884921350590047036",
+      "title": "中国自动驾驶技术为新加坡交通运输提供新可能",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-18",
+      "url": "http://baijiahao.baidu.com/s?id=1884921350590047036"
+    },
+    {
+      "id": "https://post.smzdm.com/p/a95k3k3o/",
+      "title": "新一代奔驰S级杭州上市101.6万起，低于此前推测，城区领航标配",
+      "summary": "12月18日晚，新一代梅赛德斯-奔驰S级在杭州上市：S400L鎏金版101.6万元，S450L 4MATIC星铂版120.5万元。上市前，博主梁小评曾推测这一代“价格不降、或120多万起步”；实际起售......",
+      "source": "Smzdm",
+      "date": "2026-12-18",
+      "url": "https://post.smzdm.com/p/a95k3k3o/"
+    },
+    {
+      "id": "https://post.smzdm.com/p/ak8owoq9/",
+      "title": "全新ET5T抢先体验：车长5060mm、坐姿更低，售价12月19日揭晓",
+      "summary": "12月18日上午，蔚来为全新ET5T办了一场媒体静态体验，韩路、初晓敏、电动知士等多位车评人同一天发出抢先视频。这批视频有个共同前提要先讲明白：全部出自同一场官方活动，看的是静止的车，聊坐姿、尺寸、内......",
+      "source": "Smzdm",
+      "date": "2026-12-18",
+      "url": "https://post.smzdm.com/p/ak8owoq9/"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884915587676460340",
+      "title": "“机器人世界杯”长沙开赛 中外青年开发者在“算法”..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-18",
+      "url": "http://baijiahao.baidu.com/s?id=1884915587676460340"
+    },
+    {
+      "id": "https://post.smzdm.com/p/a6z5k5re/",
+      "title": "车圈召回王！福特因气囊召回超34万辆Mustang 年内总召回已破1500万台",
+      "summary": "快科技12月18日消息，据路透社报道，美国国家公路交通安全管理局（NHTSA）今日披露，福特汽车将因安全气囊弹出缺陷，在美国召回343122辆Mustang跑车，涉及2018至2023年款车型。此次召......",
+      "source": "Smzdm",
+      "date": "2026-12-18",
+      "url": "https://post.smzdm.com/p/a6z5k5re/"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884920006174739094",
+      "title": "中企助克罗地亚首都扩大全无人驾驶Robotaxi载..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-18",
+      "url": "http://baijiahao.baidu.com/s?id=1884920006174739094"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884921861235537766",
+      "title": "细雨残雪晚高峰，记者直击江城路口通行顺畅",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-18",
+      "url": "http://baijiahao.baidu.com/s?id=1884921861235537766"
+    },
+    {
+      "id": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261218-%E6%97%A5%E6%9C%AC%E6%8E%A8%E8%BF%9B%E6%88%98%E5%90%8E%E6%9C%80%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%86%9B%E4%BA%8B%E6%89%A9%E5%BC%A0%EF%BC%8C%E5%8A%A8%E5%91%98%E5%B7%A5%E4%B8%9A%E7%95%8C%E5%92%8C%E6%B0%91%E4%BC%97%E4%B8%BA%E6%8C%81%E4%B9%85%E5%86%B2%E7%AA%81%E5%81%9A%E5%87%86%E5%A4%87%EF%BC%8C%E4%B8%AD%E5%9B%BD%E8%A1%A8%E7%A4%BA%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%AF%B9",
+      "title": "日本推进战后最大规模军事扩张，动员工业界和民众为持久冲突做准备，中国表示坚决反对",
+      "summary": "路透社报导，日本政府周五（12月18日）表示，将推动军队、工业界及整个社会为持久冲突做好准备。日本正从俄罗斯对乌克兰的战争中汲取教训，加快推进第二次世界大战以来最大规模的军事扩张，以应对中国日益增强的实力。...",
+      "source": "Rfi_Fr",
+      "date": "2026-12-18",
+      "url": "https://www.rfi.fr/cn/%E6%94%BF%E6%B2%BB/20261218-%E6%97%A5%E6%9C%AC%E6%8E%A8%E8%BF%9B%E6%88%98%E5%90%8E%E6%9C%80%E5%A4%A7%E8%A7%84%E6%A8%A1%E5%86%9B%E4%BA%8B%E6%89%A9%E5%BC%A0%EF%BC%8C%E5%8A%A8%E5%91%98%E5%B7%A5%E4%B8%9A%E7%95%8C%E5%92%8C%E6%B0%91%E4%BC%97%E4%B8%BA%E6%8C%81%E4%B9%85%E5%86%B2%E7%AA%81%E5%81%9A%E5%87%86%E5%A4%87%EF%BC%8C%E4%B8%AD%E5%9B%BD%E8%A1%A8%E7%A4%BA%E5%9D%9A%E5%86%B3%E5%8F%8D%E5%AF%B9"
+    },
+    {
+      "id": "https://post.smzdm.com/p/awwm2mw2/",
+      "title": "奇瑞4款新车集中曝光：燃油混动纯电怎么分，2027推出还有啥没官宣",
+      "summary": "12月18日，多名汽车博主集中放出奇瑞在工信部第414批《道路机动车辆生产企业及产品公告》新产品公示里的申报图，点名的车型是艾瑞泽9、全新艾瑞泽7、全新瑞虎8PLUS和TIGGO E7。先给结论：名单......",
+      "source": "Smzdm",
+      "date": "2026-12-18",
+      "url": "https://post.smzdm.com/p/awwm2mw2/"
+    },
+    {
+      "id": "https://www.ithome.com/1/044/338.htm",
+      "title": "地平线星空 Starry 6P 舱驾融合芯片与咖咖虾量产落地，全新风云 T9L 全球首搭",
+      "summary": "IT之家 12 月 18 日消息，12 月 18 日，第二届地平线技术生态大会 (Horizon Together 2026) 在深圳开幕。大会上，地平线创始人兼 CEO 余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云 T9L 将成为全球首款量产搭载地平线星空 Starry®6P 舱驾融合芯片与咖咖虾 KKClaw®整车智能体操作系统的车型，号称将打造“中国首款整车智能体 SUV”。 I...",
+      "source": "Ithome",
+      "date": "2026-12-18",
+      "url": "https://www.ithome.com/1/044/338.htm"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884914427539326456",
+      "title": "AI机器人加速进厂，机构预计2030年市场份额超3..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-18",
+      "url": "http://baijiahao.baidu.com/s?id=1884914427539326456"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884908838919427853",
+      "title": "看透“AI+”硬科技 重邮8个实验室集中亮相",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-18",
+      "url": "http://baijiahao.baidu.com/s?id=1884908838919427853"
+    },
+    {
+      "id": "https://post.smzdm.com/p/aggo3ln7/",
+      "title": "亿元种子轮加持：王鹏伟率智源具身大脑团队成建制创业，打造通用物理AI基座",
+      "summary": "通用物理AI公司子午线光年（下称“子午线”）近日完成亿元级种子轮融资。本轮由数家顶级投资机构联合加注，高瓴创投领投，红杉中国、L2F光源创业者基金跟投，光源资本担任独家财务顾问。本轮融资将主要用于技术......",
+      "source": "Smzdm",
+      "date": "2026-12-18",
+      "url": "https://post.smzdm.com/p/aggo3ln7/"
+    },
+    {
+      "id": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/weride-unveils-the-worlds-first-mass-produced-right-hand-drive-robotaxi-expanding-its-global-market-reach/2494191",
+      "title": "WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach",
+      "summary": "GUANGZHOU, China, Dec. 18, 2026 (GLOBE NEWSWIRE) -- WeRide (NASDAQ: WRD, HKEX: 0800) announced that the world’s first factory-installed, mass-produced right-hand-drive (RHD) Robotaxi GXR has officiall...",
+      "source": "The Manila Times",
+      "date": "2026-12-18",
+      "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/weride-unveils-the-worlds-first-mass-produced-right-hand-drive-robotaxi-expanding-its-global-market-reach/2494191"
+    },
+    {
+      "id": "https://www.manilatimes.net/2026/12/18/tmt-newswire/pr-newswire/tier-iv-to-showcase-scalable-autonomous-driving-solutions-across-chips-and-vehicles-at-ces-2027/2494083",
+      "title": "TIER IV to showcase scalable autonomous driving solutions across chips and vehicles at CES 2027",
+      "summary": "TIER IV to showcase scalable autonomous driving solutions across chips and vehicles at CES 2027...",
+      "source": "The Manila Times",
+      "date": "2026-12-18",
+      "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/pr-newswire/tier-iv-to-showcase-scalable-autonomous-driving-solutions-across-chips-and-vehicles-at-ces-2027/2494083"
     },
     {
       "id": "https://www.livemint.com/news/trends/world-robot-olympiad-2026-anand-mahindra-cheers-team-greenbotics-gold-win-backs-india-as-global-force-in-robotics-11797502207715.html",
@@ -180,54 +256,6 @@
       "source": "PR Newswire UK",
       "date": "2026-12-16",
       "url": "https://www.prnewswire.co.uk/news-releases/huawei-stellar-ai-autonomous-driving-network-unleashes-productivity-in-the-agentic-era-302969089.html"
-    },
-    {
-      "id": "https://www.ndtv.com/auto/qualcomm-closes-acquisition-of-self-driving-software-firm-aimotive-from-stellantis-12471403",
-      "title": "Qualcomm Closes Acquisition Of Self-Driving Software Firm aiMotive From Stellantis",
-      "summary": "The acquisition boosts Snapdragon Ride with advanced AI, simulation, and automated driving software, expanding into new autonomous markets....",
-      "source": "NDTV.com",
-      "date": "2026-12-16",
-      "url": "https://www.ndtv.com/auto/qualcomm-closes-acquisition-of-self-driving-software-firm-aimotive-from-stellantis-12471403"
-    },
-    {
-      "id": "https://www.manilatimes.net/2026/12/16/tmt-newswire/pr-newswire/bsh-home-appliances-hong-kong-finance-qv-skincare-and-omnichat-showcased-agentic-ai-via-business-messaging-for-future-customer-experience/2491071",
-      "title": "BSH Home Appliances, Hong Kong Finance, QV Skincare, and Omnichat Showcased Agentic AI via business messaging for Future Customer Experience",
-      "summary": "Omnichat outlined its shift from omnichannel messaging with agentic AI, introducing AI Marketing, Sales, and Customer Service agents designed to complete customer-journey tasks and deliver measurable ...",
-      "source": "The Manila Times",
-      "date": "2026-12-16",
-      "url": "https://www.manilatimes.net/2026/12/16/tmt-newswire/pr-newswire/bsh-home-appliances-hong-kong-finance-qv-skincare-and-omnichat-showcased-agentic-ai-via-business-messaging-for-future-customer-experience/2491071"
-    },
-    {
-      "id": "https://www.irishtimes.com/business/2026/12/15/tesla-secures-approval-to-roll-out-assisted-driving-across-the-eu/",
-      "title": "Tesla secures approval to roll out hands-free assisted driving across EU",
-      "summary": "EU sanction will allow Tesla owners in Ireland to sign up for hands-free autonomous motoring...",
-      "source": "The Irish Times",
-      "date": "2026-12-15",
-      "url": "https://www.irishtimes.com/business/2026/12/15/tesla-secures-approval-to-roll-out-assisted-driving-across-the-eu/"
-    },
-    {
-      "id": "https://www.irishtimes.com/business/2026/12/15/tesla-secures-approval-to-roll-out-assisted-driving-across-the-eu-clone/",
-      "title": "Tesla secures approval to roll out assisted driving across the EU",
-      "summary": "EU sanction will allow Tesla owners in Ireland to sign up for hands-free autonomous motoring...",
-      "source": "The Irish Times",
-      "date": "2026-12-15",
-      "url": "https://www.irishtimes.com/business/2026/12/15/tesla-secures-approval-to-roll-out-assisted-driving-across-the-eu-clone/"
-    },
-    {
-      "id": "https://www.telegraph.co.uk/business/2026/12/15/tesla-to-launch-self-driving-cars-in-europe-as-uk-gets-left/",
-      "title": "Tesla to launch self-driving cars in Europe as UK gets left behind",
-      "summary": "EU countries approve hands-free feature as company hits out at UK autonomous vehicle laws...",
-      "source": "The Telegraph",
-      "date": "2026-12-15",
-      "url": "https://www.telegraph.co.uk/business/2026/12/15/tesla-to-launch-self-driving-cars-in-europe-as-uk-gets-left/"
-    },
-    {
-      "id": "https://www.investors.com/news/tesla-fsd-eu-europe-approval-tsla-stock/",
-      "title": "Tesla Stock Gains After EU Approves Self-Driving Software",
-      "summary": "The European Commission voted to approve Tesla's autonomous driving software for all member countries. Tesla stock rose early Tuesday....",
-      "source": "Investor's Business Daily",
-      "date": "2026-12-15",
-      "url": "https://www.investors.com/news/tesla-fsd-eu-europe-approval-tsla-stock/"
     }
   ]
 }
