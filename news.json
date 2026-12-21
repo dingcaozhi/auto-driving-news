@@ -1,14 +1,15 @@
 {
-  "lastUpdated": "2026-12-20 04:37:43",
+  "lastUpdated": "2026-12-21 05:03:58",
   "totalCount": 32,
   "sources": {
     "Bilibili": 5,
-    "News_Baidu": 7,
-    "Fx168News": 1,
-    "Smzdm": 5,
-    "21Jingji": 1,
-    "Chinanews": 2,
+    "News_Baidu": 9,
+    "Smzdm": 3,
+    "Hupu": 1,
     "Ithome": 1,
+    "21Jingji": 1,
+    "Eeo": 1,
+    "A199It": 1,
     "The Manila Times": 3,
     "Livemint": 1,
     "Free Press Journal": 1,
@@ -23,176 +24,176 @@
       "title": "【B站】自动驾驶的开启方法",
       "summary": "B站视频",
       "source": "Bilibili",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "url": "https://www.bilibili.com/video/BV1keCRzSEcG"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1CpULzpESp",
-      "title": "【B站】无证驾驶？自动驾驶！",
-      "summary": "小肥鱼开猫猫车？\n手是她的，弯不是她拐的。司机也不是她，是她提前在后台写好的那段代码。\n自己开？第一个弯就得下去捞车。\n\n小肥鱼模型 by 水原镜...",
+      "id": "https://www.bilibili.com/video/BV1RaUFzcEhB",
+      "title": "【B站】《新闻1+1》 20260805 L3、L4级自动驾驶，离我们还有多远？",
+      "summary": "本期节目主要内容：\n近日，我国首部自动驾驶强制性国家标准发布。工业和信息化部发布的信息显示，这一强制性国家标准要求车辆制造商建立覆盖产品设计开发、生产制造及部署后全过程的保障能力，从源头降低自动驾驶系统潜在的安全风险。（《新闻1+1》 20260805 L3、L4级自动驾驶，离我们还有多远？）\n责任...",
       "source": "Bilibili",
-      "date": "2026-12-20",
-      "url": "https://www.bilibili.com/video/BV1CpULzpESp"
+      "date": "2026-12-21",
+      "url": "https://www.bilibili.com/video/BV1RaUFzcEhB"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1M6UEzBE5j",
-      "title": "【B站】自动驾驶",
-      "summary": "-...",
+      "id": "https://www.bilibili.com/video/BV1KsUJzBEk3",
+      "title": "【B站】自动驾驶为什么没热度了_",
+      "summary": "B站视频",
       "source": "Bilibili",
-      "date": "2026-12-20",
-      "url": "https://www.bilibili.com/video/BV1M6UEzBE5j"
+      "date": "2026-12-21",
+      "url": "https://www.bilibili.com/video/BV1KsUJzBEk3"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1M7XZBrEdE",
-      "title": "【B站】自动驾驶轨道车",
+      "id": "https://www.bilibili.com/video/BV1eYUpzfEDv",
+      "title": "【B站】小米YU7无人驾驶雨夜送孕妇去医院！给雷总一点时间，这一天肯定不远了！",
       "summary": "-...",
       "source": "Bilibili",
-      "date": "2026-12-20",
-      "url": "https://www.bilibili.com/video/BV1M7XZBrEdE"
+      "date": "2026-12-21",
+      "url": "https://www.bilibili.com/video/BV1eYUpzfEDv"
     },
     {
       "id": "https://www.bilibili.com/video/BV1AAtr68Eq2",
       "title": "【B站】懒人福音：自动驾驶模组！",
       "summary": "游戏：僵尸毁灭工程、projectzomboid\n模组：DerpyAutodrive\nID：3775160975\nBGM：雨后和猫，作者Idbony...",
       "source": "Bilibili",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "url": "https://www.bilibili.com/video/BV1AAtr68Eq2"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884998646819067015",
-      "title": "一线城市白领通勤热衷选九号：这届职场人，为何爱上“..",
+      "id": "http://baijiahao.baidu.com/s?id=1884891001198011641",
+      "title": "中国游戏产业年会在沪举行，从徐汇区实践看三个信号",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-19",
-      "url": "http://baijiahao.baidu.com/s?id=1884998646819067015"
+      "date": "2026-12-20",
+      "url": "http://baijiahao.baidu.com/s?id=1884891001198011641"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884924643739896347",
-      "title": "打通沪港AI创新通道：模速空间联合生态伙伴商汤科技..",
-      "summary": "12月9日，2026商汤科技AI论坛在香港科学园举行，此次论坛以“AI+CHINOVATION 赋能百业”为主题，聚焦“沪港科创平台联动·企业双向拓展”，围绕AI企业融资新格局与香港资本市场机遇、沪......",
-      "source": "News_Baidu",
-      "date": "2026-12-19",
-      "url": "http://baijiahao.baidu.com/s?id=1884924643739896347"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1884908993751480815",
-      "title": "“九号奇妙之旅”福建场收官：三大维度全面升级，夯实..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-19",
-      "url": "http://baijiahao.baidu.com/s?id=1884908993751480815"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885015145749588643",
-      "title": "风雪满路，警蓝护航——黄石公安全警战雨雪冰冻，保畅..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-19",
-      "url": "http://baijiahao.baidu.com/s?id=1885015145749588643"
-    },
-    {
-      "id": "https://www.fx168news.com/article/1128028",
-      "title": "零下40℃见真章，启境双智能旗舰驰骋漠河-FX168",
-      "summary": "低温启动、积雪遮线、冰雪打滑、弱信号和车内采暖，直接关系冬季出行的安全与舒适。启境汽车冰雪狂欢季围绕这些真实需求，检验双智能旗舰在极寒环境下的综合实力。12月19日，在冬测最佳考场漠河，启境GT7、启境GX7双智能旗舰在零下40℃环境中，通过设置封闭场地冰...",
-      "source": "Fx168News",
-      "date": "2026-12-19",
-      "url": "https://www.fx168news.com/article/1128028"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885013552827671448",
-      "title": "以雪为令衡山交警守护群众出行平安",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-19",
-      "url": "http://baijiahao.baidu.com/s?id=1885013552827671448"
-    },
-    {
-      "id": "https://post.smzdm.com/p/a03vmxmz/",
-      "title": "蔚来家宴端出过期一年的露露，用户企业也得先过保质期这一关",
-      "summary": "12月18日晚上，NIO Day 2026的前夜，蔚来在武汉办全球车友家宴。李斌、秦力洪都到了场。随后，车主群里一张罐底喷码的照片传了出来，桌上那罐露露核桃露生产日期是2024年12月3日，保质期12个月，按日子算，已经过期一年出头。这场家宴不是普通饭局......",
+      "id": "https://post.smzdm.com/p/a3mrw28d/",
+      "title": "马斯克说二手特斯拉要涨过新车价？这话只对带AI4的那批成立",
+      "summary": "12月18日晚，马斯克发了条针对二手车市的帖子：二手特斯拉价格正在快速上涨，他猜测已经停产、搭载AI4硬件的Model S/X，未来可能卖到比当年新车原价还高，还顺手举了初代Roadster的例子——车况好的几台，如今成交价已经盖过当年的新车价。这条帖子......",
       "source": "Smzdm",
-      "date": "2026-12-19",
-      "url": "https://post.smzdm.com/p/a03vmxmz/"
+      "date": "2026-12-20",
+      "url": "https://post.smzdm.com/p/a3mrw28d/"
     },
     {
-      "id": "https://post.smzdm.com/p/al34z958/",
-      "title": "智能之上：知乎2026电Club新知技术大会聚焦AI与未来出行",
-      "summary": "12月19日，知乎2026电Club新知技术大会在深圳开幕。作为一年一度的新能源汽车行业技术盛会，本届大会以“智能之上”为主题，汇聚众多行业权威专家、一线从业者、汽车与AI领域答主，聚焦AI与智能出行深度融合，以汽车为起点连接更广泛的智能产业与未来生活。......",
+      "id": "https://post.smzdm.com/p/axk6rped/",
+      "title": "一个人的自驾，七天拿下阿里大环线~",
+      "summary": "十月底利用5天公休+两个周末，再加上之前晚上加班补休的一天，凑了十天的假期，一个人单人单车自驾，全程跋涉4000公里玩了把西藏，其中阿里大环线7天3400公里拿下，中途低烧两次，最后两三天感冒，回来鼻涕鼻塞折腾了十天左右，还好平安回来。。。。......",
       "source": "Smzdm",
-      "date": "2026-12-19",
-      "url": "https://post.smzdm.com/p/al34z958/"
+      "date": "2026-12-20",
+      "url": "https://post.smzdm.com/p/axk6rped/"
     },
     {
-      "id": "https://post.smzdm.com/p/al34z9ep/",
-      "title": "迄今最强国产旅行车！全新蔚来ET5T正式发布：电池租用17.08万起",
-      "summary": "快科技12月19日消息，蔚来NIO Day 2026今晚在武汉举行，蔚来创始人、董事长、CEO李斌登台介绍全新一代ET5T，并宣布新车正式开启预订。全新ET5T从中型升级为中大型旅行轿车，推出长续航豪......",
-      "source": "Smzdm",
-      "date": "2026-12-19",
-      "url": "https://post.smzdm.com/p/al34z9ep/"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885008362420744699",
-      "title": "文汇时评｜一法管两车，上海如何重新擦亮“城市名片”",
+      "id": "http://baijiahao.baidu.com/s?id=1885110915611398728",
+      "title": "风雪砺荆楚 藏蓝护通途——湖北公安交管部门抗击低温..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-19",
-      "url": "http://baijiahao.baidu.com/s?id=1885008362420744699"
+      "date": "2026-12-20",
+      "url": "http://baijiahao.baidu.com/s?id=1885110915611398728"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1885007487794735580",
-      "title": "风雪中的“医”靠！益阳市第四人民医院全力守护生命通..",
+      "id": "https://bbs.hupu.com/644799776.html",
+      "title": "[流言板]里沙利松被指长期纠缠兄弟女友，未婚妻回应：感到很受伤",
+      "summary": "虎扑12月20日讯 据《太阳报》报道，热刺前锋里沙利松被一名巴西模特兼网红指控，称其多年来一直在社交媒体上纠缠自己，甚至在她与里沙...",
+      "source": "Hupu",
+      "date": "2026-12-20",
+      "url": "https://bbs.hupu.com/644799776.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1884909563599226221",
+      "title": "银发出行品牌皮皮熊以自研智造实力，重新定义体面的晚..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-19",
-      "url": "http://baijiahao.baidu.com/s?id=1885007487794735580"
+      "date": "2026-12-20",
+      "url": "http://baijiahao.baidu.com/s?id=1884909563599226221"
     },
     {
-      "id": "https://www.21jingji.com/article/20261219/herald/81260fa4cc697e0b75dafe1153568652.html",
-      "title": "广州天河32家社卫为新就业群体设置“暖新驿站”，推动家庭医生签约",
-      "summary": "广州天河32家社卫为新就业群体设置“暖新驿站”，推动家庭医生签约。近日，记者在“骑聚天河·同‘新’同行”——天河区新就业形态劳动者关爱日活动现场了解到，如今广州天河区的32家社区卫生服务机构都设有“暖...",
-      "source": "21Jingji",
-      "date": "2026-12-19",
-      "url": "https://www.21jingji.com/article/20261219/herald/81260fa4cc697e0b75dafe1153568652.html"
+      "id": "http://baijiahao.baidu.com/s?id=1885100695379550033",
+      "title": "记者凌晨探访上海虹桥枢纽：出租汽车新规落地，乘客司..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-20",
+      "url": "http://baijiahao.baidu.com/s?id=1885100695379550033"
     },
     {
-      "id": "https://www.chinanews.com.cn/gj/2026/12-19/10751779.shtml",
-      "title": "日本推动在菲律宾建“神风特攻队”纪念设施 以“和平”之名美化侵略",
-      "summary": "历史上，日本军国主义曾给中国、亚洲乃至世界带来深重灾难，80多年过去了，日本执政当局仍在竭力否认和美化侵略历史，妄图为军国主义招魂，妄图摆脱所谓“战后束缚”。...",
-      "source": "Chinanews",
-      "date": "2026-12-19",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751779.shtml"
+      "id": "http://baijiahao.baidu.com/s?id=1885097569923212261",
+      "title": "广东交警最新提醒：非必要尽量不要驾车北上",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-20",
+      "url": "http://baijiahao.baidu.com/s?id=1885097569923212261"
     },
     {
-      "id": "https://post.smzdm.com/p/az8z96gr/",
-      "title": "太贵了！标致想量产史上最强小钢炮E-T16，但起售价至少144万",
-      "summary": "朋友们，今年10月份，在巴黎车展上首次亮相的E-T16，很多人只当它是个情怀展品，但标致并不这么认为，它想量产这款史上最强小钢炮，标致运动部门也在积极推进这个项目，预计2027年一季度就会有明确结果。E-T16当时亮相的时候，标致也说过，这是为了致敬19......",
-      "source": "Smzdm",
-      "date": "2026-12-19",
-      "url": "https://post.smzdm.com/p/az8z96gr/"
+      "id": "http://baijiahao.baidu.com/s?id=1885097732228125304",
+      "title": "记者手记｜美伊冲突与卡塔尔的思考",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-20",
+      "url": "http://baijiahao.baidu.com/s?id=1885097732228125304"
     },
     {
-      "id": "https://post.smzdm.com/p/a95k7597/",
-      "title": "理想i6十个人里八成没选双马赫，9.3.0一推送，选了的开始偷着乐",
-      "summary": "理想i6车友圈最近分成了两拨。一拨晒车机截图：系统版本9.3.0，智能驾驶版本那行写着“理想VLA 2.5 M100*2”，选了两万块套装的车待遇明显不一样；另一拨没选的盯着自己屏幕上那行蒸馏版型号看......",
-      "source": "Smzdm",
-      "date": "2026-12-19",
-      "url": "https://post.smzdm.com/p/a95k7597/"
-    },
-    {
-      "id": "https://www.ithome.com/1/044/598.htm",
-      "title": "全新 ET5T 亮相蔚来 NIO Day 2026：升格中大型旅行轿车，采用 900V 架构、三激光雷达智驾",
-      "summary": "IT之家 12 月 19 日现场消息，全新 ET5T 今日在武汉举办的 NIO Day 2026 上正式亮相。相比现款车型，新车从车身尺寸到平台架构均发生了级别上的变化，定位由中型旅行车跃升为中大型旅行车。 全新 ET5T 将提供长续航豪华版、高性能签名版、等高线特别版三个版型，今晚 21:00 开启预订。 尺寸是此次换代最直观的变动。全新 ET5T 从中型旅行车升格为中大型旅行轿车，长宽高为 5...",
+      "id": "https://www.ithome.com/1/044/821.htm",
+      "title": "比亚迪杨冬生：预判在 2028 年 L3 能上路",
+      "summary": "IT之家 12 月 20 日消息，12 月 18 日，在 2026 地平线技术生态大会上，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生与地平线创始人兼 CEO 余凯对话。 双方谈到 L3 级自动驾驶，杨冬生表示，L3 它不光是一个技术（问题），它还有很多法规。 L3 出台你上路，车辆要有公告。我们预判是在 28 年，L3 能够上路。 为什么我们这样预判？它技术成熟，那像我们也好，行业的主流的这...",
       "source": "Ithome",
-      "date": "2026-12-19",
-      "url": "https://www.ithome.com/1/044/598.htm"
+      "date": "2026-12-20",
+      "url": "https://www.ithome.com/1/044/821.htm"
     },
     {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-19/10751747.shtml",
-      "title": "人工智能产业科协在杭州成立",
+      "id": "http://baijiahao.baidu.com/s?id=1885082069776368257",
+      "title": "项目“落”子，中原“起”势",
       "summary": "NewsData报道",
-      "source": "Chinanews",
-      "date": "2026-12-19",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751747.shtml"
+      "source": "News_Baidu",
+      "date": "2026-12-20",
+      "url": "http://baijiahao.baidu.com/s?id=1885082069776368257"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885095236548110753",
+      "title": "“机器人造机器人”产线已落地 具身智能2027年或..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-20",
+      "url": "http://baijiahao.baidu.com/s?id=1885095236548110753"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261220/herald/e86931e2171ab3d30109b0a8654218ae.html",
+      "title": "上海出租车新政今日实施！首次将网约车并入“出租汽车”，拒载甩客、臭车、平台未按规定报送数据等将被罚",
+      "summary": "上海出租车新政今日实施！首次将网约车并入“出租汽车”，拒载甩客、臭车、平台未按规定报送数据等将被罚。据澎湃新闻报道，2026年12月20日，新版《上海市出租汽车条例》（以下简称新《条例》）正式施行。新...",
+      "source": "21Jingji",
+      "date": "2026-12-20",
+      "url": "https://www.21jingji.com/article/20261220/herald/e86931e2171ab3d30109b0a8654218ae.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885079778235050059",
+      "title": "项目“落”子，中原“起”势——“十五五”开局之年看..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-20",
+      "url": "http://baijiahao.baidu.com/s?id=1885079778235050059"
+    },
+    {
+      "id": "http://www.eeo.com.cn/2026/1220/1133881.shtml",
+      "title": "蔚来全新ET5T售价27.88万元起 瞄准30万元级家庭用车市场",
+      "summary": "本报讯 （记者刘钊） 12月19日晚，在武汉举行的2026蔚来日上，蔚来发布全新智能电动旅行车ET5T，整车售价27.88万元起，采用电池租用方式购车，售价17.08万元起。新车于当晚开启预订。...",
+      "source": "Eeo",
+      "date": "2026-12-20",
+      "url": "http://www.eeo.com.cn/2026/1220/1133881.shtml"
+    },
+    {
+      "id": "https://post.smzdm.com/p/aggo2636/",
+      "title": "车是我的，智驾是租的？",
+      "summary": "智驾按月收费，凭什么？人民日报这句话说到点子上了最近车圈吵翻了，就为一句话：“我全款买的车，为啥智驾还得按月租？”这句吐槽之所以引发共鸣，是因为智能驾驶正从“卖点”变成“长期付费项”，用户自然要问：钱花在哪，值不值？事情起因是小鹏官宣：2027年二季度起......",
+      "source": "Smzdm",
+      "date": "2026-12-20",
+      "url": "https://post.smzdm.com/p/aggo2636/"
+    },
+    {
+      "id": "http://www.199it.com/archives/1870364.html",
+      "title": "TrendForce：2026年Q3全球前十大IC设计厂商营收同比增长81%",
+      "summary": "TrendForce集邦咨询数据显示，2026年第三季度全球前十大无晶圆厂IC设计厂商合计营收1685.7亿美元，同比增长81%。英伟达营收1090.8亿美元位居第一，同比增长104%，占前十大合计营收近65%；博通、AMD分列第二、第三。集邦咨询预计第四季度IC设计产业营收有望环比继续增长。...",
+      "source": "A199It",
+      "date": "2026-12-20",
+      "url": "http://www.199it.com/archives/1870364.html"
     },
     {
       "id": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/weride-unveils-the-worlds-first-mass-produced-right-hand-drive-robotaxi-expanding-its-global-market-reach/2494191",
