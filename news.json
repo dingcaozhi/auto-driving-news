@@ -1,23 +1,22 @@
 {
-  "lastUpdated": "2026-12-22 06:22:08",
-  "totalCount": 32,
+  "lastUpdated": "2026-12-23 05:41:53",
+  "totalCount": 29,
   "sources": {
     "Bilibili": 5,
-    "Gmw": 2,
-    "Smzdm": 6,
-    "Prnasia": 1,
     "Investing_Cn": 1,
-    "Ifanr": 1,
+    "News_Baidu": 7,
     "Nbd_Cn": 2,
-    "News_Baidu": 3,
     "Bjnews": 1,
+    "Ithome": 1,
+    "21Jingji": 1,
+    "Smzdm": 1,
+    "TechCrunch": 1,
     "The Manila Times": 4,
     "Livemint": 1,
     "Free Press Journal": 1,
     "India Today": 1,
     "PR Newswire UK": 1,
-    "NDTV.com": 1,
-    "The Irish Times": 1
+    "NDTV.com": 1
   },
   "news": [
     {
@@ -25,176 +24,160 @@
       "title": "【B站】自动驾驶的开启方法",
       "summary": "B站视频",
       "source": "Bilibili",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "url": "https://www.bilibili.com/video/BV1keCRzSEcG"
     },
     {
-      "id": "https://www.bilibili.com/video/BV11aUZzjE1c",
-      "title": "【B站】无人驾驶 VS 辅助驾驶，谁更快？结果毫无悬念！",
-      "summary": "这台车搭载“L2.999”辅助驾驶；这台车搭载L4 无人驾驶。相同起点、去往相同目的地，走相同路线。所以，到底谁更快？为什么更快？...",
+      "id": "https://www.bilibili.com/video/BV1yq4y1h7Bx",
+      "title": "【B站】无人驾驶实用化！看几十年中国交通的进化！",
+      "summary": "自动驾驶汽车，又称无人驾驶汽车，是一种通过电脑系统实现无人驾驶的智能汽车。今天，“无人驾驶”在中国科学家的研发下，正逐步走进中国人的生活之中。...",
       "source": "Bilibili",
-      "date": "2026-12-22",
-      "url": "https://www.bilibili.com/video/BV11aUZzjE1c"
+      "date": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1yq4y1h7Bx"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1RqcNzxENr",
-      "title": "【B站】【硬核】2026自动驾驶技术全景：世界模型、VLA与车路协同",
-      "summary": "你以为自动驾驶的终极对决，是特斯拉的摄像头和Waymo的激光雷达之争？恰恰相反。这背后，是一场关于AI大脑的认知革命。朋友们，欢迎来到数字学府，让知识看得见，听得懂。今天，我们将一起潜入2026年的科技前沿，揭开自动驾驶技术全景的神秘面纱，看看当汽车拥有了“预见未来”的大脑，我们的出行将被如何彻底重...",
+      "id": "https://www.bilibili.com/video/BV19tkszEEBL",
+      "title": "【B站】【源码开源】统一OCP + 势函数 + 运动预测：UDMC 城市自动驾驶统一决策控制(上集)",
+      "summary": "本期精讲 UDMC——面向城市自动驾驶的统一决策与控制框架。\n\n🚗 将行为选择与运动控制纳入同一个最优控制问题（OCP）\n⚙️ 使用势函数刻画车辆、行人、道路标线与交通信号相关代价\n🔮 结合交通参与者运动预测，为优化提供前瞻信息\n🧪 在论文报告的 CARLA 场景与测试设置下，多项驾驶指标取得有竞争...",
       "source": "Bilibili",
-      "date": "2026-12-22",
-      "url": "https://www.bilibili.com/video/BV1RqcNzxENr"
+      "date": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV19tkszEEBL"
     },
     {
-      "id": "https://www.bilibili.com/video/BV182GnzRERu",
-      "title": "【B站】【无人驾驶入门到精通！】清华大佬13集精讲，绝对通俗易懂！（感知实战、视觉定位、预测系统、路径规划、控制理论、强化学习）",
-      "summary": "白嫖课程资料+100G入门到进阶AI资源包+论文指导+kaggle组队/就业指导+技术问题答疑\n关注微信公众号：AI技术星球 发送：977 领取\n1、超详细AI学习路线\n2、OpenCV、Pytorch、YOLO等框架教程\n3、AI快速入门视频教程合集（Python基础、数学基础、NLP）附源码课件...",
+      "id": "https://www.bilibili.com/video/BV1M7XZBrEdE",
+      "title": "【B站】自动驾驶轨道车",
+      "summary": "-...",
       "source": "Bilibili",
-      "date": "2026-12-22",
-      "url": "https://www.bilibili.com/video/BV182GnzRERu"
+      "date": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1M7XZBrEdE"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1NjUfz7E9A",
-      "title": "【B站】自动驾驶，将会如何改变车辆灯光设计？",
-      "summary": "自动驾驶改变的不仅仅是我们出行的方式，还有车灯设计的根本逻辑。为何驾驶辅助小蓝灯被叫停？将来自动驾驶的车辆车灯长什么样？一起来看本期节目！...",
+      "id": "https://www.bilibili.com/video/BV1HsCNzCEMn",
+      "title": "【B站】无人驾驶座上没人，它是怎么看路的？",
+      "summary": "无人驾驶座上没人，它是怎么看路的？...",
       "source": "Bilibili",
-      "date": "2026-12-22",
-      "url": "https://www.bilibili.com/video/BV1NjUfz7E9A"
+      "date": "2026-12-23",
+      "url": "https://www.bilibili.com/video/BV1HsCNzCEMn"
     },
     {
-      "id": "https://news.gmw.cn/2026-12/22/content_39164891.htm",
-      "title": "湖南齐心协力应对冰雪“大考”",
-      "summary": "12月20日，三湘大地自北向南转晴，气温回升。记者从湖南省气象局获悉，连日来持续影响湖南的今冬首场大范围低温雨雪冰冻天气过程已基本结束，湖南省气象局当日解除气象灾害（低温雨雪冰冻）二级应急响应。...",
-      "source": "Gmw",
-      "date": "2026-12-21",
-      "url": "https://news.gmw.cn/2026-12/22/content_39164891.htm"
-    },
-    {
-      "id": "https://post.smzdm.com/p/ad7onvzk/",
-      "title": "新M7宣传的\"整车一体L3架构\"：是架构说法，不是上路承诺",
-      "summary": "新M7宣传的\"整车一体L3架构\"“全域冗余”，按发布会及现有媒体解读，说的是整车架构与硬件预留层面的口径，不等于这辆车现在就能以L3上路——官方没有公告过L3功能认证、可用范围和开放时间。微博微博\"整......",
-      "source": "Smzdm",
-      "date": "2026-12-21",
-      "url": "https://post.smzdm.com/p/ad7onvzk/"
-    },
-    {
-      "id": "https://news.gmw.cn/2026-12/22/content_39164807.htm",
-      "title": "“汉语盘点2026”年度字词揭晓",
-      "summary": "12月21日，由国家语言资源监测与研究中心、商务印书馆联合主办的“汉语盘点2026”揭晓仪式在京举行。“智”“词元（token）”“人”“人工智能治理”分别当选年度国内字、国内词、国际字、国际词。2026年度十大媒体热词、十大网络流行语、十大新词语同时发布。...",
-      "source": "Gmw",
-      "date": "2026-12-21",
-      "url": "https://news.gmw.cn/2026-12/22/content_39164807.htm"
-    },
-    {
-      "id": "https://post.smzdm.com/p/ad7onvwz/",
-      "title": "路边试改车加照片寻宝，Steam必看《极限竞速：地平线6》",
-      "summary": "盘点Steam平台推荐入手的开放世界佳作，首推《极限竞速：地平线6》，路边试改车与照片寻宝很耐逛。## 四款热门作品大类各异，按探索口味轻松筛选先看下表，快速厘清本作与三款同类热门作品的大类区别。| 游戏名称 | 所属大类 | 核心看点 || --- |......",
-      "source": "Smzdm",
-      "date": "2026-12-21",
-      "url": "https://post.smzdm.com/p/ad7onvwz/"
-    },
-    {
-      "id": "https://www.prnasia.com/story/561427-1.shtml",
-      "title": "固特异携手蔚来以轮胎智能技术赋能防水滑稳定控制功能",
-      "summary": "固特异SIGHTLINE赋能蔚来全新ET5T，提升车辆路况感知能力与驾驶安全性 上海2026年12月22日 /美通社/ -- 固特异轮胎橡胶公司今日宣布与蔚来合作，将固特异SightLine轮胎智能解决方案应用于蔚来全新ET5T，助力实现行业首个防水滑稳定控制功能， 为推动新一代智能汽车的发展迈出重要一步。 此次全新ET5T车型于2026蔚来日（NIO Day 2026）正式亮相，结合固特异在轮胎...",
-      "source": "Prnasia",
-      "date": "2026-12-21",
-      "url": "https://www.prnasia.com/story/561427-1.shtml"
-    },
-    {
-      "id": "https://cn.investing.com/news/company-news/article-93CH-3723491",
-      "title": "固特异将轮胎智能技术引入蔚来ET5T",
+      "id": "https://cn.investing.com/news/stock-market-news/article-3725211",
+      "title": "通用汽车携手谷歌云与Gemini，打造新一代OnStar AI助手",
       "summary": "NewsData报道",
       "source": "Investing_Cn",
-      "date": "2026-12-21",
-      "url": "https://cn.investing.com/news/company-news/article-93CH-3723491"
+      "date": "2026-12-22",
+      "url": "https://cn.investing.com/news/stock-market-news/article-3725211"
     },
     {
-      "id": "https://www.ifanr.com/1703327",
-      "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
-      "summary": "什么叫机械降神，这就叫机械降神 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。...",
-      "source": "Ifanr",
-      "date": "2026-12-21",
-      "url": "https://www.ifanr.com/1703327"
+      "id": "http://baijiahao.baidu.com/s?id=1885261644843752410",
+      "title": "技术方案走向全球，长三角标准一体化推动中国方案写入..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-22",
+      "url": "http://baijiahao.baidu.com/s?id=1885261644843752410"
     },
     {
-      "id": "https://post.smzdm.com/p/a5r0qn53/",
-      "title": "第一副雪镜选多少透光率：崇礼雪友大晴天也用 55% 的阴天镜",
-      "summary": "滑雪镜是不是镜片越深越专业？2023 年 11 月，江苏省消保委做过一次滑雪镜比较试验，从电商平台买回 30 批次样品。6 批次连透射等级都没标。网页上标了数值的 15 批次里，有 4 批次标注和实测不在同一个等级。还有 10 批次宣称为滑雪镜，用的却是......",
-      "source": "Smzdm",
-      "date": "2026-12-21",
-      "url": "https://post.smzdm.com/p/a5r0qn53/"
+      "id": "http://baijiahao.baidu.com/s?id=1885294164731808371",
+      "title": "风雪里的两趟 “顺路”，九枚鹅蛋坐上警车顺风车",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-22",
+      "url": "http://baijiahao.baidu.com/s?id=1885294164731808371"
     },
     {
-      "id": "https://post.smzdm.com/p/arzlvweg/",
-      "title": "智己LS9拿到的是L4路测牌照，不是车主上路许可",
-      "summary": "智己LS9拿到的这张牌照，说得更细的报道里叫\"L4级自动驾驶城区道路测试牌照\"，关键词在\"测试\"：批准的是拿车去做道路测试，不是让车主买回家就能以L4状态上路。现有报道均未提及消费者提车后可以使用L4，牌照性质最终以官方公告为准。12月21日IT之家报道......",
-      "source": "Smzdm",
-      "date": "2026-12-21",
-      "url": "https://post.smzdm.com/p/arzlvweg/"
+      "id": "http://baijiahao.baidu.com/s?id=1885284869019008633",
+      "title": "深度｜上海出租车公司的“失意十年”与转机",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-22",
+      "url": "http://baijiahao.baidu.com/s?id=1885284869019008633"
     },
     {
-      "id": "https://post.smzdm.com/p/ae6oer4k/",
-      "title": "飙酷车神同类推荐，《极限竞速：地平线6》开放世界无缝聚会",
-      "summary": "喜欢飙酷车神的开放世界驾驶，同类首推《极限竞速：地平线6》，本作将三大聚会玩法无缝融入日本共享开放世界。同类作品里，开放世界驾驶方向还可看《飙酷车神：轰鸣盛典》和《飙酷车神：嘉年华》。街头竞速方向则有《极品飞车：不羁》可供参考。如果你习惯漫游时偶遇车友，......",
-      "source": "Smzdm",
-      "date": "2026-12-21",
-      "url": "https://post.smzdm.com/p/ae6oer4k/"
+      "id": "http://baijiahao.baidu.com/s?id=1885260763915125233",
+      "title": "探访捐赠物资分发的“最后一公里”",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-22",
+      "url": "http://baijiahao.baidu.com/s?id=1885260763915125233"
     },
     {
-      "id": "https://post.smzdm.com/p/a5r0qnm3/",
-      "title": "说好的躺着赚钱呢！特斯拉Cybercab准首任车主遭遇尴尬 不能跑出租",
-      "summary": "快科技12月22日消息，据electrek援引《华尔街日报》报道，特斯拉Cybercab即将迎来全球首位私人车主，但这款号称能让车主躺着赚钱的无人驾驶出租车，如今连接送生意上的客户都可能不被允许。准首......",
-      "source": "Smzdm",
-      "date": "2026-12-21",
-      "url": "https://post.smzdm.com/p/a5r0qnm3/"
-    },
-    {
-      "id": "https://www.nbd.com.cn/articles/2026-12-21/4683818.html",
-      "title": "福田推出商用车首个全场景NOA 2700万辆存量市场开启智驾新博弈",
-      "summary": "当商用车辅助驾驶已在高速干线场景实现规模化，在产业链相对成熟的条件下，商用车企开始将目光瞄向了路况更为复杂的城市配送市场。12月19日，福田汽车正式推出商用车首个全场景NOA平台——苍穹B全场景NOA...",
+      "id": "https://www.nbd.com.cn/articles/2026-12-22/4684937.html",
+      "title": "城市24小时 | 打造“万亿智车之城” ，广州再下一局",
+      "summary": "面对行业从技术验证转向商业运营的转折点，广州已锚定2030年打造“万亿智车之城”，目标整车产量500万辆、整车产值6000亿元、零部件产值4000亿元。...",
       "source": "Nbd_Cn",
-      "date": "2026-12-21",
-      "url": "https://www.nbd.com.cn/articles/2026-12-21/4683818.html"
+      "date": "2026-12-22",
+      "url": "https://www.nbd.com.cn/articles/2026-12-22/4684937.html"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1884627523263292881",
-      "title": "2026年燃油轿车推荐：15万左右四款车横评，谁的..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-21",
-      "url": "http://baijiahao.baidu.com/s?id=1884627523263292881"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885202957575116233",
-      "title": "满洲里片区完成无人驾驶甩挂运输测试",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-21",
-      "url": "http://baijiahao.baidu.com/s?id=1885202957575116233"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885167811344496920",
-      "title": "订单转了四手，谁在分走网约车司机的钱？",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-21",
-      "url": "http://baijiahao.baidu.com/s?id=1885167811344496920"
-    },
-    {
-      "id": "https://www.nbd.com.cn/articles/2026-12-21/4683862.html",
-      "title": "当上海开始为打车“较真”",
-      "summary": "从最初巡游车对网约车的出现“如临大敌”，在多座城市出现正面对抗，到市场逐步适应二者共存，外界逐渐聚焦网约车自身的资质、安全以及聚合平台带来的行业新问题上。近年来，从全国到各地，一场整治网约车人车证不合一的大幕拉开，直指新的行业乱象。明明其他城市早已进行了先期探索，为何上海还能引发如此大的关注？...",
-      "source": "Nbd_Cn",
-      "date": "2026-12-21",
-      "url": "https://www.nbd.com.cn/articles/2026-12-21/4683862.html"
-    },
-    {
-      "id": "https://www.bjnews.com.cn/detail/1797861834169818.html",
-      "title": "克波马西：在内心深处，我觉得自己从未离开过格陵兰",
+      "id": "https://www.bjnews.com.cn/detail/1797949184169837.html",
+      "title": "小鹏Robotaxi向公众开放，商业化仍是考验",
       "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
       "source": "Bjnews",
-      "date": "2026-12-21",
-      "url": "https://www.bjnews.com.cn/detail/1797861834169818.html"
+      "date": "2026-12-22",
+      "url": "https://www.bjnews.com.cn/detail/1797949184169837.html"
+    },
+    {
+      "id": "https://www.ithome.com/1/045/992.htm",
+      "title": "专家倡议动力电池“谁定义、谁兜底”，车企应承担最终质量责任",
+      "summary": "IT之家 12 月 22 日消息，今日，“2026 新能源汽车安全标准与信任共建研讨会”在北京举行，由新华社中国经济信息社主办。 此次会议围绕新能源汽车安全标准、智能驾驶权责划分及动力电池全生命周期安全展开讨论，动力电池安全责任划分成为焦点议题。 中国工程院院士陈清泉在会上指出，动力电池安全需要压实全链条责任，整车企业与电池企业要共同筑牢安全防线，打破责任壁垒。 北京理工大学机械与车辆学院副教授刘...",
+      "source": "Ithome",
+      "date": "2026-12-22",
+      "url": "https://www.ithome.com/1/045/992.htm"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885268723867095761",
+      "title": "从产品出海到能力出海，全球家用充电桩销冠用AI跑通..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-22",
+      "url": "http://baijiahao.baidu.com/s?id=1885268723867095761"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885279877991278400",
+      "title": "拉萨无声咖啡馆助残就业记",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-22",
+      "url": "http://baijiahao.baidu.com/s?id=1885279877991278400"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885288728950388624",
+      "title": "风雪过后，暖意回响！湖南高速集团湘潭分公司保通保畅..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-22",
+      "url": "http://baijiahao.baidu.com/s?id=1885288728950388624"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261222/herald/c5e5c0724dc9686eb87183ba3109d5f0.html",
+      "title": "标准共建破除壁垒 长三角标准化协同赋能一体化与对外开放",
+      "summary": "标准共建破除壁垒长三角标准化协同赋能一体化与对外开放。记者从22日在上海召开的长三角一体化标准化工作会议获悉，长三角标准化协同体系建设稳步推进，多项成果落地见效。目前，长三角联合立项区域统一地方标准7...",
+      "source": "21Jingji",
+      "date": "2026-12-22",
+      "url": "https://www.21jingji.com/article/20261222/herald/c5e5c0724dc9686eb87183ba3109d5f0.html"
+    },
+    {
+      "id": "https://post.smzdm.com/p/axk6x4q9/",
+      "title": "北汽极狐阿尔法S5遭车主集体投诉：摄像头没有加热丝 影响安全行驶",
+      "summary": "快科技12月22日消息，近日，车质网上出现多起针对北汽极狐阿尔法S5的投诉，车主反映车辆前视摄像头区域未配备加热丝，冬季容易出现起雾、凝露等问题，影响辅助驾驶功能的正常使用。仅12月17日，车质网就集......",
+      "source": "Smzdm",
+      "date": "2026-12-22",
+      "url": "https://post.smzdm.com/p/axk6x4q9/"
+    },
+    {
+      "id": "https://www.nbd.com.cn/articles/2026-12-22/4684874.html",
+      "title": "直面上海出租车新规争议，须重申市场在资源配置中的决定性作用｜每经热评",
+      "summary": "每经评论员|杜恒峰编辑|梁露月 易启江 校对|程鹏12月20日，新修订的《上海市出租汽车条例》（以下简称《条例》）正式施行。《条例》首次把传统巡游出租车、网约车、网约车平台、聚合平台（以下统称出租车）...",
+      "source": "Nbd_Cn",
+      "date": "2026-12-22",
+      "url": "https://www.nbd.com.cn/articles/2026-12-22/4684874.html"
+    },
+    {
+      "id": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+      "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks....",
+      "source": "TechCrunch",
+      "date": "2026-12-22",
+      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
     },
     {
       "id": "https://www.manilatimes.net/2026/12/22/fast-times/nissan-builds-a-car-for-those-who-love-to-drive/2495162",
@@ -259,6 +242,14 @@
       "source": "NDTV.com",
       "date": "2026-12-16",
       "url": "https://www.ndtv.com/auto/qualcomm-closes-acquisition-of-self-driving-software-firm-aimotive-from-stellantis-12471403"
+    },
+    {
+      "id": "https://www.manilatimes.net/2026/12/16/tmt-newswire/pr-newswire/bsh-home-appliances-hong-kong-finance-qv-skincare-and-omnichat-showcased-agentic-ai-via-business-messaging-for-future-customer-experience/2491071",
+      "title": "BSH Home Appliances, Hong Kong Finance, QV Skincare, and Omnichat Showcased Agentic AI via business messaging for Future Customer Experience",
+      "summary": "Omnichat outlined its shift from omnichannel messaging with agentic AI, introducing AI Marketing, Sales, and Customer Service agents designed to complete customer-journey tasks and deliver measurable ...",
+      "source": "The Manila Times",
+      "date": "2026-12-16",
+      "url": "https://www.manilatimes.net/2026/12/16/tmt-newswire/pr-newswire/bsh-home-appliances-hong-kong-finance-qv-skincare-and-omnichat-showcased-agentic-ai-via-business-messaging-for-future-customer-experience/2491071"
     }
   ]
 }
