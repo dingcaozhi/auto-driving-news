@@ -1,22 +1,24 @@
 {
-  "lastUpdated": "2026-12-23 05:41:53",
-  "totalCount": 29,
+  "lastUpdated": "2026-12-24 05:44:50",
+  "totalCount": 33,
   "sources": {
     "Bilibili": 5,
-    "Investing_Cn": 1,
-    "News_Baidu": 7,
-    "Nbd_Cn": 2,
-    "Bjnews": 1,
-    "Ithome": 1,
-    "21Jingji": 1,
-    "Smzdm": 1,
+    "Gmw": 1,
+    "Bjnews": 2,
+    "News_Baidu": 3,
+    "Smzdm": 2,
+    "Sina_Cn": 1,
+    "Pcauto_Cn": 1,
+    "21Jingji": 5,
+    "Zaobao": 1,
+    "Qingdaonews": 1,
+    "Scdaily_Cn": 1,
+    "The Manila Times": 5,
     "TechCrunch": 1,
-    "The Manila Times": 4,
     "Livemint": 1,
     "Free Press Journal": 1,
     "India Today": 1,
-    "PR Newswire UK": 1,
-    "NDTV.com": 1
+    "PR Newswire UK": 1
   },
   "news": [
     {
@@ -24,152 +26,200 @@
       "title": "【B站】自动驾驶的开启方法",
       "summary": "B站视频",
       "source": "Bilibili",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "url": "https://www.bilibili.com/video/BV1keCRzSEcG"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1yq4y1h7Bx",
-      "title": "【B站】无人驾驶实用化！看几十年中国交通的进化！",
-      "summary": "自动驾驶汽车，又称无人驾驶汽车，是一种通过电脑系统实现无人驾驶的智能汽车。今天，“无人驾驶”在中国科学家的研发下，正逐步走进中国人的生活之中。...",
+      "id": "https://www.bilibili.com/video/BV1TkSszxEtJ",
+      "title": "【B站】特斯拉首辆Cybercab：自动驾驶送到客户家门口",
+      "summary": "特斯拉全球首辆交付的Cybercab，这辆车从特斯拉奥斯汀工厂出发，一路自动驾驶送到了客户家门口。...",
       "source": "Bilibili",
-      "date": "2026-12-23",
-      "url": "https://www.bilibili.com/video/BV1yq4y1h7Bx"
+      "date": "2026-12-24",
+      "url": "https://www.bilibili.com/video/BV1TkSszxEtJ"
     },
     {
-      "id": "https://www.bilibili.com/video/BV19tkszEEBL",
-      "title": "【B站】【源码开源】统一OCP + 势函数 + 运动预测：UDMC 城市自动驾驶统一决策控制(上集)",
-      "summary": "本期精讲 UDMC——面向城市自动驾驶的统一决策与控制框架。\n\n🚗 将行为选择与运动控制纳入同一个最优控制问题（OCP）\n⚙️ 使用势函数刻画车辆、行人、道路标线与交通信号相关代价\n🔮 结合交通参与者运动预测，为优化提供前瞻信息\n🧪 在论文报告的 CARLA 场景与测试设置下，多项驾驶指标取得有竞争...",
+      "id": "https://www.bilibili.com/video/BV13EUyzUEEj",
+      "title": "【B站】FSD V15，特斯拉最后一代辅助驾驶？",
+      "summary": "国行 FSD v14 已经推送，FSD v15 推送还会远么？\n\n远不远的不知道，FSD v15 一手超长评测来了！\n\n- Reality View 真实观看如何？\n- 悬空障碍物、大逆光、路标检测、文字识别能力有提升么？\n- 安全性提升 25 倍？\n- 以及如果国行 FSD v15 真的推送的话....",
       "source": "Bilibili",
-      "date": "2026-12-23",
-      "url": "https://www.bilibili.com/video/BV19tkszEEBL"
+      "date": "2026-12-24",
+      "url": "https://www.bilibili.com/video/BV13EUyzUEEj"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1M7XZBrEdE",
-      "title": "【B站】自动驾驶轨道车",
+      "id": "https://www.bilibili.com/video/BV1wMSwzJErS",
+      "title": "【B站】【1-8季】去公路尽头：这榜一我当定了！求生公路游戏里，玩家戚许（昵称无敌黑旋风）获得白嫖怪称号，靠全自动驾驶系统解放双手，结交东方愿等一众伙伴。",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-12-24",
+      "url": "https://www.bilibili.com/video/BV1wMSwzJErS"
+    },
+    {
+      "id": "https://www.bilibili.com/video/BV18QUSzhERn",
+      "title": "【B站】自动驾驶volg8",
       "summary": "-...",
       "source": "Bilibili",
+      "date": "2026-12-24",
+      "url": "https://www.bilibili.com/video/BV18QUSzhERn"
+    },
+    {
+      "id": "https://news.gmw.cn/2026-12/24/content_39171966.htm",
+      "title": "全力保障救灾物资转运顺畅高效",
+      "summary": "甘肃会宁5.8级地震发生以来，八方驰援的救灾物资源源不断运来，温暖着这座黄土高原上的小城。12月23日一大早，记者来到位于会宁县城电子路的一处救灾物资储存库，实地探访物资从接收到发放的全过程。...",
+      "source": "Gmw",
       "date": "2026-12-23",
-      "url": "https://www.bilibili.com/video/BV1M7XZBrEdE"
+      "url": "https://news.gmw.cn/2026-12/24/content_39171966.htm"
     },
     {
-      "id": "https://www.bilibili.com/video/BV1HsCNzCEMn",
-      "title": "【B站】无人驾驶座上没人，它是怎么看路的？",
-      "summary": "无人驾驶座上没人，它是怎么看路的？...",
-      "source": "Bilibili",
-      "date": "2026-12-23",
-      "url": "https://www.bilibili.com/video/BV1HsCNzCEMn"
-    },
-    {
-      "id": "https://cn.investing.com/news/stock-market-news/article-3725211",
-      "title": "通用汽车携手谷歌云与Gemini，打造新一代OnStar AI助手",
-      "summary": "NewsData报道",
-      "source": "Investing_Cn",
-      "date": "2026-12-22",
-      "url": "https://cn.investing.com/news/stock-market-news/article-3725211"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885261644843752410",
-      "title": "技术方案走向全球，长三角标准一体化推动中国方案写入..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-22",
-      "url": "http://baijiahao.baidu.com/s?id=1885261644843752410"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885294164731808371",
-      "title": "风雪里的两趟 “顺路”，九枚鹅蛋坐上警车顺风车",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-22",
-      "url": "http://baijiahao.baidu.com/s?id=1885294164731808371"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885284869019008633",
-      "title": "深度｜上海出租车公司的“失意十年”与转机",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-22",
-      "url": "http://baijiahao.baidu.com/s?id=1885284869019008633"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885260763915125233",
-      "title": "探访捐赠物资分发的“最后一公里”",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-22",
-      "url": "http://baijiahao.baidu.com/s?id=1885260763915125233"
-    },
-    {
-      "id": "https://www.nbd.com.cn/articles/2026-12-22/4684937.html",
-      "title": "城市24小时 | 打造“万亿智车之城” ，广州再下一局",
-      "summary": "面对行业从技术验证转向商业运营的转折点，广州已锚定2030年打造“万亿智车之城”，目标整车产量500万辆、整车产值6000亿元、零部件产值4000亿元。...",
-      "source": "Nbd_Cn",
-      "date": "2026-12-22",
-      "url": "https://www.nbd.com.cn/articles/2026-12-22/4684937.html"
-    },
-    {
-      "id": "https://www.bjnews.com.cn/detail/1797949184169837.html",
-      "title": "小鹏Robotaxi向公众开放，商业化仍是考验",
+      "id": "https://www.bjnews.com.cn/detail/1798016893129208.html",
+      "title": "敏视起重机吊机AI无线变焦监控系统：30倍光学变焦与行人安全预警",
       "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
       "source": "Bjnews",
-      "date": "2026-12-22",
-      "url": "https://www.bjnews.com.cn/detail/1797949184169837.html"
+      "date": "2026-12-23",
+      "url": "https://www.bjnews.com.cn/detail/1798016893129208.html"
     },
     {
-      "id": "https://www.ithome.com/1/045/992.htm",
-      "title": "专家倡议动力电池“谁定义、谁兜底”，车企应承担最终质量责任",
-      "summary": "IT之家 12 月 22 日消息，今日，“2026 新能源汽车安全标准与信任共建研讨会”在北京举行，由新华社中国经济信息社主办。 此次会议围绕新能源汽车安全标准、智能驾驶权责划分及动力电池全生命周期安全展开讨论，动力电池安全责任划分成为焦点议题。 中国工程院院士陈清泉在会上指出，动力电池安全需要压实全链条责任，整车企业与电池企业要共同筑牢安全防线，打破责任壁垒。 北京理工大学机械与车辆学院副教授刘...",
-      "source": "Ithome",
-      "date": "2026-12-22",
-      "url": "https://www.ithome.com/1/045/992.htm"
+      "id": "https://www.bjnews.com.cn/detail/1798016763129202.html",
+      "title": "标载引领，绿动未来——北京平谷首批标载电动搅拌车正式启用",
+      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
+      "source": "Bjnews",
+      "date": "2026-12-23",
+      "url": "https://www.bjnews.com.cn/detail/1798016763129202.html"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1885268723867095761",
-      "title": "从产品出海到能力出海，全球家用充电桩销冠用AI跑通..",
+      "id": "http://baijiahao.baidu.com/s?id=1885359433290817864",
+      "title": "全国公安系统二级英雄模范张久召走进镇江市水利局 宣..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-22",
-      "url": "http://baijiahao.baidu.com/s?id=1885268723867095761"
+      "date": "2026-12-23",
+      "url": "http://baijiahao.baidu.com/s?id=1885359433290817864"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1885279877991278400",
-      "title": "拉萨无声咖啡馆助残就业记",
+      "id": "http://baijiahao.baidu.com/s?id=1885383544134709476",
+      "title": "“天宫课堂”“太空菜园”齐上新，5位航天人讲述科技..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-22",
-      "url": "http://baijiahao.baidu.com/s?id=1885279877991278400"
+      "date": "2026-12-23",
+      "url": "http://baijiahao.baidu.com/s?id=1885383544134709476"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1885288728950388624",
-      "title": "风雪过后，暖意回响！湖南高速集团湘潭分公司保通保畅..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-22",
-      "url": "http://baijiahao.baidu.com/s?id=1885288728950388624"
-    },
-    {
-      "id": "https://www.21jingji.com/article/20261222/herald/c5e5c0724dc9686eb87183ba3109d5f0.html",
-      "title": "标准共建破除壁垒 长三角标准化协同赋能一体化与对外开放",
-      "summary": "标准共建破除壁垒长三角标准化协同赋能一体化与对外开放。记者从22日在上海召开的长三角一体化标准化工作会议获悉，长三角标准化协同体系建设稳步推进，多项成果落地见效。目前，长三角联合立项区域统一地方标准7...",
-      "source": "21Jingji",
-      "date": "2026-12-22",
-      "url": "https://www.21jingji.com/article/20261222/herald/c5e5c0724dc9686eb87183ba3109d5f0.html"
-    },
-    {
-      "id": "https://post.smzdm.com/p/axk6x4q9/",
-      "title": "北汽极狐阿尔法S5遭车主集体投诉：摄像头没有加热丝 影响安全行驶",
-      "summary": "快科技12月22日消息，近日，车质网上出现多起针对北汽极狐阿尔法S5的投诉，车主反映车辆前视摄像头区域未配备加热丝，冬季容易出现起雾、凝露等问题，影响辅助驾驶功能的正常使用。仅12月17日，车质网就集......",
+      "id": "https://post.smzdm.com/p/awwmvd0p/",
+      "title": "2026开放世界《极限竞速：地平线6》东京添新赛事",
+      "summary": "2026年值得玩的开放世界新游戏，可以首先关注《极限竞速：地平线6》，它的日本驾驶内容在 City Life（城市生活）更新中新增了两条东京永久比赛路线。游戏已在 Steam 国区发售，常驻赛事与赛季内容都在持续丰富。东京新增赛事，是这次值得关注的内容。......",
       "source": "Smzdm",
-      "date": "2026-12-22",
-      "url": "https://post.smzdm.com/p/axk6x4q9/"
+      "date": "2026-12-23",
+      "url": "https://post.smzdm.com/p/awwmvd0p/"
     },
     {
-      "id": "https://www.nbd.com.cn/articles/2026-12-22/4684874.html",
-      "title": "直面上海出租车新规争议，须重申市场在资源配置中的决定性作用｜每经热评",
-      "summary": "每经评论员|杜恒峰编辑|梁露月 易启江 校对|程鹏12月20日，新修订的《上海市出租汽车条例》（以下简称《条例》）正式施行。《条例》首次把传统巡游出租车、网约车、网约车平台、聚合平台（以下统称出租车）...",
-      "source": "Nbd_Cn",
-      "date": "2026-12-22",
-      "url": "https://www.nbd.com.cn/articles/2026-12-22/4684874.html"
+      "id": "https://news.sina.cn/2026-12-24/detail-inkfcyac6597475.d.html?vt=4",
+      "title": "“天宫课堂”“太空菜园”齐上新，5位航天人讲述科技感拉满的飞天之路",
+      "summary": "12月23日下午，国务院新闻办公室举行中外记者见面会，神舟二十三号乘组航天员张志远、黎家盈，中国载人航天工程首位外籍航天员穆罕默德·齐尚·阿里......",
+      "source": "Sina_Cn",
+      "date": "2026-12-23",
+      "url": "https://news.sina.cn/2026-12-24/detail-inkfcyac6597475.d.html?vt=4"
+    },
+    {
+      "id": "http://www.pcauto.com.cn/news/5198/51984994.html",
+      "title": "近一年资本下注超 30 亿元，元戎从量产智驾迈向物理 AI",
+      "summary": "NewsData报道",
+      "source": "Pcauto_Cn",
+      "date": "2026-12-23",
+      "url": "http://www.pcauto.com.cn/news/5198/51984994.html"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261223/herald/1454c0c2df67f71ceaf129f3dd3a9535.html",
+      "title": "又一汽车强制性国标发布：转向灯、挡位等必须保留实体操纵件",
+      "summary": "又一汽车强制性国标发布：转向灯、挡位等必须保留实体操纵件。汽车实体按键“回归”。12月23日，据市场监管总局官方网站，近日，市场监管总局（国家标准委）批准发布《汽车操纵件、指示器及信号装置的标志》（G...",
+      "source": "21Jingji",
+      "date": "2026-12-23",
+      "url": "https://www.21jingji.com/article/20261223/herald/1454c0c2df67f71ceaf129f3dd3a9535.html"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261223/herald/2ecefa78fbc3137b7d2d208cc866f204.html",
+      "title": "新国标发布：汽车转向灯等关键功能必须保留实体操纵件",
+      "summary": "新国标发布：汽车转向灯等关键功能必须保留实体操纵件。未来，汽车想靠一块车载大屏“包打天下”可能行不通了，转向灯、喇叭、挡位等关键功能必须保留实体操纵件。近日，市场监管总局(国家标准委)批准发布《汽车操...",
+      "source": "21Jingji",
+      "date": "2026-12-23",
+      "url": "https://www.21jingji.com/article/20261223/herald/2ecefa78fbc3137b7d2d208cc866f204.html"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261223/herald/270bf55cd5f4dd48ba02edad74755c9b.html",
+      "title": "截至10月我国已有1245款生成式人工智能服务完成备案",
+      "summary": "截至10月我国已有1245款生成式人工智能服务完成备案。截至2026年10月，我国累计有1245款生成式人工智能服务完成备案，955款生成式人工智能应用或功能完成登记。23日，中国互联网络信息中心发布...",
+      "source": "21Jingji",
+      "date": "2026-12-23",
+      "url": "https://www.21jingji.com/article/20261223/herald/270bf55cd5f4dd48ba02edad74755c9b.html"
+    },
+    {
+      "id": "https://www.zaobao.com.sg/news/singapore/story20261223-10198970",
+      "title": "驾巴士在快速公路上连撞20多辆车 警朝有精神病史司机开枪",
+      "summary": "快速公路秒变“碰碰车游乐场”！一名有精神病史的司机驾驶巴士疑为躲避大队警车的尾追，在快速公路上横冲直撞，接连追撞超过20辆车子，造成20多人受伤。...",
+      "source": "Zaobao",
+      "date": "2026-12-23",
+      "url": "https://www.zaobao.com.sg/news/singapore/story20261223-10198970"
+    },
+    {
+      "id": "https://news.qingdaonews.com/zhongguo/2026-12/23/content_23773701.htm",
+      "title": "截至10月，我国已有1245款生成式人工智能服务完成备案",
+      "summary": "NewsData报道",
+      "source": "Qingdaonews",
+      "date": "2026-12-23",
+      "url": "https://news.qingdaonews.com/zhongguo/2026-12/23/content_23773701.htm"
+    },
+    {
+      "id": "https://sichuan.scol.com.cn/ggxw/202612/83380218.html",
+      "title": "“金钟罩”护路！国道213线茂县段恢复通行",
+      "summary": "因茂县叠溪镇定子坝滑坡导致国道213线中断，经地质评估滑坡体稳定后，于11月初启动抢通工程。施工期间采用262米钢波纹管应急抢通方案，形成“金钟罩”式防护结构，保障车辆通行。12月22日起，除三轴及以上货运车辆外，其余车辆可观察通行；12月28日起，所有车辆可观察通行。路段仍处施工期，存在急弯陡坡、积雪结冰风险，需减速慢行，服从指挥，严禁占道停车等行为。...",
+      "source": "Scdaily_Cn",
+      "date": "2026-12-23",
+      "url": "https://sichuan.scol.com.cn/ggxw/202612/83380218.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885376672999022536",
+      "title": "全球首台多场景通用型岩石隧道掘进机下线",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-23",
+      "url": "http://baijiahao.baidu.com/s?id=1885376672999022536"
+    },
+    {
+      "id": "https://post.smzdm.com/p/az8z279r/",
+      "title": "保时捷和车商都不认“十几万拿下”：是老车报价，不是新款崩盘",
+      "summary": "12月23日，保时捷方面就\"十几万拿下保时捷\"的传闻给出了回应口径：相关报道似乎主要基于车辆状况未明确的极端个别案例，报道中提及的价格是个别经销商的报价，并非经核实的实际成交价格，不足以代表某一车型的整体价格水平。车商这头说的是同一件事——十几万的保时捷......",
+      "source": "Smzdm",
+      "date": "2026-12-23",
+      "url": "https://post.smzdm.com/p/az8z279r/"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261223/herald/e5e18f991e88fca26bd01f1c6dcdf0aa.html",
+      "title": "国家强制车辆实体操纵件“回归”！ 专家：这不是智能化倒退，而是划出可验证安全基线",
+      "summary": "国家强制车辆实体操纵件“回归”！专家：这不是智能化倒退，而是划出可验证安全基线。12月23日，市场监管总局官网发布消息称，近日，市场监管总局（国家标准委）批准发布的《汽车操纵件、指示器及信号装置的标志...",
+      "source": "21Jingji",
+      "date": "2026-12-23",
+      "url": "https://www.21jingji.com/article/20261223/herald/e5e18f991e88fca26bd01f1c6dcdf0aa.html"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261223/herald/6ebf397fadadc32739039562fbf25b97.html",
+      "title": "今年最后一场“周六招聘集市”，韶关800+好岗等你来",
+      "summary": "今年最后一场“周六招聘集市”，韶关800+好岗等你来。12月26日上午，熟悉的“周六招聘集市”准时赴约，人力资源服务产业园、高新区两大会场同步开放，便民求职、高效择业，岗位覆盖各行各业，众多机会“职”...",
+      "source": "21Jingji",
+      "date": "2026-12-23",
+      "url": "https://www.21jingji.com/article/20261223/herald/6ebf397fadadc32739039562fbf25b97.html"
+    },
+    {
+      "id": "https://www.manilatimes.net/2026/12/23/tmt-newswire/pr-newswire/stradvision-to-unveil-next-generation-autonomous-driving-technology-in-las-vegas/2496964",
+      "title": "STRADVISION to Unveil Next-Generation Autonomous Driving Technology in Las Vegas",
+      "summary": "Demonstrating next-generation autonomous driving technology with a global automotive Tier-1 supplier… targeting the Level 2+ market...",
+      "source": "The Manila Times",
+      "date": "2026-12-23",
+      "url": "https://www.manilatimes.net/2026/12/23/tmt-newswire/pr-newswire/stradvision-to-unveil-next-generation-autonomous-driving-technology-in-las-vegas/2496964"
+    },
+    {
+      "id": "https://www.manilatimes.net/2026/12/23/tmt-newswire/pr-newswire/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas/2496556",
+      "title": "Robot Meets Robotaxi: Hyundai Motor Group Teases Campaign Celebrating Motional Driverless Operations in Las Vegas",
+      "summary": "Boston Dynamics' humanoid robot Atlas® and the Motional IONIQ 5 robotaxi meet in a campaign teaser video set in Boston, where Hyundai Motor Group's physical AI capabilities have a strong foundationAtl...",
+      "source": "The Manila Times",
+      "date": "2026-12-23",
+      "url": "https://www.manilatimes.net/2026/12/23/tmt-newswire/pr-newswire/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas/2496556"
     },
     {
       "id": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
@@ -210,46 +260,6 @@
       "source": "Livemint",
       "date": "2026-12-17",
       "url": "https://www.livemint.com/news/trends/world-robot-olympiad-2026-anand-mahindra-cheers-team-greenbotics-gold-win-backs-india-as-global-force-in-robotics-11797502207715.html"
-    },
-    {
-      "id": "https://www.freepressjournal.in/tech/three-ahmedabad-school-kids-win-gold-at-world-robot-olympiad-2026-with-self-driving-car",
-      "title": "Three Ahmedabad School Kids Win Gold At World Robot Olympiad 2026 With Self-Driving Car",
-      "summary": "Three Ahmedabad students won gold at the World Robot Olympiad 2026 in Puerto Rico with their autonomous car in the Future Engineers category. India will host the 2027 international final....",
-      "source": "Free Press Journal",
-      "date": "2026-12-17",
-      "url": "https://www.freepressjournal.in/tech/three-ahmedabad-school-kids-win-gold-at-world-robot-olympiad-2026-with-self-driving-car"
-    },
-    {
-      "id": "https://www.indiatoday.in/education-today/news/story/world-robot-olympiad-2026-greenbotics-india-team-future-engineers-gold-medal-anand-mahindra-itspc-3062397-2026-12-16",
-      "title": "Gujarat boys build self-driving car, win World Robot Olympiad beating Germans",
-      "summary": "World Robot Olympiad 2026: Three school students from Gujarat's Ahmedabad won gold in the Future Engineers category at the World Robot Olympiad 2026, beating teams from Germany and Mexico. The technic...",
-      "source": "India Today",
-      "date": "2026-12-16",
-      "url": "https://www.indiatoday.in/education-today/news/story/world-robot-olympiad-2026-greenbotics-india-team-future-engineers-gold-medal-anand-mahindra-itspc-3062397-2026-12-16"
-    },
-    {
-      "id": "https://www.prnewswire.co.uk/news-releases/huawei-stellar-ai-autonomous-driving-network-unleashes-productivity-in-the-agentic-era-302969089.html",
-      "title": "Huawei Stellar AI Autonomous Driving Network Unleashes Productivity in the Agentic Era",
-      "summary": "/PRNewswire/ -- During the Smart Campus Forum held at GITEX GLOBAL 2026, Wang Hui, President of the NCE Data Communication Domain of Huawei's Data......",
-      "source": "PR Newswire UK",
-      "date": "2026-12-16",
-      "url": "https://www.prnewswire.co.uk/news-releases/huawei-stellar-ai-autonomous-driving-network-unleashes-productivity-in-the-agentic-era-302969089.html"
-    },
-    {
-      "id": "https://www.ndtv.com/auto/qualcomm-closes-acquisition-of-self-driving-software-firm-aimotive-from-stellantis-12471403",
-      "title": "Qualcomm Closes Acquisition Of Self-Driving Software Firm aiMotive From Stellantis",
-      "summary": "The acquisition boosts Snapdragon Ride with advanced AI, simulation, and automated driving software, expanding into new autonomous markets....",
-      "source": "NDTV.com",
-      "date": "2026-12-16",
-      "url": "https://www.ndtv.com/auto/qualcomm-closes-acquisition-of-self-driving-software-firm-aimotive-from-stellantis-12471403"
-    },
-    {
-      "id": "https://www.manilatimes.net/2026/12/16/tmt-newswire/pr-newswire/bsh-home-appliances-hong-kong-finance-qv-skincare-and-omnichat-showcased-agentic-ai-via-business-messaging-for-future-customer-experience/2491071",
-      "title": "BSH Home Appliances, Hong Kong Finance, QV Skincare, and Omnichat Showcased Agentic AI via business messaging for Future Customer Experience",
-      "summary": "Omnichat outlined its shift from omnichannel messaging with agentic AI, introducing AI Marketing, Sales, and Customer Service agents designed to complete customer-journey tasks and deliver measurable ...",
-      "source": "The Manila Times",
-      "date": "2026-12-16",
-      "url": "https://www.manilatimes.net/2026/12/16/tmt-newswire/pr-newswire/bsh-home-appliances-hong-kong-finance-qv-skincare-and-omnichat-showcased-agentic-ai-via-business-messaging-for-future-customer-experience/2491071"
     }
   ]
 }
