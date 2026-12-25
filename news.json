@@ -1,18 +1,11 @@
 {
-  "lastUpdated": "2026-12-24 05:44:50",
-  "totalCount": 33,
+  "lastUpdated": "2026-12-25 05:35:06",
+  "totalCount": 28,
   "sources": {
-    "Bilibili": 5,
-    "Gmw": 1,
-    "Bjnews": 2,
-    "News_Baidu": 3,
-    "Smzdm": 2,
-    "Sina_Cn": 1,
-    "Pcauto_Cn": 1,
-    "21Jingji": 5,
-    "Zaobao": 1,
-    "Qingdaonews": 1,
-    "Scdaily_Cn": 1,
+    "News_Baidu": 10,
+    "Nbd_Cn": 2,
+    "Smzdm": 5,
+    "21Jingji": 1,
     "The Manila Times": 5,
     "TechCrunch": 1,
     "Livemint": 1,
@@ -22,188 +15,148 @@
   },
   "news": [
     {
-      "id": "https://www.bilibili.com/video/BV1keCRzSEcG",
-      "title": "【B站】自动驾驶的开启方法",
-      "summary": "B站视频",
-      "source": "Bilibili",
-      "date": "2026-12-24",
-      "url": "https://www.bilibili.com/video/BV1keCRzSEcG"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV1TkSszxEtJ",
-      "title": "【B站】特斯拉首辆Cybercab：自动驾驶送到客户家门口",
-      "summary": "特斯拉全球首辆交付的Cybercab，这辆车从特斯拉奥斯汀工厂出发，一路自动驾驶送到了客户家门口。...",
-      "source": "Bilibili",
-      "date": "2026-12-24",
-      "url": "https://www.bilibili.com/video/BV1TkSszxEtJ"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV13EUyzUEEj",
-      "title": "【B站】FSD V15，特斯拉最后一代辅助驾驶？",
-      "summary": "国行 FSD v14 已经推送，FSD v15 推送还会远么？\n\n远不远的不知道，FSD v15 一手超长评测来了！\n\n- Reality View 真实观看如何？\n- 悬空障碍物、大逆光、路标检测、文字识别能力有提升么？\n- 安全性提升 25 倍？\n- 以及如果国行 FSD v15 真的推送的话....",
-      "source": "Bilibili",
-      "date": "2026-12-24",
-      "url": "https://www.bilibili.com/video/BV13EUyzUEEj"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV1wMSwzJErS",
-      "title": "【B站】【1-8季】去公路尽头：这榜一我当定了！求生公路游戏里，玩家戚许（昵称无敌黑旋风）获得白嫖怪称号，靠全自动驾驶系统解放双手，结交东方愿等一众伙伴。",
-      "summary": "B站视频",
-      "source": "Bilibili",
-      "date": "2026-12-24",
-      "url": "https://www.bilibili.com/video/BV1wMSwzJErS"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV18QUSzhERn",
-      "title": "【B站】自动驾驶volg8",
-      "summary": "-...",
-      "source": "Bilibili",
-      "date": "2026-12-24",
-      "url": "https://www.bilibili.com/video/BV18QUSzhERn"
-    },
-    {
-      "id": "https://news.gmw.cn/2026-12/24/content_39171966.htm",
-      "title": "全力保障救灾物资转运顺畅高效",
-      "summary": "甘肃会宁5.8级地震发生以来，八方驰援的救灾物资源源不断运来，温暖着这座黄土高原上的小城。12月23日一大早，记者来到位于会宁县城电子路的一处救灾物资储存库，实地探访物资从接收到发放的全过程。...",
-      "source": "Gmw",
-      "date": "2026-12-23",
-      "url": "https://news.gmw.cn/2026-12/24/content_39171966.htm"
-    },
-    {
-      "id": "https://www.bjnews.com.cn/detail/1798016893129208.html",
-      "title": "敏视起重机吊机AI无线变焦监控系统：30倍光学变焦与行人安全预警",
-      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
-      "source": "Bjnews",
-      "date": "2026-12-23",
-      "url": "https://www.bjnews.com.cn/detail/1798016893129208.html"
-    },
-    {
-      "id": "https://www.bjnews.com.cn/detail/1798016763129202.html",
-      "title": "标载引领，绿动未来——北京平谷首批标载电动搅拌车正式启用",
-      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
-      "source": "Bjnews",
-      "date": "2026-12-23",
-      "url": "https://www.bjnews.com.cn/detail/1798016763129202.html"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885359433290817864",
-      "title": "全国公安系统二级英雄模范张久召走进镇江市水利局 宣..",
+      "id": "http://baijiahao.baidu.com/s?id=1885409786129719377",
+      "title": "理想前“智驾一号位”郎咸朋已加入新石器；眸深智能发..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-23",
-      "url": "http://baijiahao.baidu.com/s?id=1885359433290817864"
+      "date": "2026-12-24",
+      "url": "http://baijiahao.baidu.com/s?id=1885409786129719377"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1885383544134709476",
-      "title": "“天宫课堂”“太空菜园”齐上新，5位航天人讲述科技..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-23",
-      "url": "http://baijiahao.baidu.com/s?id=1885383544134709476"
+      "id": "https://www.nbd.com.cn/articles/2026-12-24/4686921.html",
+      "title": "用音乐点亮乡村童心、三次下潜托起落水生命⋯⋯这5位“中国好人”代表以行动发挥榜样作用",
+      "summary": "伟大时代呼唤伟大精神，崇高事业需要榜样引领。“中国好人”是在中华民族传统美德的滋养下成长起来、涌现出来的平民英雄，他们在平凡工作中创造不平凡的业绩，积极传播真善美、传递正能量，带动更多身边人向上向善，...",
+      "source": "Nbd_Cn",
+      "date": "2026-12-24",
+      "url": "https://www.nbd.com.cn/articles/2026-12-24/4686921.html"
     },
     {
-      "id": "https://post.smzdm.com/p/awwmvd0p/",
-      "title": "2026开放世界《极限竞速：地平线6》东京添新赛事",
-      "summary": "2026年值得玩的开放世界新游戏，可以首先关注《极限竞速：地平线6》，它的日本驾驶内容在 City Life（城市生活）更新中新增了两条东京永久比赛路线。游戏已在 Steam 国区发售，常驻赛事与赛季内容都在持续丰富。东京新增赛事，是这次值得关注的内容。......",
+      "id": "https://post.smzdm.com/p/awwwnwd4/",
+      "title": "吉利停研新纯燃油车：不充电的不用慌，纯油党得想清楚",
+      "summary": "12月上旬的星越L PLUS全球上市活动上，吉利汽车集团CEO淦家阅说了句让行业圈炸锅的话：中国星系列全面停止全新纯燃油车研发，往后新产品全部搭载i-HEV智擎混动。消息传开，\"燃油车终结\"的说法满屏飞。我把官方表态和几场采访原文翻了一遍，觉得大多数人理......",
       "source": "Smzdm",
-      "date": "2026-12-23",
-      "url": "https://post.smzdm.com/p/awwmvd0p/"
+      "date": "2026-12-24",
+      "url": "https://post.smzdm.com/p/awwwnwd4/"
     },
     {
-      "id": "https://news.sina.cn/2026-12-24/detail-inkfcyac6597475.d.html?vt=4",
-      "title": "“天宫课堂”“太空菜园”齐上新，5位航天人讲述科技感拉满的飞天之路",
-      "summary": "12月23日下午，国务院新闻办公室举行中外记者见面会，神舟二十三号乘组航天员张志远、黎家盈，中国载人航天工程首位外籍航天员穆罕默德·齐尚·阿里......",
-      "source": "Sina_Cn",
-      "date": "2026-12-23",
-      "url": "https://news.sina.cn/2026-12-24/detail-inkfcyac6597475.d.html?vt=4"
-    },
-    {
-      "id": "http://www.pcauto.com.cn/news/5198/51984994.html",
-      "title": "近一年资本下注超 30 亿元，元戎从量产智驾迈向物理 AI",
-      "summary": "NewsData报道",
-      "source": "Pcauto_Cn",
-      "date": "2026-12-23",
-      "url": "http://www.pcauto.com.cn/news/5198/51984994.html"
-    },
-    {
-      "id": "https://www.21jingji.com/article/20261223/herald/1454c0c2df67f71ceaf129f3dd3a9535.html",
-      "title": "又一汽车强制性国标发布：转向灯、挡位等必须保留实体操纵件",
-      "summary": "又一汽车强制性国标发布：转向灯、挡位等必须保留实体操纵件。汽车实体按键“回归”。12月23日，据市场监管总局官方网站，近日，市场监管总局（国家标准委）批准发布《汽车操纵件、指示器及信号装置的标志》（G...",
-      "source": "21Jingji",
-      "date": "2026-12-23",
-      "url": "https://www.21jingji.com/article/20261223/herald/1454c0c2df67f71ceaf129f3dd3a9535.html"
-    },
-    {
-      "id": "https://www.21jingji.com/article/20261223/herald/2ecefa78fbc3137b7d2d208cc866f204.html",
-      "title": "新国标发布：汽车转向灯等关键功能必须保留实体操纵件",
-      "summary": "新国标发布：汽车转向灯等关键功能必须保留实体操纵件。未来，汽车想靠一块车载大屏“包打天下”可能行不通了，转向灯、喇叭、挡位等关键功能必须保留实体操纵件。近日，市场监管总局(国家标准委)批准发布《汽车操...",
-      "source": "21Jingji",
-      "date": "2026-12-23",
-      "url": "https://www.21jingji.com/article/20261223/herald/2ecefa78fbc3137b7d2d208cc866f204.html"
-    },
-    {
-      "id": "https://www.21jingji.com/article/20261223/herald/270bf55cd5f4dd48ba02edad74755c9b.html",
-      "title": "截至10月我国已有1245款生成式人工智能服务完成备案",
-      "summary": "截至10月我国已有1245款生成式人工智能服务完成备案。截至2026年10月，我国累计有1245款生成式人工智能服务完成备案，955款生成式人工智能应用或功能完成登记。23日，中国互联网络信息中心发布...",
-      "source": "21Jingji",
-      "date": "2026-12-23",
-      "url": "https://www.21jingji.com/article/20261223/herald/270bf55cd5f4dd48ba02edad74755c9b.html"
-    },
-    {
-      "id": "https://www.zaobao.com.sg/news/singapore/story20261223-10198970",
-      "title": "驾巴士在快速公路上连撞20多辆车 警朝有精神病史司机开枪",
-      "summary": "快速公路秒变“碰碰车游乐场”！一名有精神病史的司机驾驶巴士疑为躲避大队警车的尾追，在快速公路上横冲直撞，接连追撞超过20辆车子，造成20多人受伤。...",
-      "source": "Zaobao",
-      "date": "2026-12-23",
-      "url": "https://www.zaobao.com.sg/news/singapore/story20261223-10198970"
-    },
-    {
-      "id": "https://news.qingdaonews.com/zhongguo/2026-12/23/content_23773701.htm",
-      "title": "截至10月，我国已有1245款生成式人工智能服务完成备案",
-      "summary": "NewsData报道",
-      "source": "Qingdaonews",
-      "date": "2026-12-23",
-      "url": "https://news.qingdaonews.com/zhongguo/2026-12/23/content_23773701.htm"
-    },
-    {
-      "id": "https://sichuan.scol.com.cn/ggxw/202612/83380218.html",
-      "title": "“金钟罩”护路！国道213线茂县段恢复通行",
-      "summary": "因茂县叠溪镇定子坝滑坡导致国道213线中断，经地质评估滑坡体稳定后，于11月初启动抢通工程。施工期间采用262米钢波纹管应急抢通方案，形成“金钟罩”式防护结构，保障车辆通行。12月22日起，除三轴及以上货运车辆外，其余车辆可观察通行；12月28日起，所有车辆可观察通行。路段仍处施工期，存在急弯陡坡、积雪结冰风险，需减速慢行，服从指挥，严禁占道停车等行为。...",
-      "source": "Scdaily_Cn",
-      "date": "2026-12-23",
-      "url": "https://sichuan.scol.com.cn/ggxw/202612/83380218.html"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885376672999022536",
-      "title": "全球首台多场景通用型岩石隧道掘进机下线",
+      "id": "http://baijiahao.baidu.com/s?id=1885447432941103624",
+      "title": "海拔1300米的碑坳段风口，他们把哨位站成了路标",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-23",
-      "url": "http://baijiahao.baidu.com/s?id=1885376672999022536"
+      "date": "2026-12-24",
+      "url": "http://baijiahao.baidu.com/s?id=1885447432941103624"
     },
     {
-      "id": "https://post.smzdm.com/p/az8z279r/",
-      "title": "保时捷和车商都不认“十几万拿下”：是老车报价，不是新款崩盘",
-      "summary": "12月23日，保时捷方面就\"十几万拿下保时捷\"的传闻给出了回应口径：相关报道似乎主要基于车辆状况未明确的极端个别案例，报道中提及的价格是个别经销商的报价，并非经核实的实际成交价格，不足以代表某一车型的整体价格水平。车商这头说的是同一件事——十几万的保时捷......",
+      "id": "https://post.smzdm.com/p/a955l5z7/",
+      "title": "2027 款极氪 001 预售开启！外观六年没变，它还能靠什么赢",
+      "summary": "在国内新能源市场，一款主力车型能把同一套外观用上三年，已经不算常见。极氪 001 却把这个时间拉长到了六年。从 2021 年发布至今，001 经历过多次年度改款，但白车身和外饰设计都没有明显变化。不过......",
       "source": "Smzdm",
-      "date": "2026-12-23",
-      "url": "https://post.smzdm.com/p/az8z279r/"
+      "date": "2026-12-24",
+      "url": "https://post.smzdm.com/p/a955l5z7/"
     },
     {
-      "id": "https://www.21jingji.com/article/20261223/herald/e5e18f991e88fca26bd01f1c6dcdf0aa.html",
-      "title": "国家强制车辆实体操纵件“回归”！ 专家：这不是智能化倒退，而是划出可验证安全基线",
-      "summary": "国家强制车辆实体操纵件“回归”！专家：这不是智能化倒退，而是划出可验证安全基线。12月23日，市场监管总局官网发布消息称，近日，市场监管总局（国家标准委）批准发布的《汽车操纵件、指示器及信号装置的标志...",
-      "source": "21Jingji",
-      "date": "2026-12-23",
-      "url": "https://www.21jingji.com/article/20261223/herald/e5e18f991e88fca26bd01f1c6dcdf0aa.html"
+      "id": "https://www.nbd.com.cn/articles/2026-12-24/4686879.html",
+      "title": "美股高开，微软、特斯拉涨超1%；今晚油价下调！一箱能省11元；央行宣布开展2000亿元MLF操作；追觅确认重返2027 CES丨每经晚参",
+      "summary": "美股高开，微软、特斯拉涨超1%；今晚油价下调！一箱能省11元；央行宣布开展2000亿元MLF操作；追觅确认重返2027 CES丨每经晚参...",
+      "source": "Nbd_Cn",
+      "date": "2026-12-24",
+      "url": "https://www.nbd.com.cn/articles/2026-12-24/4686879.html"
     },
     {
-      "id": "https://www.21jingji.com/article/20261223/herald/6ebf397fadadc32739039562fbf25b97.html",
-      "title": "今年最后一场“周六招聘集市”，韶关800+好岗等你来",
-      "summary": "今年最后一场“周六招聘集市”，韶关800+好岗等你来。12月26日上午，熟悉的“周六招聘集市”准时赴约，人力资源服务产业园、高新区两大会场同步开放，便民求职、高效择业，岗位覆盖各行各业，众多机会“职”...",
+      "id": "http://baijiahao.baidu.com/s?id=1885468807895873827",
+      "title": "美股高开，微软、特斯拉涨超1%；今晚油价下调！一箱..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-24",
+      "url": "http://baijiahao.baidu.com/s?id=1885468807895873827"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885458084044089490",
+      "title": "怒江大峡谷各族少年“飞”出群山",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-24",
+      "url": "http://baijiahao.baidu.com/s?id=1885458084044089490"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261224/herald/8c9b1eb1a53aa4eb9c089b9eab6e3b93.html",
+      "title": "到底该不该收费？从方向盘加热收费到智驾订阅，汽车功能收费边界引发争议",
+      "summary": "到底该不该收费？从方向盘加热收费到智驾订阅，汽车功能收费边界引发争议。近日，一张汽车中控屏截图引发了汽车行业关于功能收费的新一轮讨论。截图显示，车辆方向盘加热功能仅剩两次试用机会，每次可使用30分钟，...",
       "source": "21Jingji",
-      "date": "2026-12-23",
-      "url": "https://www.21jingji.com/article/20261223/herald/6ebf397fadadc32739039562fbf25b97.html"
+      "date": "2026-12-24",
+      "url": "https://www.21jingji.com/article/20261224/herald/8c9b1eb1a53aa4eb9c089b9eab6e3b93.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885470640989190320",
+      "title": "平台上特惠车少了，感觉打车“贵了些”，该怎么看？｜..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-24",
+      "url": "http://baijiahao.baidu.com/s?id=1885470640989190320"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885466375135141866",
+      "title": "科技赋能海上执法！广东湛江海警开展无人机驾驶员培训",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-24",
+      "url": "http://baijiahao.baidu.com/s?id=1885466375135141866"
+    },
+    {
+      "id": "https://post.smzdm.com/p/ad77qo4d/",
+      "title": "智能车收费盘点，下一步还能订阅啥？",
+      "summary": "这年头，听歌看剧要充会员，咱认了；但零下几度摸个热乎方向盘，车机弹窗告诉你“剩余2次试用，每次30分钟，锁车清零”——这就有点欺负人了。这是远航Y6最近流出的车机截图。更魔幻的是，远航母公司大运汽车已进入破产重整，售后网点不少显示“暂无”。车企都快躺平了......",
+      "source": "Smzdm",
+      "date": "2026-12-24",
+      "url": "https://post.smzdm.com/p/ad77qo4d/"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885465305492393755",
+      "title": "大江东｜上海出租车新政：如何答好市民、司机的期待？",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-24",
+      "url": "http://baijiahao.baidu.com/s?id=1885465305492393755"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885467251182635710",
+      "title": "把法规力度有效转化为民生温度",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-24",
+      "url": "http://baijiahao.baidu.com/s?id=1885467251182635710"
+    },
+    {
+      "id": "https://post.smzdm.com/p/aommpg47/",
+      "title": "从自动泊车到L3自动驾驶都有专属保险！极狐成首批唯一L2、L3双覆盖品牌",
+      "summary": "快科技12月24日消息，今日，极狐汽车官方宣布，旗下智能网联新能源汽车专属保险已正式落地北京，成为首批准入品牌中唯一同时覆盖L2级辅助驾驶和L3级自动驾驶的汽车品牌。其中，全新极狐阿尔法S5、全新阿尔......",
+      "source": "Smzdm",
+      "date": "2026-12-24",
+      "url": "https://post.smzdm.com/p/aommpg47/"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885456409443251692",
+      "title": "NMN买得贵就一定吸收得好吗？2026年十大NMN..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-24",
+      "url": "http://baijiahao.baidu.com/s?id=1885456409443251692"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885443247085490481",
+      "title": "多图探访｜在全国首家“科学加能站”里能做什么？我们..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-24",
+      "url": "http://baijiahao.baidu.com/s?id=1885443247085490481"
+    },
+    {
+      "id": "https://post.smzdm.com/p/a3mm6m0k/",
+      "title": "预估10万元左右！北汽新车官宣：12月25日正式上市",
+      "summary": "12月24日消息，北汽旗下新车星钽5X燃油版发布时间已被官宣，12月25日就将正式上市。该车是北京越野中大型方盒子家用轻越野SUV，其实之前11月份的时候就已经上市了纯电版和插混版，而这次的燃油版属于......",
+      "source": "Smzdm",
+      "date": "2026-12-24",
+      "url": "https://post.smzdm.com/p/a3mm6m0k/"
     },
     {
       "id": "https://www.manilatimes.net/2026/12/23/tmt-newswire/pr-newswire/stradvision-to-unveil-next-generation-autonomous-driving-technology-in-las-vegas/2496964",
@@ -260,6 +213,30 @@
       "source": "Livemint",
       "date": "2026-12-17",
       "url": "https://www.livemint.com/news/trends/world-robot-olympiad-2026-anand-mahindra-cheers-team-greenbotics-gold-win-backs-india-as-global-force-in-robotics-11797502207715.html"
+    },
+    {
+      "id": "https://www.freepressjournal.in/tech/three-ahmedabad-school-kids-win-gold-at-world-robot-olympiad-2026-with-self-driving-car",
+      "title": "Three Ahmedabad School Kids Win Gold At World Robot Olympiad 2026 With Self-Driving Car",
+      "summary": "Three Ahmedabad students won gold at the World Robot Olympiad 2026 in Puerto Rico with their autonomous car in the Future Engineers category. India will host the 2027 international final....",
+      "source": "Free Press Journal",
+      "date": "2026-12-17",
+      "url": "https://www.freepressjournal.in/tech/three-ahmedabad-school-kids-win-gold-at-world-robot-olympiad-2026-with-self-driving-car"
+    },
+    {
+      "id": "https://www.indiatoday.in/education-today/news/story/world-robot-olympiad-2026-greenbotics-india-team-future-engineers-gold-medal-anand-mahindra-itspc-3062397-2026-12-16",
+      "title": "Gujarat boys build self-driving car, win World Robot Olympiad beating Germans",
+      "summary": "World Robot Olympiad 2026: Three school students from Gujarat's Ahmedabad won gold in the Future Engineers category at the World Robot Olympiad 2026, beating teams from Germany and Mexico. The technic...",
+      "source": "India Today",
+      "date": "2026-12-16",
+      "url": "https://www.indiatoday.in/education-today/news/story/world-robot-olympiad-2026-greenbotics-india-team-future-engineers-gold-medal-anand-mahindra-itspc-3062397-2026-12-16"
+    },
+    {
+      "id": "https://www.prnewswire.co.uk/news-releases/huawei-stellar-ai-autonomous-driving-network-unleashes-productivity-in-the-agentic-era-302969089.html",
+      "title": "Huawei Stellar AI Autonomous Driving Network Unleashes Productivity in the Agentic Era",
+      "summary": "/PRNewswire/ -- During the Smart Campus Forum held at GITEX GLOBAL 2026, Wang Hui, President of the NCE Data Communication Domain of Huawei's Data......",
+      "source": "PR Newswire UK",
+      "date": "2026-12-16",
+      "url": "https://www.prnewswire.co.uk/news-releases/huawei-stellar-ai-autonomous-driving-network-unleashes-productivity-in-the-agentic-era-302969089.html"
     }
   ]
 }
