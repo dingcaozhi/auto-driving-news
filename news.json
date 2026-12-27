@@ -1,14 +1,14 @@
 {
-  "lastUpdated": "2026-12-26 05:30:20",
-  "totalCount": 25,
+  "lastUpdated": "2026-12-27 05:19:37",
+  "totalCount": 30,
   "sources": {
-    "21Jingji": 1,
-    "News_Baidu": 6,
-    "Smzdm": 2,
-    "Bjnews": 1,
-    "Chinanews": 2,
-    "Nbd_Cn": 2,
-    "Pcauto_Cn": 1,
+    "Bilibili": 5,
+    "Smzdm": 7,
+    "Rednet_Cn": 1,
+    "News_Baidu": 3,
+    "Southcn": 1,
+    "Cnblogs": 1,
+    "Bjnews": 2,
     "The Manila Times": 5,
     "TechCrunch": 1,
     "Livemint": 1,
@@ -18,124 +18,164 @@
   },
   "news": [
     {
-      "id": "https://www.21jingji.com/article/20261226/7c196b3068edd32a060200e9ba172dbe.html",
-      "title": "冲刺量产，小鹏机器人人才集结，明年研发团队破千人",
-      "summary": "冲刺量产，小鹏机器人人才集结，明年研发团队破千人。距离小鹏机器人IRON硬件量产仅剩一个多月，小鹏机器人进入人才集结期。21世纪经济报道记者从多方独立信源处获悉，小鹏副总裁顾捷不再担任动力总成中心负责...",
-      "source": "21Jingji",
-      "date": "2026-12-25",
-      "url": "https://www.21jingji.com/article/20261226/7c196b3068edd32a060200e9ba172dbe.html"
+      "id": "https://www.bilibili.com/video/BV1keCRzSEcG",
+      "title": "【B站】自动驾驶的开启方法",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1keCRzSEcG"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1885546036634770464",
-      "title": "从“被动约束”到“主动赋能”，齐鲁股交以有效合规护..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-25",
-      "url": "http://baijiahao.baidu.com/s?id=1885546036634770464"
+      "id": "https://www.bilibili.com/video/BV1Q2hw6qEPy",
+      "title": "【B站】用特斯拉满血FSD连续自动驾驶24小时会发生什么？",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1Q2hw6qEPy"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1885559826878737577",
-      "title": "经济半小时丨苏州累计进出口超4万亿元，AI成核心拉..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-25",
-      "url": "http://baijiahao.baidu.com/s?id=1885559826878737577"
+      "id": "https://www.bilibili.com/video/BV1YwSgzxEXd",
+      "title": "【B站】为了实现L3自动驾驶，车企到底做了哪些尝试：国内篇",
+      "summary": "B站视频",
+      "source": "Bilibili",
+      "date": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1YwSgzxEXd"
     },
     {
-      "id": "https://post.smzdm.com/p/al33vrn0/",
-      "title": "蝙蝠战车真量产了！极氪001新款1月8日上市，激光雷达全系标配",
-      "summary": "2027年12月24日，极氪001正式开启预售，并于同年一月八号正式上市并且立即开始交付，预付定金为2000元可抵扣7000元购车尾款。新车最大的三个改变分别是：全系采用900V高压架构，并且配备95......",
+      "id": "https://www.bilibili.com/video/BV1ockxzdEeJ",
+      "title": "【B站】“智动驾驶”，不是自动驾驶！",
+      "summary": "-...",
+      "source": "Bilibili",
+      "date": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1ockxzdEeJ"
+    },
+    {
+      "id": "https://www.bilibili.com/video/BV1AAtr68Eq2",
+      "title": "【B站】懒人福音：自动驾驶模组！",
+      "summary": "游戏：僵尸毁灭工程、projectzomboid\n模组：DerpyAutodrive\nID：3775160975\nBGM：雨后和猫，作者Idbony...",
+      "source": "Bilibili",
+      "date": "2026-12-27",
+      "url": "https://www.bilibili.com/video/BV1AAtr68Eq2"
+    },
+    {
+      "id": "https://post.smzdm.com/p/anvvexv2/",
+      "title": "日本新规免装方向盘踏板：Cybercab进日本仍差运营许可",
+      "summary": "日本修订后的《道路运送车辆安全标准》12月27日起生效：不设驾驶席、手动驾驶速度不高于6km/h的自动驾驶车辆，不再被强制要求配备方向盘、油门/刹车踏板、后视镜以及车道偏离警告等驾驶员提示装置。但新规只解决了“车没有方向盘能不能认证”的问题——特斯拉Cy......",
       "source": "Smzdm",
-      "date": "2026-12-25",
-      "url": "https://post.smzdm.com/p/al33vrn0/"
+      "date": "2026-12-26",
+      "url": "https://post.smzdm.com/p/anvvexv2/"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1885545931263919338",
-      "title": "《2026车路云一体化暨自动驾驶创新发展指数报告》..",
+      "id": "https://yz.rednet.cn/content/646056/60/16611053.html",
+      "title": "湘行安澜丨 从今冬首轮低温雨雪冰冻天气看永州高速“湘行安澜”抗冰保畅启示_社会_永州站",
+      "summary": "NewsData报道",
+      "source": "Rednet_Cn",
+      "date": "2026-12-26",
+      "url": "https://yz.rednet.cn/content/646056/60/16611053.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885446894965489002",
+      "title": "当AI接手基础工作 年轻人如何成长？",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-25",
-      "url": "http://baijiahao.baidu.com/s?id=1885545931263919338"
+      "date": "2026-12-26",
+      "url": "http://baijiahao.baidu.com/s?id=1885446894965489002"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1885549615685147543",
-      "title": "茸浦大桥今日通车，过江可省半小时",
-      "summary": "今天（12月25日），嘉松公路越江新建工程建成通车，桥梁命名为茸浦大桥。即日起，两岸居民过江不必再绕行松浦三桥或辰塔路，车程可缩短近半小时。上午10时，茸浦大桥开放通行。桥面标线清晰，双向车道依次开放，私家车在工作人员引...",
+      "id": "https://post.smzdm.com/p/awwwgkop/",
+      "title": "76度电池！比亚迪官宣：12月26日新车到店",
+      "summary": "12月26日消息，比亚迪腾势官宣新车到店，腾势Z首批展车已经抵达全国36家门店。该车是比亚迪腾势首款纯电高性能智能超跑，不过它并不是纯粹的赛道性能车，部分版本日常实用性也还可以，车内主要采用的是双门2......",
+      "source": "Smzdm",
+      "date": "2026-12-26",
+      "url": "https://post.smzdm.com/p/awwwgkop/"
+    },
+    {
+      "id": "https://post.smzdm.com/p/anvvex3v/",
+      "title": "预售8.39万元起！奇瑞新车官宣：12月28日正式上市",
+      "summary": "12月26日消息，奇瑞汽车官宣全新艾瑞泽7上市倒计时，12月28日新车就将正式上市。该车属于时隔8年回归的经典车系，定位A+级全球品质家轿，档次在艾瑞泽5与艾瑞泽8之间，8月份成都车展的时候就已经亮过......",
+      "source": "Smzdm",
+      "date": "2026-12-26",
+      "url": "https://post.smzdm.com/p/anvvex3v/"
+    },
+    {
+      "id": "https://post.smzdm.com/p/avgg5wq4/",
+      "title": "10.69万就给2.0T+8AT，合资燃油车还怎么玩？",
+      "summary": "昨天，北京越野星钽5X燃油版正式上市，标准版指导价10.99万元，四驱版12.49万元。同样算上3000元置换补贴，限时焕新价分别是10.69万和12.19万元。一辆车长5米、车宽2米，搭载2.0T发......",
+      "source": "Smzdm",
+      "date": "2026-12-26",
+      "url": "https://post.smzdm.com/p/avgg5wq4/"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885649414391481164",
+      "title": "一颗芯片，链接校企！",
+      "summary": "“汽车是怎么自己找到停车位的？”“一颗芯片究竟是怎样造出来的？”这是近日举行的“AI芯智力”无人车科创体验营现场，一群孩子围着光刻机模型问个不停、热烈互动的一幕。这场活动由华东师范大学集成电路产业学院主办、暨南大学暨芯集...",
       "source": "News_Baidu",
-      "date": "2026-12-25",
-      "url": "http://baijiahao.baidu.com/s?id=1885549615685147543"
+      "date": "2026-12-26",
+      "url": "http://baijiahao.baidu.com/s?id=1885649414391481164"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1885549697765443944",
-      "title": "一车双价 可按网约车计费 上海“的哥”的选择多了",
+      "id": "https://post.smzdm.com/p/a822klwl/",
+      "title": "适合全家出行的家用纯电MPV：理想MEGA值得看吗",
+      "summary": "家用纯电MPV该怎么选，我会先把问题缩到三个：七个人是不是常态、家里能不能装充电桩、固定车位能不能容下五米三。都成立，50.98 万元（509,800 元）的理想MEGA Home 可以进推荐清单；只有三四个人日常出门，它的大和七座就变成了负担。先定需求......",
+      "source": "Smzdm",
+      "date": "2026-12-26",
+      "url": "https://post.smzdm.com/p/a822klwl/"
+    },
+    {
+      "id": "https://post.smzdm.com/p/a4qq255k/",
+      "title": "理想MEGA能做商务接待吗：舒适配置与适用场景",
+      "summary": "我的判断是：理想MEGA 可以用于商务接待，但它的底色仍是家用七座纯电 MPV。接客户、送合作伙伴、从机场回公司，这些场景做得到；如果要安排很正式的行政接待、强调独立隔断和隐私，它就有自己的边界。把用途说清楚，比笼统说“能不能接待”有用。先把商务接待的范......",
+      "source": "Smzdm",
+      "date": "2026-12-26",
+      "url": "https://post.smzdm.com/p/a4qq255k/"
+    },
+    {
+      "id": "https://post.smzdm.com/p/a95k4en5/",
+      "title": "本周AI项目推荐：灵创万象、MirroS、超衍智能...RSI公司们都在干什么",
+      "summary": "作者｜Yoky过去几个月，RSI（递归自我改进）成了大模型创业最热的方向，短时间内跑出一批融资过亿的新公司。剥掉概念外壳，一线团队正在走两条不同的路：一条改框架（Harness），不动模型参数，通过不......",
+      "source": "Smzdm",
+      "date": "2026-12-26",
+      "url": "https://post.smzdm.com/p/a95k4en5/"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885648473837225268",
+      "title": "日本北海道等地或将遭遇十年一遇警报级强降雪",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-25",
-      "url": "http://baijiahao.baidu.com/s?id=1885549697765443944"
+      "date": "2026-12-26",
+      "url": "http://baijiahao.baidu.com/s?id=1885648473837225268"
     },
     {
-      "id": "https://www.bjnews.com.cn/detail/1798185594129581.html",
-      "title": "智邦国际发布《一体化ERP赋能制造业数字化管理白皮书（2026）》",
+      "id": "https://news.southcn.com/node_08203b6b14/fcb03cfe4a.shtml",
+      "title": "行车安全不容忽视，哪些汽车新规即将落地？",
+      "summary": "NewsData报道",
+      "source": "Southcn",
+      "date": "2026-12-26",
+      "url": "https://news.southcn.com/node_08203b6b14/fcb03cfe4a.shtml"
+    },
+    {
+      "id": "https://www.cnblogs.com/jiangds/p/24086930",
+      "title": "开源-Ziran-知冉云 · 家校协同综合服务管理平台 - 春风十里的情",
+      "summary": "让家校协同，从此一张网 以「1+4+4+N」产品架构，重新定义中小学平台服务数字化。 一个平台贯通家校 · 四类角色同频协同 四大场景深度覆盖 · N 个功能按需生长...",
+      "source": "Cnblogs",
+      "date": "2026-12-26",
+      "url": "https://www.cnblogs.com/jiangds/p/24086930"
+    },
+    {
+      "id": "https://www.bjnews.com.cn/detail/1798276085129141.html",
+      "title": "新京报社社长毛晓刚：让中国品牌被看见，更让中国品牌被尊敬",
       "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
       "source": "Bjnews",
-      "date": "2026-12-25",
-      "url": "https://www.bjnews.com.cn/detail/1798185594129581.html"
+      "date": "2026-12-26",
+      "url": "https://www.bjnews.com.cn/detail/1798276085129141.html"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1885547203544047586",
-      "title": "济滨展新卷｜跨黄河之洲，抵渤海之滨，老北镇迎来家门..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-25",
-      "url": "http://baijiahao.baidu.com/s?id=1885547203544047586"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/sh/2026/12-25/10755101.shtml",
-      "title": "灯会将启、鲜花上市、牡蛎采收 元旦消费市场暖意浓",
-      "summary": "NewsData报道",
-      "source": "Chinanews",
-      "date": "2026-12-25",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755101.shtml"
-    },
-    {
-      "id": "https://www.nbd.com.cn/articles/2026-12-25/4687932.html",
-      "title": "杀回十强，造车大省的新对手是谁？",
-      "summary": "题图来源：摄图网_600929380 年末将至，又到了全年经济盘点窗口期。国家统计局数据显示，前11个月，全国汽车累计产量2948.4万辆，同比下降6.0%。大盘收缩之下，省份之间的位次起伏被进一步放...",
-      "source": "Nbd_Cn",
-      "date": "2026-12-25",
-      "url": "https://www.nbd.com.cn/articles/2026-12-25/4687932.html"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/sh/2026/12-25/10755100.shtml",
-      "title": "“此行让我看到了一座伟大城市独特的一面！” 北京凭什么吸引着世界各地的年轻人",
-      "summary": "“原来北京不只有故宫和长城，还有如此强烈的未来感。此行让我看到了一座伟大城市独特的一面！”结束北京之行后，英国网红博主迈克尔#12539;霍拉斯克发出了这样的感慨。...",
-      "source": "Chinanews",
-      "date": "2026-12-25",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10755100.shtml"
-    },
-    {
-      "id": "https://www.nbd.com.cn/articles/2026-12-25/4687880.html",
-      "title": "雷军：目前没有造火箭的计划！他发文回顾2026年：小米有3款车拿下“销量第一”，这一年很忙，但充实且有意义，祝大家新年快乐",
-      "summary": "雷军：目前没有造火箭的计划！他发文回顾2026年：小米有3款车拿下“销量第一”，这一年很忙，但充实且有意义，祝大家新年快乐...",
-      "source": "Nbd_Cn",
-      "date": "2026-12-25",
-      "url": "https://www.nbd.com.cn/articles/2026-12-25/4687880.html"
-    },
-    {
-      "id": "https://post.smzdm.com/p/apqq8q37/",
-      "title": "智驾小蓝灯要禁了：后车想要的是提醒，不是让你装自动驾驶？",
-      "summary": "开了两年的智驾小蓝灯，规矩终于追上来了。今年7月底有媒体曝出，从7月27日起新认证的乘用车，外部不让再装辅助驾驶小蓝灯；到10月，进一步有消息说，这盏灯并没有被\"判死刑\"，而是准备给L3级别的自动驾驶......",
-      "source": "Smzdm",
-      "date": "2026-12-25",
-      "url": "https://post.smzdm.com/p/apqq8q37/"
-    },
-    {
-      "id": "http://www.pcauto.com.cn/news/5198/51987854.html",
-      "title": "极狐获全国首款智能网联新能源汽车专属车险准入",
-      "summary": "NewsData报道",
-      "source": "Pcauto_Cn",
-      "date": "2026-12-25",
-      "url": "http://www.pcauto.com.cn/news/5198/51987854.html"
+      "id": "https://www.bjnews.com.cn/detail/1798263691129066.html",
+      "title": "体验22号线：7点半去平谷几乎满座，8点20平谷站人气拉满",
+      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
+      "source": "Bjnews",
+      "date": "2026-12-26",
+      "url": "https://www.bjnews.com.cn/detail/1798263691129066.html"
     },
     {
       "id": "https://www.manilatimes.net/2026/12/23/tmt-newswire/pr-newswire/stradvision-to-unveil-next-generation-autonomous-driving-technology-in-las-vegas/2496964",
