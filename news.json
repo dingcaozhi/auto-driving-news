@@ -1,181 +1,163 @@
 {
-  "lastUpdated": "2026-12-27 05:19:37",
-  "totalCount": 30,
+  "lastUpdated": "2026-12-28 05:50:33",
+  "totalCount": 27,
   "sources": {
-    "Bilibili": 5,
-    "Smzdm": 7,
-    "Rednet_Cn": 1,
-    "News_Baidu": 3,
-    "Southcn": 1,
-    "Cnblogs": 1,
-    "Bjnews": 2,
+    "News_Baidu": 7,
+    "Smzdm": 5,
+    "Nbd_Cn": 1,
+    "21Jingji": 3,
+    "Pcauto_Cn": 1,
+    "The Verge": 1,
     "The Manila Times": 5,
     "TechCrunch": 1,
     "Livemint": 1,
     "Free Press Journal": 1,
-    "India Today": 1,
-    "PR Newswire UK": 1
+    "India Today": 1
   },
   "news": [
     {
-      "id": "https://www.bilibili.com/video/BV1keCRzSEcG",
-      "title": "【B站】自动驾驶的开启方法",
-      "summary": "B站视频",
-      "source": "Bilibili",
-      "date": "2026-12-27",
-      "url": "https://www.bilibili.com/video/BV1keCRzSEcG"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV1Q2hw6qEPy",
-      "title": "【B站】用特斯拉满血FSD连续自动驾驶24小时会发生什么？",
-      "summary": "B站视频",
-      "source": "Bilibili",
-      "date": "2026-12-27",
-      "url": "https://www.bilibili.com/video/BV1Q2hw6qEPy"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV1YwSgzxEXd",
-      "title": "【B站】为了实现L3自动驾驶，车企到底做了哪些尝试：国内篇",
-      "summary": "B站视频",
-      "source": "Bilibili",
-      "date": "2026-12-27",
-      "url": "https://www.bilibili.com/video/BV1YwSgzxEXd"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV1ockxzdEeJ",
-      "title": "【B站】“智动驾驶”，不是自动驾驶！",
-      "summary": "-...",
-      "source": "Bilibili",
-      "date": "2026-12-27",
-      "url": "https://www.bilibili.com/video/BV1ockxzdEeJ"
-    },
-    {
-      "id": "https://www.bilibili.com/video/BV1AAtr68Eq2",
-      "title": "【B站】懒人福音：自动驾驶模组！",
-      "summary": "游戏：僵尸毁灭工程、projectzomboid\n模组：DerpyAutodrive\nID：3775160975\nBGM：雨后和猫，作者Idbony...",
-      "source": "Bilibili",
-      "date": "2026-12-27",
-      "url": "https://www.bilibili.com/video/BV1AAtr68Eq2"
-    },
-    {
-      "id": "https://post.smzdm.com/p/anvvexv2/",
-      "title": "日本新规免装方向盘踏板：Cybercab进日本仍差运营许可",
-      "summary": "日本修订后的《道路运送车辆安全标准》12月27日起生效：不设驾驶席、手动驾驶速度不高于6km/h的自动驾驶车辆，不再被强制要求配备方向盘、油门/刹车踏板、后视镜以及车道偏离警告等驾驶员提示装置。但新规只解决了“车没有方向盘能不能认证”的问题——特斯拉Cy......",
-      "source": "Smzdm",
-      "date": "2026-12-26",
-      "url": "https://post.smzdm.com/p/anvvexv2/"
-    },
-    {
-      "id": "https://yz.rednet.cn/content/646056/60/16611053.html",
-      "title": "湘行安澜丨 从今冬首轮低温雨雪冰冻天气看永州高速“湘行安澜”抗冰保畅启示_社会_永州站",
-      "summary": "NewsData报道",
-      "source": "Rednet_Cn",
-      "date": "2026-12-26",
-      "url": "https://yz.rednet.cn/content/646056/60/16611053.html"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885446894965489002",
-      "title": "当AI接手基础工作 年轻人如何成长？",
+      "id": "http://baijiahao.baidu.com/s?id=1885593116114356613",
+      "title": "苏州累计进出口超4万亿元 AI成核心拉动力",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-26",
-      "url": "http://baijiahao.baidu.com/s?id=1885446894965489002"
+      "date": "2026-12-27",
+      "url": "http://baijiahao.baidu.com/s?id=1885593116114356613"
     },
     {
-      "id": "https://post.smzdm.com/p/awwwgkop/",
-      "title": "76度电池！比亚迪官宣：12月26日新车到店",
-      "summary": "12月26日消息，比亚迪腾势官宣新车到店，腾势Z首批展车已经抵达全国36家门店。该车是比亚迪腾势首款纯电高性能智能超跑，不过它并不是纯粹的赛道性能车，部分版本日常实用性也还可以，车内主要采用的是双门2......",
+      "id": "https://post.smzdm.com/p/a955oxme/",
+      "title": "雷诺无法排除起火风险，1152辆Alpine A390被要求停驶",
+      "summary": "Alpine A390被要求别上路，是因为后部驱动电机的逆变器有缺陷：可能过热、烧坏周边零部件，而雷诺无法排除起火风险。据法国商业调频电视台（BFM）12月26日报道，雷诺要求法国境内1152辆2026款纯电四驱A390的车主立即停驶，涉事车主在24日、......",
       "source": "Smzdm",
-      "date": "2026-12-26",
-      "url": "https://post.smzdm.com/p/awwwgkop/"
+      "date": "2026-12-27",
+      "url": "https://post.smzdm.com/p/a955oxme/"
     },
     {
-      "id": "https://post.smzdm.com/p/anvvex3v/",
-      "title": "预售8.39万元起！奇瑞新车官宣：12月28日正式上市",
-      "summary": "12月26日消息，奇瑞汽车官宣全新艾瑞泽7上市倒计时，12月28日新车就将正式上市。该车属于时隔8年回归的经典车系，定位A+级全球品质家轿，档次在艾瑞泽5与艾瑞泽8之间，8月份成都车展的时候就已经亮过......",
+      "id": "https://post.smzdm.com/p/a0334eo9/",
+      "title": "星钽5X燃油版对比捷途旅行者和猛龙：10万级怎么选",
+      "summary": "12月25日，北京越野旗下的星钽5X燃油版正式上市，两款车型指导价10.99万元和12.49万元，叠加3000元不限品牌置换补贴后，限时焕新价10.69万元和12.19万元。这个价格，正面对上了10万级燃油方盒子里的两位老面孔——长城猛龙和捷途旅行者7。......",
       "source": "Smzdm",
-      "date": "2026-12-26",
-      "url": "https://post.smzdm.com/p/anvvex3v/"
+      "date": "2026-12-27",
+      "url": "https://post.smzdm.com/p/a0334eo9/"
     },
     {
-      "id": "https://post.smzdm.com/p/avgg5wq4/",
-      "title": "10.69万就给2.0T+8AT，合资燃油车还怎么玩？",
-      "summary": "昨天，北京越野星钽5X燃油版正式上市，标准版指导价10.99万元，四驱版12.49万元。同样算上3000元置换补贴，限时焕新价分别是10.69万和12.19万元。一辆车长5米、车宽2米，搭载2.0T发......",
+      "id": "https://post.smzdm.com/p/awww79gg/",
+      "title": "比亚迪亲口说的\"现售L3架构车OTA不上L3\"，是认真的",
+      "summary": "这话是认真的，比亚迪高管当着发布会全场明说：杨冬生，比亚迪集团高级副总裁、汽车新技术研究院院长，12月27日在智能化发布会上表示，目前在售的L3架构车型尚未获得相关公告准入，以后也不能通过OTA升级到L3功能，L3、L4预计要到2028年才具备公告准入条......",
       "source": "Smzdm",
-      "date": "2026-12-26",
-      "url": "https://post.smzdm.com/p/avgg5wq4/"
+      "date": "2026-12-27",
+      "url": "https://post.smzdm.com/p/awww79gg/"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1885649414391481164",
-      "title": "一颗芯片，链接校企！",
-      "summary": "“汽车是怎么自己找到停车位的？”“一颗芯片究竟是怎样造出来的？”这是近日举行的“AI芯智力”无人车科创体验营现场，一群孩子围着光刻机模型问个不停、热烈互动的一幕。这场活动由华东师范大学集成电路产业学院主办、暨南大学暨芯集...",
-      "source": "News_Baidu",
-      "date": "2026-12-26",
-      "url": "http://baijiahao.baidu.com/s?id=1885649414391481164"
-    },
-    {
-      "id": "https://post.smzdm.com/p/a822klwl/",
-      "title": "适合全家出行的家用纯电MPV：理想MEGA值得看吗",
-      "summary": "家用纯电MPV该怎么选，我会先把问题缩到三个：七个人是不是常态、家里能不能装充电桩、固定车位能不能容下五米三。都成立，50.98 万元（509,800 元）的理想MEGA Home 可以进推荐清单；只有三四个人日常出门，它的大和七座就变成了负担。先定需求......",
-      "source": "Smzdm",
-      "date": "2026-12-26",
-      "url": "https://post.smzdm.com/p/a822klwl/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/a4qq255k/",
-      "title": "理想MEGA能做商务接待吗：舒适配置与适用场景",
-      "summary": "我的判断是：理想MEGA 可以用于商务接待，但它的底色仍是家用七座纯电 MPV。接客户、送合作伙伴、从机场回公司，这些场景做得到；如果要安排很正式的行政接待、强调独立隔断和隐私，它就有自己的边界。把用途说清楚，比笼统说“能不能接待”有用。先把商务接待的范......",
-      "source": "Smzdm",
-      "date": "2026-12-26",
-      "url": "https://post.smzdm.com/p/a4qq255k/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/a95k4en5/",
-      "title": "本周AI项目推荐：灵创万象、MirroS、超衍智能...RSI公司们都在干什么",
-      "summary": "作者｜Yoky过去几个月，RSI（递归自我改进）成了大模型创业最热的方向，短时间内跑出一批融资过亿的新公司。剥掉概念外壳，一线团队正在走两条不同的路：一条改框架（Harness），不动模型参数，通过不......",
-      "source": "Smzdm",
-      "date": "2026-12-26",
-      "url": "https://post.smzdm.com/p/a95k4en5/"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885648473837225268",
-      "title": "日本北海道等地或将遭遇十年一遇警报级强降雪",
+      "id": "http://baijiahao.baidu.com/s?id=1885600584230289448",
+      "title": "深读丨天山胜利隧道的时代答卷——写在乌尉高速公路全..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-26",
-      "url": "http://baijiahao.baidu.com/s?id=1885648473837225268"
+      "date": "2026-12-27",
+      "url": "http://baijiahao.baidu.com/s?id=1885600584230289448"
     },
     {
-      "id": "https://news.southcn.com/node_08203b6b14/fcb03cfe4a.shtml",
-      "title": "行车安全不容忽视，哪些汽车新规即将落地？",
+      "id": "http://baijiahao.baidu.com/s?id=1885740347759441142",
+      "title": "人气爆棚年味拉满，“乐游上海·沪动新春”系列活动热..",
       "summary": "NewsData报道",
-      "source": "Southcn",
-      "date": "2026-12-26",
-      "url": "https://news.southcn.com/node_08203b6b14/fcb03cfe4a.shtml"
+      "source": "News_Baidu",
+      "date": "2026-12-27",
+      "url": "http://baijiahao.baidu.com/s?id=1885740347759441142"
     },
     {
-      "id": "https://www.cnblogs.com/jiangds/p/24086930",
-      "title": "开源-Ziran-知冉云 · 家校协同综合服务管理平台 - 春风十里的情",
-      "summary": "让家校协同，从此一张网 以「1+4+4+N」产品架构，重新定义中小学平台服务数字化。 一个平台贯通家校 · 四类角色同频协同 四大场景深度覆盖 · N 个功能按需生长...",
-      "source": "Cnblogs",
-      "date": "2026-12-26",
-      "url": "https://www.cnblogs.com/jiangds/p/24086930"
+      "id": "https://www.nbd.com.cn/articles/2026-12-27/4688549.html",
+      "title": "终身免费！比亚迪天神之眼C城市领航发布，即日起分三批OTA推送",
+      "summary": "12月27日晚间，比亚迪天神之眼C城市领航（视觉版）正式发布，可实现“前车变道，及时绕行临停车”“对向车辆意图左转，自车让行”“窄路会车博弈，高效通行”等功能。“这条路走得很艰辛，远超我们的想象。但我...",
+      "source": "Nbd_Cn",
+      "date": "2026-12-27",
+      "url": "https://www.nbd.com.cn/articles/2026-12-27/4688549.html"
     },
     {
-      "id": "https://www.bjnews.com.cn/detail/1798276085129141.html",
-      "title": "新京报社社长毛晓刚：让中国品牌被看见，更让中国品牌被尊敬",
-      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
-      "source": "Bjnews",
-      "date": "2026-12-26",
-      "url": "https://www.bjnews.com.cn/detail/1798276085129141.html"
+      "id": "http://baijiahao.baidu.com/s?id=1885740914083064995",
+      "title": "「“河长”十年江河行」春山春水绿春江——贵州筑牢长..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-27",
+      "url": "http://baijiahao.baidu.com/s?id=1885740914083064995"
     },
     {
-      "id": "https://www.bjnews.com.cn/detail/1798263691129066.html",
-      "title": "体验22号线：7点半去平谷几乎满座，8点20平谷站人气拉满",
-      "summary": "新京报以文字、图片、视频等全媒体形式，为用户提供全天候热点新闻，涵盖突发新闻、时事、财经、娱乐、体育，以及评论、杂志和博客等，新京报网本着品质源于责任的的信念,致力于成为用户喜爱的精品新闻网站。...",
-      "source": "Bjnews",
-      "date": "2026-12-26",
-      "url": "https://www.bjnews.com.cn/detail/1798263691129066.html"
+      "id": "http://baijiahao.baidu.com/s?id=1885728330855842267",
+      "title": "“通学专线”破解学生接送难题 实实在在用心守护学生..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-27",
+      "url": "http://baijiahao.baidu.com/s?id=1885728330855842267"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261227/herald/2818029c4865543636aa7132f4ca94d3.html",
+      "title": "多只基金年末待发！公募跨年布局瞄准两大方向",
+      "summary": "多只基金年末待发！公募跨年布局瞄准两大方向。临近2026年收官，公募基金的产品布局并未停歇，新一轮基金发行即将拉开帷幕。Wind数据显示，今年最后一个交易周，全市场已有二十余只基金敲定发行计划，其中十...",
+      "source": "21Jingji",
+      "date": "2026-12-27",
+      "url": "https://www.21jingji.com/article/20261227/herald/2818029c4865543636aa7132f4ca94d3.html"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261227/herald/8f6bff20161072513e76f84ca6f61177.html",
+      "title": "科创板IPO周报|9家企业现新进展：中星微、锐鹰传感获受理 迈科康审核终止",
+      "summary": "科创板IPO周报|9家企业现新进展：中星微、锐鹰传感获受理迈科康审核终止。《科创板日报》12月27日讯（记者黄修眉）本周（12月21日至27日），共有9家企业更新科创板IPO审核进展。其中，中星微、锐...",
+      "source": "21Jingji",
+      "date": "2026-12-27",
+      "url": "https://www.21jingji.com/article/20261227/herald/8f6bff20161072513e76f84ca6f61177.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885716471023565336",
+      "title": "山东出台低空飞行服务管理办法",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-27",
+      "url": "http://baijiahao.baidu.com/s?id=1885716471023565336"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885648020088096866",
+      "title": "济滨高铁开通运营，滨州小伙值乘高铁首发车，市民千余..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-27",
+      "url": "http://baijiahao.baidu.com/s?id=1885648020088096866"
+    },
+    {
+      "id": "https://post.smzdm.com/p/apqqp4z7/",
+      "title": "比亚迪把城市领航做成白送，友商的智驾选装包还怎么卖",
+      "summary": "12月27日晚上，比亚迪在合肥办了一场智能化发布会，整场没讲新车，核心信息就一条：天神之眼C的城市领航（视觉版）全系开放推送，软件和功能终身免费，超过300万台老车从当晚开始分批推送。比亚迪自己给这件事的定位是\"史上最大规模的辅助驾驶OTA\"。推送节奏列......",
+      "source": "Smzdm",
+      "date": "2026-12-27",
+      "url": "https://post.smzdm.com/p/apqqp4z7/"
+    },
+    {
+      "id": "http://www.pcauto.com.cn/news/5199/51990023.html",
+      "title": "比亚迪为300万用户免费城市领航",
+      "summary": "天神之眼 C 的城市领航视觉版正式开始分批 OTA，覆盖超过 300 万天神之眼 C 用户，而且终身免费...",
+      "source": "Pcauto_Cn",
+      "date": "2026-12-27",
+      "url": "http://www.pcauto.com.cn/news/5199/51990023.html"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261227/herald/62d705c6a6c4e5586bdbed0b732facc9.html",
+      "title": "比亚迪7.8亿港元追投地平线！承诺交易后一年内不出售认购股份",
+      "summary": "比亚迪7.8亿港元追投地平线！承诺交易后一年内不出售认购股份。21世纪经济报道记者何煦阳焦文娟12月27日，地平线公告称，地平线与比亚迪签署全方位战略合作协议。同时，比亚迪将进一步增持地平线股份。双方...",
+      "source": "21Jingji",
+      "date": "2026-12-27",
+      "url": "https://www.21jingji.com/article/20261227/herald/62d705c6a6c4e5586bdbed0b732facc9.html"
+    },
+    {
+      "id": "https://post.smzdm.com/p/ak88e544/",
+      "title": "比亚迪杨冬生：L3预计2028年才具备公告准入条件",
+      "summary": "12月27日晚的比亚迪智能化发布会上，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生回应L3、L4级智能驾驶落地时间：预计2028年才具备公告准入条件，此后新申报的车型才有望公告上牌上路。这条表态由......",
+      "source": "Smzdm",
+      "date": "2026-12-27",
+      "url": "https://post.smzdm.com/p/ak88e544/"
+    },
+    {
+      "id": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "title": "How China’s EVs became an existential threat to the US",
+      "summary": "Auto analyst Michael Dunne discusses his new book, Car Wars, breaking down China’s EV dominance, Tesla’s Shanghai Gigafactory effect, autonomous driving, and the future of Detroit....",
+      "source": "The Verge",
+      "date": "2026-12-27",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit"
     },
     {
       "id": "https://www.manilatimes.net/2026/12/23/tmt-newswire/pr-newswire/stradvision-to-unveil-next-generation-autonomous-driving-technology-in-las-vegas/2496964",
@@ -248,14 +230,6 @@
       "source": "India Today",
       "date": "2026-12-16",
       "url": "https://www.indiatoday.in/education-today/news/story/world-robot-olympiad-2026-greenbotics-india-team-future-engineers-gold-medal-anand-mahindra-itspc-3062397-2026-12-16"
-    },
-    {
-      "id": "https://www.prnewswire.co.uk/news-releases/huawei-stellar-ai-autonomous-driving-network-unleashes-productivity-in-the-agentic-era-302969089.html",
-      "title": "Huawei Stellar AI Autonomous Driving Network Unleashes Productivity in the Agentic Era",
-      "summary": "/PRNewswire/ -- During the Smart Campus Forum held at GITEX GLOBAL 2026, Wang Hui, President of the NCE Data Communication Domain of Huawei's Data......",
-      "source": "PR Newswire UK",
-      "date": "2026-12-16",
-      "url": "https://www.prnewswire.co.uk/news-releases/huawei-stellar-ai-autonomous-driving-network-unleashes-productivity-in-the-agentic-era-302969089.html"
     }
   ]
 }
