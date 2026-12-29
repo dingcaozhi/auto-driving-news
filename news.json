@@ -1,12 +1,17 @@
 {
-  "lastUpdated": "2026-12-28 05:50:33",
-  "totalCount": 27,
+  "lastUpdated": "2026-12-29 06:49:21",
+  "totalCount": 26,
   "sources": {
-    "News_Baidu": 7,
-    "Smzdm": 5,
+    "Sina_Cn": 1,
+    "Pcauto_Cn": 2,
+    "Smzdm": 4,
+    "News_Baidu": 2,
+    "21Jingji": 2,
+    "People_Cn": 1,
+    "Intimes": 1,
+    "Rednet_Cn": 1,
     "Nbd_Cn": 1,
-    "21Jingji": 3,
-    "Pcauto_Cn": 1,
+    "Chinanews": 1,
     "The Verge": 1,
     "The Manila Times": 5,
     "TechCrunch": 1,
@@ -16,140 +21,132 @@
   },
   "news": [
     {
-      "id": "http://baijiahao.baidu.com/s?id=1885593116114356613",
-      "title": "苏州累计进出口超4万亿元 AI成核心拉动力",
+      "id": "https://news.sina.cn/2026-12-29/detail-inkftpzw5844899.d.html?vt=4",
+      "title": "杀回十强，造车大省的新对手是谁？",
+      "summary": "每经记者 刘旭强 每经编辑 杨 欢 年末将至，又到了全年经济盘点窗口期。 国家统计局数据显示，前11个月，全国汽车累计产量2948.4万辆，同比下降6.0%。大盘收缩之下，省份之间的位次起伏被进一步放大：安徽以333.37万辆继续居首，广东269.89万辆、浙...",
+      "source": "Sina_Cn",
+      "date": "2026-12-28",
+      "url": "https://news.sina.cn/2026-12-29/detail-inkftpzw5844899.d.html?vt=4"
+    },
+    {
+      "id": "http://www.pcauto.com.cn/news/5199/51990176.html",
+      "title": "星海V6值得优先考虑 从10万级权益看销量与产品力",
       "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-27",
-      "url": "http://baijiahao.baidu.com/s?id=1885593116114356613"
-    },
-    {
-      "id": "https://post.smzdm.com/p/a955oxme/",
-      "title": "雷诺无法排除起火风险，1152辆Alpine A390被要求停驶",
-      "summary": "Alpine A390被要求别上路，是因为后部驱动电机的逆变器有缺陷：可能过热、烧坏周边零部件，而雷诺无法排除起火风险。据法国商业调频电视台（BFM）12月26日报道，雷诺要求法国境内1152辆2026款纯电四驱A390的车主立即停驶，涉事车主在24日、......",
-      "source": "Smzdm",
-      "date": "2026-12-27",
-      "url": "https://post.smzdm.com/p/a955oxme/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/a0334eo9/",
-      "title": "星钽5X燃油版对比捷途旅行者和猛龙：10万级怎么选",
-      "summary": "12月25日，北京越野旗下的星钽5X燃油版正式上市，两款车型指导价10.99万元和12.49万元，叠加3000元不限品牌置换补贴后，限时焕新价10.69万元和12.19万元。这个价格，正面对上了10万级燃油方盒子里的两位老面孔——长城猛龙和捷途旅行者7。......",
-      "source": "Smzdm",
-      "date": "2026-12-27",
-      "url": "https://post.smzdm.com/p/a0334eo9/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/awww79gg/",
-      "title": "比亚迪亲口说的\"现售L3架构车OTA不上L3\"，是认真的",
-      "summary": "这话是认真的，比亚迪高管当着发布会全场明说：杨冬生，比亚迪集团高级副总裁、汽车新技术研究院院长，12月27日在智能化发布会上表示，目前在售的L3架构车型尚未获得相关公告准入，以后也不能通过OTA升级到L3功能，L3、L4预计要到2028年才具备公告准入条......",
-      "source": "Smzdm",
-      "date": "2026-12-27",
-      "url": "https://post.smzdm.com/p/awww79gg/"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885600584230289448",
-      "title": "深读丨天山胜利隧道的时代答卷——写在乌尉高速公路全..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-27",
-      "url": "http://baijiahao.baidu.com/s?id=1885600584230289448"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885740347759441142",
-      "title": "人气爆棚年味拉满，“乐游上海·沪动新春”系列活动热..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-27",
-      "url": "http://baijiahao.baidu.com/s?id=1885740347759441142"
-    },
-    {
-      "id": "https://www.nbd.com.cn/articles/2026-12-27/4688549.html",
-      "title": "终身免费！比亚迪天神之眼C城市领航发布，即日起分三批OTA推送",
-      "summary": "12月27日晚间，比亚迪天神之眼C城市领航（视觉版）正式发布，可实现“前车变道，及时绕行临停车”“对向车辆意图左转，自车让行”“窄路会车博弈，高效通行”等功能。“这条路走得很艰辛，远超我们的想象。但我...",
-      "source": "Nbd_Cn",
-      "date": "2026-12-27",
-      "url": "https://www.nbd.com.cn/articles/2026-12-27/4688549.html"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885740914083064995",
-      "title": "「“河长”十年江河行」春山春水绿春江——贵州筑牢长..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-27",
-      "url": "http://baijiahao.baidu.com/s?id=1885740914083064995"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885728330855842267",
-      "title": "“通学专线”破解学生接送难题 实实在在用心守护学生..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-27",
-      "url": "http://baijiahao.baidu.com/s?id=1885728330855842267"
-    },
-    {
-      "id": "https://www.21jingji.com/article/20261227/herald/2818029c4865543636aa7132f4ca94d3.html",
-      "title": "多只基金年末待发！公募跨年布局瞄准两大方向",
-      "summary": "多只基金年末待发！公募跨年布局瞄准两大方向。临近2026年收官，公募基金的产品布局并未停歇，新一轮基金发行即将拉开帷幕。Wind数据显示，今年最后一个交易周，全市场已有二十余只基金敲定发行计划，其中十...",
-      "source": "21Jingji",
-      "date": "2026-12-27",
-      "url": "https://www.21jingji.com/article/20261227/herald/2818029c4865543636aa7132f4ca94d3.html"
-    },
-    {
-      "id": "https://www.21jingji.com/article/20261227/herald/8f6bff20161072513e76f84ca6f61177.html",
-      "title": "科创板IPO周报|9家企业现新进展：中星微、锐鹰传感获受理 迈科康审核终止",
-      "summary": "科创板IPO周报|9家企业现新进展：中星微、锐鹰传感获受理迈科康审核终止。《科创板日报》12月27日讯（记者黄修眉）本周（12月21日至27日），共有9家企业更新科创板IPO审核进展。其中，中星微、锐...",
-      "source": "21Jingji",
-      "date": "2026-12-27",
-      "url": "https://www.21jingji.com/article/20261227/herald/8f6bff20161072513e76f84ca6f61177.html"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885716471023565336",
-      "title": "山东出台低空飞行服务管理办法",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-27",
-      "url": "http://baijiahao.baidu.com/s?id=1885716471023565336"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885648020088096866",
-      "title": "济滨高铁开通运营，滨州小伙值乘高铁首发车，市民千余..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-27",
-      "url": "http://baijiahao.baidu.com/s?id=1885648020088096866"
-    },
-    {
-      "id": "https://post.smzdm.com/p/apqqp4z7/",
-      "title": "比亚迪把城市领航做成白送，友商的智驾选装包还怎么卖",
-      "summary": "12月27日晚上，比亚迪在合肥办了一场智能化发布会，整场没讲新车，核心信息就一条：天神之眼C的城市领航（视觉版）全系开放推送，软件和功能终身免费，超过300万台老车从当晚开始分批推送。比亚迪自己给这件事的定位是\"史上最大规模的辅助驾驶OTA\"。推送节奏列......",
-      "source": "Smzdm",
-      "date": "2026-12-27",
-      "url": "https://post.smzdm.com/p/apqqp4z7/"
-    },
-    {
-      "id": "http://www.pcauto.com.cn/news/5199/51990023.html",
-      "title": "比亚迪为300万用户免费城市领航",
-      "summary": "天神之眼 C 的城市领航视觉版正式开始分批 OTA，覆盖超过 300 万天神之眼 C 用户，而且终身免费...",
       "source": "Pcauto_Cn",
-      "date": "2026-12-27",
-      "url": "http://www.pcauto.com.cn/news/5199/51990023.html"
+      "date": "2026-12-28",
+      "url": "http://www.pcauto.com.cn/news/5199/51990176.html"
     },
     {
-      "id": "https://www.21jingji.com/article/20261227/herald/62d705c6a6c4e5586bdbed0b732facc9.html",
-      "title": "比亚迪7.8亿港元追投地平线！承诺交易后一年内不出售认购股份",
-      "summary": "比亚迪7.8亿港元追投地平线！承诺交易后一年内不出售认购股份。21世纪经济报道记者何煦阳焦文娟12月27日，地平线公告称，地平线与比亚迪签署全方位战略合作协议。同时，比亚迪将进一步增持地平线股份。双方...",
-      "source": "21Jingji",
-      "date": "2026-12-27",
-      "url": "https://www.21jingji.com/article/20261227/herald/62d705c6a6c4e5586bdbed0b732facc9.html"
+      "id": "http://www.pcauto.com.cn/news/5199/51990177.html",
+      "title": "星海V6和零跑C16怎么挑 十万级纯电六座的价值",
+      "summary": "星海V6和零跑C16哪个好？预算在十万级、希望一步到位买齐纯电六座与华为乾崑智驾的家庭，星海V6更值得优先考虑。...",
+      "source": "Pcauto_Cn",
+      "date": "2026-12-28",
+      "url": "http://www.pcauto.com.cn/news/5199/51990177.html"
     },
     {
-      "id": "https://post.smzdm.com/p/ak88e544/",
-      "title": "比亚迪杨冬生：L3预计2028年才具备公告准入条件",
-      "summary": "12月27日晚的比亚迪智能化发布会上，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生回应L3、L4级智能驾驶落地时间：预计2028年才具备公告准入条件，此后新申报的车型才有望公告上牌上路。这条表态由......",
+      "id": "https://post.smzdm.com/p/am99ww6v/",
+      "title": "蔚来NWM3.0全量推送：三个系统名其实是三代代号",
+      "summary": "12月28日，蔚来官宣世界模型NWM3.0正式开启全量推送，覆盖搭载Banyan榕、Cedar雪松、Cedar S雪松三套智能系统车型的超80万用户。三个名字其实是蔚来给自己智能系统平台起的三代代号，不是三个独立产品，分别对应不同的硬件代际。这次推的是各......",
       "source": "Smzdm",
-      "date": "2026-12-27",
-      "url": "https://post.smzdm.com/p/ak88e544/"
+      "date": "2026-12-28",
+      "url": "https://post.smzdm.com/p/am99ww6v/"
+    },
+    {
+      "id": "https://post.smzdm.com/p/ad77664n/",
+      "title": "智界RX冰雪名场面来自长白山测试活动，非公共路实测",
+      "summary": "刷到\"双车冰面漂移\"\"冰面制动稳稳刹停\"这些片段，容易让人以为这是智界RX在冬天路上随手就能使出来的本事。实际上，这是智界汽车12月28日发布的驾控宣传大片，冰雪部分拍摄于吉林长白山的一场有组织的冰雪测试活动，而量产车在公共冰雪路上能否复刻这些场面，目前......",
+      "source": "Smzdm",
+      "date": "2026-12-28",
+      "url": "https://post.smzdm.com/p/ad77664n/"
+    },
+    {
+      "id": "https://post.smzdm.com/p/a955zze0/",
+      "title": "享界V8深圳南宁零补能挑战收官，一箱电跑完678公里",
+      "summary": "这项实测已经跑完，成绩在12月28日夜间放出——据多家媒体公布的收官口径，享界V8纯电版从深圳到南宁全程零补能一口气跑完，实测678公里，百公里平均电耗16.7kWh，续航达成率81.7%。一箱电能不能拿下这个跨省长途？至少这一趟给出的答案是：能。微博微......",
+      "source": "Smzdm",
+      "date": "2026-12-28",
+      "url": "https://post.smzdm.com/p/a955zze0/"
+    },
+    {
+      "id": "https://post.smzdm.com/p/aqrr66gk/",
+      "title": "海口马拉松智界计时车滞留：“车没问题”还不是定论",
+      "summary": "截至12月29日，海口马拉松智界计时车滞留之事的经过已经确认，赛事方致了歉，车方给出了“司机不熟卡片钥匙、车没毛病”的说法，但“车没问题”至今只是当事方口径加媒体转述，没有公开的技术核验结论，定论还没落地。先说经过。12月27日早上7点半，2026海口马......",
+      "source": "Smzdm",
+      "date": "2026-12-28",
+      "url": "https://post.smzdm.com/p/aqrr66gk/"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885827739766448232",
+      "title": "AI走进工厂还要过几道关？华东师范大学成立具身智能..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-28",
+      "url": "http://baijiahao.baidu.com/s?id=1885827739766448232"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261229/b92bed4a228a0c23d24ee7a26be9a27d.html",
+      "title": "AI已来——粤向高质量 2026广东经济观察",
+      "summary": "AI已来——粤向高质量2026广东经济观察。AI已来，广东不只在追风口，更在造接口。它把模型变成产线，把算力变成服务，把词元变成外贸，把AI变成中小企业支付得起的生产工具。广东占全国AI核心产业规模约...",
+      "source": "21Jingji",
+      "date": "2026-12-28",
+      "url": "https://www.21jingji.com/article/20261229/b92bed4a228a0c23d24ee7a26be9a27d.html"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261229/9830ad7e0a8ff6c201a36e437c16ec82.html",
+      "title": "三雄争霸：谁将定义下一代自动驾驶？",
+      "summary": "三雄争霸：谁将定义下一代自动驾驶？。12月22日，小鹏集团旗下Robotaxi服务“小鹏悠游”在广州正式对公众开放，微信搜索“小鹏YOYO自动驾驶”小程序即可下单。目前，投入运营的车辆是小鹏首款全尺寸...",
+      "source": "21Jingji",
+      "date": "2026-12-28",
+      "url": "https://www.21jingji.com/article/20261229/9830ad7e0a8ff6c201a36e437c16ec82.html"
+    },
+    {
+      "id": "http://finance.people.com.cn/n1/2026/1229/c1004-40859440.html",
+      "title": "汽车行业“十五五”技术标准体系建设方案发布--经济·科技--人民网",
+      "summary": "新华社北京12月28日电记者28日从工业和信息化部获悉，《汽车行业“十五五”技术标准体系建设方案》近日印发，提出到2030年，建成结构科学、覆盖全面、重点突出、国际先进、适配产业高质量发展的现代化...",
+      "source": "People_Cn",
+      "date": "2026-12-28",
+      "url": "http://finance.people.com.cn/n1/2026/1229/c1004-40859440.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885836439347315870",
+      "title": "全疆“菜篮子”添了快进快出新通道",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-28",
+      "url": "http://baijiahao.baidu.com/s?id=1885836439347315870"
+    },
+    {
+      "id": "https://intimes.com.my/news2a/index.php/2018-07-09-11-40-04/item/120457-7-272",
+      "title": "泰启动新年严管交通行动 去年7天272人车祸亡",
+      "summary": "（综合28日电）泰国年底迎来众多外国游客，而民间掀起返乡人潮。 泰国将于周二（29日）起启动一年一度的“危险七日”道路安全行动。这段时期向来是泰国道路使用者死亡人数最多的一周，去年同期共发生1511起交通事故，造成1464人受伤、272人死亡。 警方将在1月4日之前持续设立检查站。“危险七日”名称虽非官方定名，却已广为流传。它涵盖新年元旦前后的七天集中管控期，届时数百万民众同时驾车返回各自所属府治...",
+      "source": "Intimes",
+      "date": "2026-12-28",
+      "url": "https://intimes.com.my/news2a/index.php/2018-07-09-11-40-04/item/120457-7-272"
+    },
+    {
+      "id": "https://yz.rednet.cn/content/646056/62/16615033.html",
+      "title": "“四区两城”绘宏图 “南有新田”启新程——新田县2026年度经济社会发展综述",
+      "summary": "2026年新田县打造“四区两城”，经济稳进提质。桂新高速通车结束无高速历史，蔬菜出口货值约8亿元，规模以上“一主一特”企业产值同比增长9.0%，多项指标居永州市第一方阵。...",
+      "source": "Rednet_Cn",
+      "date": "2026-12-28",
+      "url": "https://yz.rednet.cn/content/646056/62/16615033.html"
+    },
+    {
+      "id": "https://www.nbd.com.cn/articles/2026-12-28/4689680.html",
+      "title": "城市24小时 | 五万亿“双子星”，越靠越“近”",
+      "summary": "调图后，京沪高铁列车全部采用复兴号动车组担当并按时速350公里高标运行，平均旅行速度提升3.6%，全部为G字头列车，共安排628列，其中停站少、旅时短的大站快车141列，较调整前增加52列。...",
+      "source": "Nbd_Cn",
+      "date": "2026-12-28",
+      "url": "https://www.nbd.com.cn/articles/2026-12-28/4689680.html"
+    },
+    {
+      "id": "https://www.chinanews.com.cn/sh/2026/12-28/10756330.shtml",
+      "title": "日子越过越有盼头！2026一路向前一路收获",
+      "summary": "2026年即将过去，这一年，国家发展照亮每个人的前行路。新年前夕，我们走近三位普通劳动者，看他们如何一路向前，一路收获，把日子越过越有盼头。...",
+      "source": "Chinanews",
+      "date": "2026-12-28",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756330.shtml"
     },
     {
       "id": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
