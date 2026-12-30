@@ -1,152 +1,149 @@
 {
-  "lastUpdated": "2026-12-29 06:49:21",
-  "totalCount": 26,
+  "lastUpdated": "2026-12-30 05:52:57",
+  "totalCount": 24,
   "sources": {
-    "Sina_Cn": 1,
-    "Pcauto_Cn": 2,
-    "Smzdm": 4,
-    "News_Baidu": 2,
-    "21Jingji": 2,
-    "People_Cn": 1,
-    "Intimes": 1,
+    "News_Baidu": 5,
     "Rednet_Cn": 1,
-    "Nbd_Cn": 1,
-    "Chinanews": 1,
+    "Nbd_Cn": 2,
+    "21Jingji": 1,
+    "Smzdm": 3,
+    "Ithome": 1,
+    "Cri_Cn": 1,
+    "Analytics India Magazine": 1,
+    "Mechanicsburg Patriot News ": 1,
     "The Verge": 1,
     "The Manila Times": 5,
     "TechCrunch": 1,
-    "Livemint": 1,
-    "Free Press Journal": 1,
-    "India Today": 1
+    "Livemint": 1
   },
   "news": [
     {
-      "id": "https://news.sina.cn/2026-12-29/detail-inkftpzw5844899.d.html?vt=4",
-      "title": "杀回十强，造车大省的新对手是谁？",
-      "summary": "每经记者 刘旭强 每经编辑 杨 欢 年末将至，又到了全年经济盘点窗口期。 国家统计局数据显示，前11个月，全国汽车累计产量2948.4万辆，同比下降6.0%。大盘收缩之下，省份之间的位次起伏被进一步放大：安徽以333.37万辆继续居首，广东269.89万辆、浙...",
-      "source": "Sina_Cn",
-      "date": "2026-12-28",
-      "url": "https://news.sina.cn/2026-12-29/detail-inkftpzw5844899.d.html?vt=4"
-    },
-    {
-      "id": "http://www.pcauto.com.cn/news/5199/51990176.html",
-      "title": "星海V6值得优先考虑 从10万级权益看销量与产品力",
-      "summary": "NewsData报道",
-      "source": "Pcauto_Cn",
-      "date": "2026-12-28",
-      "url": "http://www.pcauto.com.cn/news/5199/51990176.html"
-    },
-    {
-      "id": "http://www.pcauto.com.cn/news/5199/51990177.html",
-      "title": "星海V6和零跑C16怎么挑 十万级纯电六座的价值",
-      "summary": "星海V6和零跑C16哪个好？预算在十万级、希望一步到位买齐纯电六座与华为乾崑智驾的家庭，星海V6更值得优先考虑。...",
-      "source": "Pcauto_Cn",
-      "date": "2026-12-28",
-      "url": "http://www.pcauto.com.cn/news/5199/51990177.html"
-    },
-    {
-      "id": "https://post.smzdm.com/p/am99ww6v/",
-      "title": "蔚来NWM3.0全量推送：三个系统名其实是三代代号",
-      "summary": "12月28日，蔚来官宣世界模型NWM3.0正式开启全量推送，覆盖搭载Banyan榕、Cedar雪松、Cedar S雪松三套智能系统车型的超80万用户。三个名字其实是蔚来给自己智能系统平台起的三代代号，不是三个独立产品，分别对应不同的硬件代际。这次推的是各......",
-      "source": "Smzdm",
-      "date": "2026-12-28",
-      "url": "https://post.smzdm.com/p/am99ww6v/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/ad77664n/",
-      "title": "智界RX冰雪名场面来自长白山测试活动，非公共路实测",
-      "summary": "刷到\"双车冰面漂移\"\"冰面制动稳稳刹停\"这些片段，容易让人以为这是智界RX在冬天路上随手就能使出来的本事。实际上，这是智界汽车12月28日发布的驾控宣传大片，冰雪部分拍摄于吉林长白山的一场有组织的冰雪测试活动，而量产车在公共冰雪路上能否复刻这些场面，目前......",
-      "source": "Smzdm",
-      "date": "2026-12-28",
-      "url": "https://post.smzdm.com/p/ad77664n/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/a955zze0/",
-      "title": "享界V8深圳南宁零补能挑战收官，一箱电跑完678公里",
-      "summary": "这项实测已经跑完，成绩在12月28日夜间放出——据多家媒体公布的收官口径，享界V8纯电版从深圳到南宁全程零补能一口气跑完，实测678公里，百公里平均电耗16.7kWh，续航达成率81.7%。一箱电能不能拿下这个跨省长途？至少这一趟给出的答案是：能。微博微......",
-      "source": "Smzdm",
-      "date": "2026-12-28",
-      "url": "https://post.smzdm.com/p/a955zze0/"
-    },
-    {
-      "id": "https://post.smzdm.com/p/aqrr66gk/",
-      "title": "海口马拉松智界计时车滞留：“车没问题”还不是定论",
-      "summary": "截至12月29日，海口马拉松智界计时车滞留之事的经过已经确认，赛事方致了歉，车方给出了“司机不熟卡片钥匙、车没毛病”的说法，但“车没问题”至今只是当事方口径加媒体转述，没有公开的技术核验结论，定论还没落地。先说经过。12月27日早上7点半，2026海口马......",
-      "source": "Smzdm",
-      "date": "2026-12-28",
-      "url": "https://post.smzdm.com/p/aqrr66gk/"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885827739766448232",
-      "title": "AI走进工厂还要过几道关？华东师范大学成立具身智能..",
+      "id": "http://baijiahao.baidu.com/s?id=1885874715899484330",
+      "title": "上海：加快推动三级（L3）、四级（L4）自动驾驶汽..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-28",
-      "url": "http://baijiahao.baidu.com/s?id=1885827739766448232"
+      "date": "2026-12-29",
+      "url": "http://baijiahao.baidu.com/s?id=1885874715899484330"
     },
     {
-      "id": "https://www.21jingji.com/article/20261229/b92bed4a228a0c23d24ee7a26be9a27d.html",
-      "title": "AI已来——粤向高质量 2026广东经济观察",
-      "summary": "AI已来——粤向高质量2026广东经济观察。AI已来，广东不只在追风口，更在造接口。它把模型变成产线，把算力变成服务，把词元变成外贸，把AI变成中小企业支付得起的生产工具。广东占全国AI核心产业规模约...",
-      "source": "21Jingji",
-      "date": "2026-12-28",
-      "url": "https://www.21jingji.com/article/20261229/b92bed4a228a0c23d24ee7a26be9a27d.html"
-    },
-    {
-      "id": "https://www.21jingji.com/article/20261229/9830ad7e0a8ff6c201a36e437c16ec82.html",
-      "title": "三雄争霸：谁将定义下一代自动驾驶？",
-      "summary": "三雄争霸：谁将定义下一代自动驾驶？。12月22日，小鹏集团旗下Robotaxi服务“小鹏悠游”在广州正式对公众开放，微信搜索“小鹏YOYO自动驾驶”小程序即可下单。目前，投入运营的车辆是小鹏首款全尺寸...",
-      "source": "21Jingji",
-      "date": "2026-12-28",
-      "url": "https://www.21jingji.com/article/20261229/9830ad7e0a8ff6c201a36e437c16ec82.html"
-    },
-    {
-      "id": "http://finance.people.com.cn/n1/2026/1229/c1004-40859440.html",
-      "title": "汽车行业“十五五”技术标准体系建设方案发布--经济·科技--人民网",
-      "summary": "新华社北京12月28日电记者28日从工业和信息化部获悉，《汽车行业“十五五”技术标准体系建设方案》近日印发，提出到2030年，建成结构科学、覆盖全面、重点突出、国际先进、适配产业高质量发展的现代化...",
-      "source": "People_Cn",
-      "date": "2026-12-28",
-      "url": "http://finance.people.com.cn/n1/2026/1229/c1004-40859440.html"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885836439347315870",
-      "title": "全疆“菜篮子”添了快进快出新通道",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-28",
-      "url": "http://baijiahao.baidu.com/s?id=1885836439347315870"
-    },
-    {
-      "id": "https://intimes.com.my/news2a/index.php/2018-07-09-11-40-04/item/120457-7-272",
-      "title": "泰启动新年严管交通行动 去年7天272人车祸亡",
-      "summary": "（综合28日电）泰国年底迎来众多外国游客，而民间掀起返乡人潮。 泰国将于周二（29日）起启动一年一度的“危险七日”道路安全行动。这段时期向来是泰国道路使用者死亡人数最多的一周，去年同期共发生1511起交通事故，造成1464人受伤、272人死亡。 警方将在1月4日之前持续设立检查站。“危险七日”名称虽非官方定名，却已广为流传。它涵盖新年元旦前后的七天集中管控期，届时数百万民众同时驾车返回各自所属府治...",
-      "source": "Intimes",
-      "date": "2026-12-28",
-      "url": "https://intimes.com.my/news2a/index.php/2018-07-09-11-40-04/item/120457-7-272"
-    },
-    {
-      "id": "https://yz.rednet.cn/content/646056/62/16615033.html",
-      "title": "“四区两城”绘宏图 “南有新田”启新程——新田县2026年度经济社会发展综述",
-      "summary": "2026年新田县打造“四区两城”，经济稳进提质。桂新高速通车结束无高速历史，蔬菜出口货值约8亿元，规模以上“一主一特”企业产值同比增长9.0%，多项指标居永州市第一方阵。...",
+      "id": "https://yz.rednet.cn/content/646056/63/16618809.html",
+      "title": "元旦假期来临！永州公安交警发布“两公布一提示”，请您查收！",
+      "summary": "2027年元旦假期将至，永州公安交警发布假期“两公布一提示”，公布冷水滩、零陵等区县易缓行、事故易发及施工路段，并给出安全出行建议。高速不免费，放假1月1日至3日。...",
       "source": "Rednet_Cn",
-      "date": "2026-12-28",
-      "url": "https://yz.rednet.cn/content/646056/62/16615033.html"
+      "date": "2026-12-29",
+      "url": "https://yz.rednet.cn/content/646056/63/16618809.html"
     },
     {
-      "id": "https://www.nbd.com.cn/articles/2026-12-28/4689680.html",
-      "title": "城市24小时 | 五万亿“双子星”，越靠越“近”",
-      "summary": "调图后，京沪高铁列车全部采用复兴号动车组担当并按时速350公里高标运行，平均旅行速度提升3.6%，全部为G字头列车，共安排628列，其中停站少、旅时短的大站快车141列，较调整前增加52列。...",
+      "id": "https://www.nbd.com.cn/articles/2026-12-29/4690896.html",
+      "title": "城市24小时 | 中部第二城，新一年目标定了",
+      "summary": "根据政府工作报告，2027年长沙GDP增长目标为3.5%左右，在实际工作中努力争取更好结果；未来五年，则要力争突破2万亿元。在此之前，长沙市“十五五”规划纲要中也曾提出冲击“GDP2万亿俱乐部”——到2030年GDP突破2万亿元，“十五五”时期GDP年均增长5-5.5%。...",
       "source": "Nbd_Cn",
-      "date": "2026-12-28",
-      "url": "https://www.nbd.com.cn/articles/2026-12-28/4689680.html"
+      "date": "2026-12-29",
+      "url": "https://www.nbd.com.cn/articles/2026-12-29/4690896.html"
     },
     {
-      "id": "https://www.chinanews.com.cn/sh/2026/12-28/10756330.shtml",
-      "title": "日子越过越有盼头！2026一路向前一路收获",
-      "summary": "2026年即将过去，这一年，国家发展照亮每个人的前行路。新年前夕，我们走近三位普通劳动者，看他们如何一路向前，一路收获，把日子越过越有盼头。...",
-      "source": "Chinanews",
+      "id": "https://www.21jingji.com/article/20261229/herald/4ecd17953d95c4c80717b8a3aa83568d.html",
+      "title": "别让竞业期“挖墙角”成为科技公司竞争的“潜规则”",
+      "summary": "NewsData报道",
+      "source": "21Jingji",
+      "date": "2026-12-29",
+      "url": "https://www.21jingji.com/article/20261229/herald/4ecd17953d95c4c80717b8a3aa83568d.html"
+    },
+    {
+      "id": "https://post.smzdm.com/p/anvv4wz2/",
+      "title": "只差1000块，要124匹还是要电子油门？凯越650RR对赛600",
+      "summary": "年底翻3万到4万元的四缸仿赛，凯越650RR和2027款赛600很难绕开。650RR卖33977元，赛600卖34999元，差价1022块，差不多是一顶不错头盔的钱。把参数摆到一起，反差挺直接：650RR是645cc直列四缸，124匹，整备质量188kg......",
+      "source": "Smzdm",
+      "date": "2026-12-29",
+      "url": "https://post.smzdm.com/p/anvv4wz2/"
+    },
+    {
+      "id": "https://www.nbd.com.cn/articles/2026-12-29/4690730.html",
+      "title": "边界智控获杭州、深圳两地产业基金投资，创始人兼CEO翁海敏：未来1~2年是载人eVTOL跑完“0到1”的关键窗口",
+      "summary": "边界智控获杭州、深圳两地产业基金投资，创始人兼CEO翁海敏：未来1~2年是载人eVTOL跑完“0到1”的关键窗口...",
+      "source": "Nbd_Cn",
+      "date": "2026-12-29",
+      "url": "https://www.nbd.com.cn/articles/2026-12-29/4690730.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885922124415664438",
+      "title": "二〇二六，世界目光里的中国商业力量",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-29",
+      "url": "http://baijiahao.baidu.com/s?id=1885922124415664438"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885920534096158301",
+      "title": "科学与健康｜2026中国科技从追赶突围向引领争先",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-29",
+      "url": "http://baijiahao.baidu.com/s?id=1885920534096158301"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885920839379104300",
+      "title": "峰飞V2000CG凯瑞鸥香港试飞，助力大湾区低空应..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-29",
+      "url": "http://baijiahao.baidu.com/s?id=1885920839379104300"
+    },
+    {
+      "id": "https://www.ithome.com/1/049/428.htm",
+      "title": "蔚来 Banyan 榕 4.0.0 开启推送：更新超 40 项功能，世界模型 NWM 3.0 正式上车",
+      "summary": "IT之家 12 月 29 日消息，蔚来宣布为当前 Banyan 榕 3.5.0 及以上的 ES6、EC7、ET7、ES8、ET5、ET5T 车主开启 Banyan 榕 4.0.0 CN 版本的分批次推送（EC6 与 ES7 因备案流程尚未启动）。 这是 Banyan 榕智能系统的第 44 个版本，覆盖智能辅助驾驶与智能座舱两大板块，新增及优化功能超过 40 项。 本次升级的核心是辅助驾驶技术架构全...",
+      "source": "Ithome",
+      "date": "2026-12-29",
+      "url": "https://www.ithome.com/1/049/428.htm"
+    },
+    {
+      "id": "https://post.smzdm.com/p/ak880p04/",
+      "title": "这8部片，片长就是故事里的时间，一分钟都不剪",
+      "summary": "一个人开车去伦敦，85分钟，镜头没离开过那辆车。这是《洛克》的全部场景。它和另外7部片一样，把故事时间直接做成片长：人物过多久，你就坐多久。没有“三年后”，没有闪回，进度条就是他们剩下的时间。这8部，......",
+      "source": "Smzdm",
+      "date": "2026-12-29",
+      "url": "https://post.smzdm.com/p/ak880p04/"
+    },
+    {
+      "id": "https://post.smzdm.com/p/ae66pxpm/",
+      "title": "24.99万起！宝马官宣：12月28日，实车已到店",
+      "summary": "12月28日消息，距离新世代宝马i3在广州车展正式上市过去了一个月，想试试这款纯电轿车的消费者，终于可以去店里开一圈了。今日，宝马中国宣布，新世代宝马i3试驾车已陆续到店，消费者可联系当地BMW授权经销商预约试驾。图片此次宝马公布的试驾车到店名单，涉及全......",
+      "source": "Smzdm",
+      "date": "2026-12-29",
+      "url": "https://post.smzdm.com/p/ae66pxpm/"
+    },
+    {
+      "id": "https://news.cri.cn/20261229/9d254050-9382-4b58-a497-4fd99aad2b77.html",
+      "title": "技能成才：青年学子在产教融合中练就真本领",
+      "summary": "【职引未来·就业新观察】 日前，2026金砖国家职业技能大赛（金砖国家未来技能和技术挑战赛）信创与AI跨境多语种文化应用赛项国际总决赛在北京科技职业大学举办，中外青年学子等同台比拼职业技能。这场赛事，是观察当下职业技能人才培养与交流的...",
+      "source": "Cri_Cn",
+      "date": "2026-12-29",
+      "url": "https://news.cri.cn/20261229/9d254050-9382-4b58-a497-4fd99aad2b77.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885918051420638045",
+      "title": "高速应急现场有了远距离 “提示员”！山东高速滨州发..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-29",
+      "url": "http://baijiahao.baidu.com/s?id=1885918051420638045"
+    },
+    {
+      "id": "https://analyticsindiamag.com/ai-news/minus-zero-shuts-down-after-5-years-of-building-self-driving-technology-in-india",
+      "title": "India’s Self-Driving Pioneer Minus Zero Pulls the Plug After Running Out of Capital",
+      "summary": "The Bengaluru-based startup built its own autonomous driving models and tested them on Indian roads, but struggled to bridge the gap between technology and...",
+      "source": "Analytics India Magazine",
+      "date": "2026-12-29",
+      "url": "https://analyticsindiamag.com/ai-news/minus-zero-shuts-down-after-5-years-of-building-self-driving-technology-in-india"
+    },
+    {
+      "id": "https://www.pennlive.com/news/2026/12/penndot-gives-green-light-to-fully-self-driving-cars-in-select-municipalities.html",
+      "title": "PennDOT gives green light to fully self-driving cars in select municipalities",
+      "summary": "PennDOT Secretary Mike Carroll announced Monday that autonomous vehicle maker Waymo has met the minimum standards for certification under state law....",
+      "source": "Mechanicsburg Patriot News ",
       "date": "2026-12-28",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-28/10756330.shtml"
+      "url": "https://www.pennlive.com/news/2026/12/penndot-gives-green-light-to-fully-self-driving-cars-in-select-municipalities.html"
     },
     {
       "id": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
@@ -211,22 +208,6 @@
       "source": "Livemint",
       "date": "2026-12-17",
       "url": "https://www.livemint.com/news/trends/world-robot-olympiad-2026-anand-mahindra-cheers-team-greenbotics-gold-win-backs-india-as-global-force-in-robotics-11797502207715.html"
-    },
-    {
-      "id": "https://www.freepressjournal.in/tech/three-ahmedabad-school-kids-win-gold-at-world-robot-olympiad-2026-with-self-driving-car",
-      "title": "Three Ahmedabad School Kids Win Gold At World Robot Olympiad 2026 With Self-Driving Car",
-      "summary": "Three Ahmedabad students won gold at the World Robot Olympiad 2026 in Puerto Rico with their autonomous car in the Future Engineers category. India will host the 2027 international final....",
-      "source": "Free Press Journal",
-      "date": "2026-12-17",
-      "url": "https://www.freepressjournal.in/tech/three-ahmedabad-school-kids-win-gold-at-world-robot-olympiad-2026-with-self-driving-car"
-    },
-    {
-      "id": "https://www.indiatoday.in/education-today/news/story/world-robot-olympiad-2026-greenbotics-india-team-future-engineers-gold-medal-anand-mahindra-itspc-3062397-2026-12-16",
-      "title": "Gujarat boys build self-driving car, win World Robot Olympiad beating Germans",
-      "summary": "World Robot Olympiad 2026: Three school students from Gujarat's Ahmedabad won gold in the Future Engineers category at the World Robot Olympiad 2026, beating teams from Germany and Mexico. The technic...",
-      "source": "India Today",
-      "date": "2026-12-16",
-      "url": "https://www.indiatoday.in/education-today/news/story/world-robot-olympiad-2026-greenbotics-india-team-future-engineers-gold-medal-anand-mahindra-itspc-3062397-2026-12-16"
     }
   ]
 }
