@@ -1,133 +1,182 @@
 {
-  "lastUpdated": "2026-12-30 05:52:57",
-  "totalCount": 24,
+  "lastUpdated": "2026-12-31 05:54:39",
+  "totalCount": 25,
   "sources": {
-    "News_Baidu": 5,
-    "Rednet_Cn": 1,
-    "Nbd_Cn": 2,
-    "21Jingji": 1,
-    "Smzdm": 3,
-    "Ithome": 1,
-    "Cri_Cn": 1,
+    "News_Baidu": 6,
+    "Smzdm": 4,
+    "Chinanews": 1,
+    "21Jingji": 2,
+    "Nbd_Cn": 1,
+    "Rfi_Fr": 1,
+    "The Hindu Business Line": 1,
+    "CNET": 1,
+    "Free Press Journal": 1,
+    "CNBC TV18": 1,
+    "The Manila Times": 3,
     "Analytics India Magazine": 1,
     "Mechanicsburg Patriot News ": 1,
-    "The Verge": 1,
-    "The Manila Times": 5,
-    "TechCrunch": 1,
-    "Livemint": 1
+    "The Verge": 1
   },
   "news": [
     {
-      "id": "http://baijiahao.baidu.com/s?id=1885874715899484330",
-      "title": "上海：加快推动三级（L3）、四级（L4）自动驾驶汽..",
+      "id": "http://baijiahao.baidu.com/s?id=1886018704543046203",
+      "title": "元旦出行注意，高速不免费，1月3日车流最高峰",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-29",
-      "url": "http://baijiahao.baidu.com/s?id=1885874715899484330"
+      "date": "2026-12-30",
+      "url": "http://baijiahao.baidu.com/s?id=1886018704543046203"
     },
     {
-      "id": "https://yz.rednet.cn/content/646056/63/16618809.html",
-      "title": "元旦假期来临！永州公安交警发布“两公布一提示”，请您查收！",
-      "summary": "2027年元旦假期将至，永州公安交警发布假期“两公布一提示”，公布冷水滩、零陵等区县易缓行、事故易发及施工路段，并给出安全出行建议。高速不免费，放假1月1日至3日。...",
-      "source": "Rednet_Cn",
-      "date": "2026-12-29",
-      "url": "https://yz.rednet.cn/content/646056/63/16618809.html"
+      "id": "https://post.smzdm.com/p/arzz2go7/",
+      "title": "腾势Z官方圈速单公开：纽北6分50秒964，各道“登顶”是细分组第一",
+      "summary": "“腾势Z登顶纽北和国内五大赛道”这句话的依据，是12月29日上市发布会公布的官方圈速单：纽北6分50秒964，天津V1 1分07秒100，浙江国际赛车场1分32秒154，珠海1分37秒080，湖南1分41秒026，厦门54秒690。成绩以量产规格跑出，但......",
+      "source": "Smzdm",
+      "date": "2026-12-30",
+      "url": "https://post.smzdm.com/p/arzz2go7/"
     },
     {
-      "id": "https://www.nbd.com.cn/articles/2026-12-29/4690896.html",
-      "title": "城市24小时 | 中部第二城，新一年目标定了",
-      "summary": "根据政府工作报告，2027年长沙GDP增长目标为3.5%左右，在实际工作中努力争取更好结果；未来五年，则要力争突破2万亿元。在此之前，长沙市“十五五”规划纲要中也曾提出冲击“GDP2万亿俱乐部”——到2030年GDP突破2万亿元，“十五五”时期GDP年均增长5-5.5%。...",
-      "source": "Nbd_Cn",
-      "date": "2026-12-29",
-      "url": "https://www.nbd.com.cn/articles/2026-12-29/4690896.html"
+      "id": "https://www.chinanews.com.cn/cj/2026/12-31/10757623.shtml",
+      "title": "拥抱“松弛感”、赛事市集成风景 2026年文旅发生新变化",
+      "summary": "此刻已是年终岁末，文旅市场也将迎来一波新年热潮。记者从国家移民管理局获悉，据预测，元旦假期日均出入境旅客将达236万人次，较去年同期增长7%；出入境客流高峰主要集中在2026年12月31日晚间和2027年1月1日。...",
+      "source": "Chinanews",
+      "date": "2026-12-30",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757623.shtml"
     },
     {
-      "id": "https://www.21jingji.com/article/20261229/herald/4ecd17953d95c4c80717b8a3aa83568d.html",
-      "title": "别让竞业期“挖墙角”成为科技公司竞争的“潜规则”",
+      "id": "http://baijiahao.baidu.com/s?id=1886014014541476411",
+      "title": "顺丰同城发布关连交易公告，1.1亿元数字透露无人车..",
       "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-30",
+      "url": "http://baijiahao.baidu.com/s?id=1886014014541476411"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1885920269245348191",
+      "title": "京东六大全球中心落子宿迁 欲以AI带动百万就业",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-30",
+      "url": "http://baijiahao.baidu.com/s?id=1885920269245348191"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261231/7dd9b635d715640f7ac3fed78cd49c90.html",
+      "title": "挑战高海拔寒境试炼 新款悍途PHEV以硬派电混奔赴勇者征途",
+      "summary": "挑战高海拔寒境试炼新款悍途PHEV以硬派电混奔赴勇者征途。当皮卡市场逐步向多元出行业态演进，新能源化浪潮正重塑硬派皮卡的能力边界。很多电混产品偏向城市乘用场景，在高原、低温、复杂非铺装路况下的动力与通...",
       "source": "21Jingji",
-      "date": "2026-12-29",
-      "url": "https://www.21jingji.com/article/20261229/herald/4ecd17953d95c4c80717b8a3aa83568d.html"
+      "date": "2026-12-30",
+      "url": "https://www.21jingji.com/article/20261231/7dd9b635d715640f7ac3fed78cd49c90.html"
     },
     {
-      "id": "https://post.smzdm.com/p/anvv4wz2/",
-      "title": "只差1000块，要124匹还是要电子油门？凯越650RR对赛600",
-      "summary": "年底翻3万到4万元的四缸仿赛，凯越650RR和2027款赛600很难绕开。650RR卖33977元，赛600卖34999元，差价1022块，差不多是一顶不错头盔的钱。把参数摆到一起，反差挺直接：650RR是645cc直列四缸，124匹，整备质量188kg......",
-      "source": "Smzdm",
-      "date": "2026-12-29",
-      "url": "https://post.smzdm.com/p/anvv4wz2/"
+      "id": "http://baijiahao.baidu.com/s?id=1886007442952482425",
+      "title": "济宁这一年·城市观察｜充换协同提速，“绿色物流”驶..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-30",
+      "url": "http://baijiahao.baidu.com/s?id=1886007442952482425"
     },
     {
-      "id": "https://www.nbd.com.cn/articles/2026-12-29/4690730.html",
-      "title": "边界智控获杭州、深圳两地产业基金投资，创始人兼CEO翁海敏：未来1~2年是载人eVTOL跑完“0到1”的关键窗口",
-      "summary": "边界智控获杭州、深圳两地产业基金投资，创始人兼CEO翁海敏：未来1~2年是载人eVTOL跑完“0到1”的关键窗口...",
+      "id": "https://www.nbd.com.cn/articles/2026-12-30/4692071.html",
+      "title": "年度报告 ｜ 2026，留给我们四条“明线”",
+      "summary": "NewsData报道",
       "source": "Nbd_Cn",
-      "date": "2026-12-29",
-      "url": "https://www.nbd.com.cn/articles/2026-12-29/4690730.html"
+      "date": "2026-12-30",
+      "url": "https://www.nbd.com.cn/articles/2026-12-30/4692071.html"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1885922124415664438",
-      "title": "二〇二六，世界目光里的中国商业力量",
+      "id": "http://baijiahao.baidu.com/s?id=1886012453538663772",
+      "title": "四川阆中：“飞行汽车”以智驾模式飞越嘉陵江",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-29",
-      "url": "http://baijiahao.baidu.com/s?id=1885922124415664438"
+      "date": "2026-12-30",
+      "url": "http://baijiahao.baidu.com/s?id=1886012453538663772"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1885920534096158301",
-      "title": "科学与健康｜2026中国科技从追赶突围向引领争先",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-29",
-      "url": "http://baijiahao.baidu.com/s?id=1885920534096158301"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885920839379104300",
-      "title": "峰飞V2000CG凯瑞鸥香港试飞，助力大湾区低空应..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-29",
-      "url": "http://baijiahao.baidu.com/s?id=1885920839379104300"
-    },
-    {
-      "id": "https://www.ithome.com/1/049/428.htm",
-      "title": "蔚来 Banyan 榕 4.0.0 开启推送：更新超 40 项功能，世界模型 NWM 3.0 正式上车",
-      "summary": "IT之家 12 月 29 日消息，蔚来宣布为当前 Banyan 榕 3.5.0 及以上的 ES6、EC7、ET7、ES8、ET5、ET5T 车主开启 Banyan 榕 4.0.0 CN 版本的分批次推送（EC6 与 ES7 因备案流程尚未启动）。 这是 Banyan 榕智能系统的第 44 个版本，覆盖智能辅助驾驶与智能座舱两大板块，新增及优化功能超过 40 项。 本次升级的核心是辅助驾驶技术架构全...",
-      "source": "Ithome",
-      "date": "2026-12-29",
-      "url": "https://www.ithome.com/1/049/428.htm"
-    },
-    {
-      "id": "https://post.smzdm.com/p/ak880p04/",
-      "title": "这8部片，片长就是故事里的时间，一分钟都不剪",
-      "summary": "一个人开车去伦敦，85分钟，镜头没离开过那辆车。这是《洛克》的全部场景。它和另外7部片一样，把故事时间直接做成片长：人物过多久，你就坐多久。没有“三年后”，没有闪回，进度条就是他们剩下的时间。这8部，......",
+      "id": "https://post.smzdm.com/p/am996gnv/",
+      "title": "53.99 万起的腾势 Z：性能之外，超跑品牌的功课才刚刚开始",
+      "summary": "腾势 Z 正式上市，以 53.99 万元的起售价，带来 COUPE 硬顶版、SPIDER 敞篷版、RACING 赛道版三款车型，顶配 RACING 赛道版定价 100.99 万元，也是系列中唯一标注每年中国限量 65 台的版本，为不同偏好的性能爱好者提供......",
       "source": "Smzdm",
-      "date": "2026-12-29",
-      "url": "https://post.smzdm.com/p/ak880p04/"
+      "date": "2026-12-30",
+      "url": "https://post.smzdm.com/p/am996gnv/"
     },
     {
-      "id": "https://post.smzdm.com/p/ae66pxpm/",
-      "title": "24.99万起！宝马官宣：12月28日，实车已到店",
-      "summary": "12月28日消息，距离新世代宝马i3在广州车展正式上市过去了一个月，想试试这款纯电轿车的消费者，终于可以去店里开一圈了。今日，宝马中国宣布，新世代宝马i3试驾车已陆续到店，消费者可联系当地BMW授权经销商预约试驾。图片此次宝马公布的试驾车到店名单，涉及全......",
-      "source": "Smzdm",
-      "date": "2026-12-29",
-      "url": "https://post.smzdm.com/p/ae66pxpm/"
-    },
-    {
-      "id": "https://news.cri.cn/20261229/9d254050-9382-4b58-a497-4fd99aad2b77.html",
-      "title": "技能成才：青年学子在产教融合中练就真本领",
-      "summary": "【职引未来·就业新观察】 日前，2026金砖国家职业技能大赛（金砖国家未来技能和技术挑战赛）信创与AI跨境多语种文化应用赛项国际总决赛在北京科技职业大学举办，中外青年学子等同台比拼职业技能。这场赛事，是观察当下职业技能人才培养与交流的...",
-      "source": "Cri_Cn",
-      "date": "2026-12-29",
-      "url": "https://news.cri.cn/20261229/9d254050-9382-4b58-a497-4fd99aad2b77.html"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885918051420638045",
-      "title": "高速应急现场有了远距离 “提示员”！山东高速滨州发..",
+      "id": "http://baijiahao.baidu.com/s?id=1885995674693147778",
+      "title": "让“下午三点”的微光汇成暖流 昆山服务新就业群体见..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-29",
-      "url": "http://baijiahao.baidu.com/s?id=1885918051420638045"
+      "date": "2026-12-30",
+      "url": "http://baijiahao.baidu.com/s?id=1885995674693147778"
+    },
+    {
+      "id": "https://post.smzdm.com/p/a0336598/",
+      "title": "Cybercab私人交付：没方向盘，车也不完全归你",
+      "summary": "12月23日，美国奥斯汀。一辆没有方向盘、没有踏板、连后视镜都没有的金色小车，自己从特斯拉工厂开到了车主马特·霍尔姆家门口。车主坐在餐桌前签完文件，掏出手机，把车叫了过来——全程没有人工协助。这台车税前 29990 美元，车主说落地大约 3.23 万美元......",
+      "source": "Smzdm",
+      "date": "2026-12-30",
+      "url": "https://post.smzdm.com/p/a0336598/"
+    },
+    {
+      "id": "https://www.21jingji.com/article/20261230/herald/7598dab6a77dea3dfc3f95b0be22948b.html",
+      "title": "“科技游”“工厂游”助力文旅行业增长",
+      "summary": "“科技游”“工厂游”助力文旅行业增长。2026年，“旅游强国建设”首次写入国家五年规划，顶层设计率先落子。《中华人民共和国国民经济和社会发展第十五个五年规划纲要》（以下简称“十五五规划”）提出“大力发...",
+      "source": "21Jingji",
+      "date": "2026-12-30",
+      "url": "https://www.21jingji.com/article/20261230/herald/7598dab6a77dea3dfc3f95b0be22948b.html"
+    },
+    {
+      "id": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261230-%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%B8%83-%E5%8F%8D%E9%97%B4%E8%B0%8D%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B-%E7%BA%B3%E5%85%A5%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD-%E6%97%A0%E4%BA%BA%E6%9C%BA%E5%8F%8A%E5%AE%97%E6%95%99%E6%B4%BB%E5%8A%A8-%E6%98%8E%E5%B9%B42%E6%9C%88%E5%AE%9E%E6%96%BD",
+      "title": "中国公布《反间谍法实施条例》 纳入人工智能、无人机及宗教活动 明年2月实施",
+      "summary": "中国国务院周三公布《中华人民共和国反间谍法实施条例》，进一步细化2023年修订的《反间谍法》，将人工智能、无人机、网络数据及利用宗教危害国家安全等行为纳入监管范围，并扩大国家安全机关的调查权限。条例将于2027年2月1日起正式实施。...",
+      "source": "Rfi_Fr",
+      "date": "2026-12-30",
+      "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261230-%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%B8%83-%E5%8F%8D%E9%97%B4%E8%B0%8D%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B-%E7%BA%B3%E5%85%A5%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD-%E6%97%A0%E4%BA%BA%E6%9C%BA%E5%8F%8A%E5%AE%97%E6%95%99%E6%B4%BB%E5%8A%A8-%E6%98%8E%E5%B9%B42%E6%9C%88%E5%AE%9E%E6%96%BD"
+    },
+    {
+      "id": "https://post.smzdm.com/p/a266n2z2/",
+      "title": "L2辅助驾驶强制性国标1月1日实施：出事责任仍在驾驶员",
+      "summary": "2027年1月1日起，国内首个针对L2级组合驾驶辅助的强制性国家标准——《智能网联汽车 组合驾驶辅助系统安全要求》（GB 47955—2026）正式实施。标准由工信部组织制定并归口，市场监管总局、国家标准化管理委员会在2026年6月27日批准发布。它把市......",
+      "source": "Smzdm",
+      "date": "2026-12-30",
+      "url": "https://post.smzdm.com/p/a266n2z2/"
+    },
+    {
+      "id": "https://www.thehindubusinessline.com/companies/autonomous-driving-startup-minus-zero-winds-down-operations-after-five-years/article71873701.ece",
+      "title": "Autonomous driving startup Minus Zero winds down operations after five years",
+      "summary": "Autonomous driving startup Minus Zero winds down after five years, citing gaps between tech progress, commercial adoption, and ecosystem readiness....",
+      "source": "The Hindu Business Line",
+      "date": "2026-12-30",
+      "url": "https://www.thehindubusinessline.com/companies/autonomous-driving-startup-minus-zero-winds-down-operations-after-five-years/article71873701.ece"
+    },
+    {
+      "id": "https://www.cnet.com/roadshow/automobiles/self-driving-car-rental-zevo-tensor/",
+      "title": "Driving Car? This Company Plans to Find Out",
+      "summary": "Exclusive: Car-sharing platform Zevo will buy and operate several autonomous vehicles from Tensor to gather real-world data for would-be buyers....",
+      "source": "CNET",
+      "date": "2026-12-30",
+      "url": "https://www.cnet.com/roadshow/automobiles/self-driving-car-rental-zevo-tensor/"
+    },
+    {
+      "id": "https://www.freepressjournal.in/business/bengaluru-based-self-driving-startup-minus-zero-shuts-down-after-five-years-ceo-cites-commercial-viability-and-deep-tech-ecosystem-challenges",
+      "title": "Bengaluru-Based Self-Driving Startup Minus Zero Shuts Down After Five Years, CEO Cites Commercial Viability And Deep-Tech Ecosystem Challenges",
+      "summary": "Bengaluru-based autonomous driving startup Minus Zero announced its closure after five years of developing self-driving technology for Indian roads. CEO Gagandeep Reehal cited commercial viability cha...",
+      "source": "Free Press Journal",
+      "date": "2026-12-30",
+      "url": "https://www.freepressjournal.in/business/bengaluru-based-self-driving-startup-minus-zero-shuts-down-after-five-years-ceo-cites-commercial-viability-and-deep-tech-ecosystem-challenges"
+    },
+    {
+      "id": "https://www.cnbctv18.com/business/startup/five-years-3-million-dollar-later-self-driving-startup-minus-zero-founder-gets-candid-about-failure-20062838.htm",
+      "title": "driving startup Minus Zero founder gets candid about failure",
+      "summary": "The founder shares an honest reckoning of why a startup that managed to build its own autonomous driving stack, test on Indian public roads and secure partnerships with two major automakers could not ...",
+      "source": "CNBC TV18",
+      "date": "2026-12-30",
+      "url": "https://www.cnbctv18.com/business/startup/five-years-3-million-dollar-later-self-driving-startup-minus-zero-founder-gets-candid-about-failure-20062838.htm"
+    },
+    {
+      "id": "https://www.manilatimes.net/2026/12/30/tmt-newswire/globenewswire/pony-ai-incs-ponypilot-tops-2-million-registered-users-in-china/2498979",
+      "title": "Pony AI Inc.'s PonyPilot Tops 2 Million Registered Users in China",
+      "summary": "GUANGZHOU, China, Dec. 30, 2026 (GLOBE NEWSWIRE) -- Pony AI Inc. ('Pony.ai” or the 'Company”) (NASDAQ: PONY; HKEX: 2026), a global leader in achieving large-scale mass production and commercialization...",
+      "source": "The Manila Times",
+      "date": "2026-12-30",
+      "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/globenewswire/pony-ai-incs-ponypilot-tops-2-million-registered-users-in-china/2498979"
     },
     {
       "id": "https://analyticsindiamag.com/ai-news/minus-zero-shuts-down-after-5-years-of-building-self-driving-technology-in-india",
@@ -168,46 +217,6 @@
       "source": "The Manila Times",
       "date": "2026-12-23",
       "url": "https://www.manilatimes.net/2026/12/23/tmt-newswire/pr-newswire/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas/2496556"
-    },
-    {
-      "id": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
-      "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks....",
-      "source": "TechCrunch",
-      "date": "2026-12-22",
-      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
-    },
-    {
-      "id": "https://www.manilatimes.net/2026/12/22/fast-times/nissan-builds-a-car-for-those-who-love-to-drive/2495162",
-      "title": "Nissan builds a car for those who love to drive",
-      "summary": "AT a time when most car manufacturers are focusing their efforts on electrification, autonomous driving, and packing as much technology into their vehicles, Nissan is taking a somewhat different direc...",
-      "source": "The Manila Times",
-      "date": "2026-12-21",
-      "url": "https://www.manilatimes.net/2026/12/22/fast-times/nissan-builds-a-car-for-those-who-love-to-drive/2495162"
-    },
-    {
-      "id": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/weride-unveils-the-worlds-first-mass-produced-right-hand-drive-robotaxi-expanding-its-global-market-reach/2494191",
-      "title": "WeRide Unveils the World's First Mass-Produced Right-Hand-Drive Robotaxi, Expanding its Global Market Reach",
-      "summary": "GUANGZHOU, China, Dec. 18, 2026 (GLOBE NEWSWIRE) -- WeRide (NASDAQ: WRD, HKEX: 0800) announced that the world’s first factory-installed, mass-produced right-hand-drive (RHD) Robotaxi GXR has officiall...",
-      "source": "The Manila Times",
-      "date": "2026-12-18",
-      "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/weride-unveils-the-worlds-first-mass-produced-right-hand-drive-robotaxi-expanding-its-global-market-reach/2494191"
-    },
-    {
-      "id": "https://www.manilatimes.net/2026/12/18/tmt-newswire/pr-newswire/tier-iv-to-showcase-scalable-autonomous-driving-solutions-across-chips-and-vehicles-at-ces-2027/2494083",
-      "title": "TIER IV to showcase scalable autonomous driving solutions across chips and vehicles at CES 2027",
-      "summary": "TIER IV to showcase scalable autonomous driving solutions across chips and vehicles at CES 2027...",
-      "source": "The Manila Times",
-      "date": "2026-12-18",
-      "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/pr-newswire/tier-iv-to-showcase-scalable-autonomous-driving-solutions-across-chips-and-vehicles-at-ces-2027/2494083"
-    },
-    {
-      "id": "https://www.livemint.com/news/trends/world-robot-olympiad-2026-anand-mahindra-cheers-team-greenbotics-gold-win-backs-india-as-global-force-in-robotics-11797502207715.html",
-      "title": "World Robot Olympiad 2026: Anand Mahindra cheers Team GREENBOTICS’ gold win, backs India as ‘global force in robotics’",
-      "summary": "Anand Mahindra also floated a lighthearted talent pitch for his company after learning the competition centers on autonomous driving....",
-      "source": "Livemint",
-      "date": "2026-12-17",
-      "url": "https://www.livemint.com/news/trends/world-robot-olympiad-2026-anand-mahindra-cheers-team-greenbotics-gold-win-backs-india-as-global-force-in-robotics-11797502207715.html"
     }
   ]
 }
