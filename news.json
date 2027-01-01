@@ -1,142 +1,142 @@
 {
-  "lastUpdated": "2026-12-31 05:54:39",
-  "totalCount": 25,
+  "lastUpdated": "2027-01-01 06:20:36",
+  "totalCount": 24,
   "sources": {
-    "News_Baidu": 6,
-    "Smzdm": 4,
-    "Chinanews": 1,
-    "21Jingji": 2,
-    "Nbd_Cn": 1,
-    "Rfi_Fr": 1,
+    "News_Baidu": 7,
+    "21Jingji": 3,
+    "Smzdm": 2,
+    "Zaobao": 1,
+    "Rednet_Cn": 1,
+    "Hartford Courant": 1,
     "The Hindu Business Line": 1,
     "CNET": 1,
     "Free Press Journal": 1,
     "CNBC TV18": 1,
-    "The Manila Times": 3,
+    "The Manila Times": 2,
     "Analytics India Magazine": 1,
     "Mechanicsburg Patriot News ": 1,
     "The Verge": 1
   },
   "news": [
     {
-      "id": "http://baijiahao.baidu.com/s?id=1886018704543046203",
-      "title": "元旦出行注意，高速不免费，1月3日车流最高峰",
+      "id": "http://baijiahao.baidu.com/s?id=1886109832969696966",
+      "title": "这把“手术刀”，让远水救得了近火",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-30",
-      "url": "http://baijiahao.baidu.com/s?id=1886018704543046203"
+      "date": "2026-12-31",
+      "url": "http://baijiahao.baidu.com/s?id=1886109832969696966"
     },
     {
-      "id": "https://post.smzdm.com/p/arzz2go7/",
-      "title": "腾势Z官方圈速单公开：纽北6分50秒964，各道“登顶”是细分组第一",
-      "summary": "“腾势Z登顶纽北和国内五大赛道”这句话的依据，是12月29日上市发布会公布的官方圈速单：纽北6分50秒964，天津V1 1分07秒100，浙江国际赛车场1分32秒154，珠海1分37秒080，湖南1分41秒026，厦门54秒690。成绩以量产规格跑出，但......",
-      "source": "Smzdm",
-      "date": "2026-12-30",
-      "url": "https://post.smzdm.com/p/arzz2go7/"
-    },
-    {
-      "id": "https://www.chinanews.com.cn/cj/2026/12-31/10757623.shtml",
-      "title": "拥抱“松弛感”、赛事市集成风景 2026年文旅发生新变化",
-      "summary": "此刻已是年终岁末，文旅市场也将迎来一波新年热潮。记者从国家移民管理局获悉，据预测，元旦假期日均出入境旅客将达236万人次，较去年同期增长7%；出入境客流高峰主要集中在2026年12月31日晚间和2027年1月1日。...",
-      "source": "Chinanews",
-      "date": "2026-12-30",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757623.shtml"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1886014014541476411",
-      "title": "顺丰同城发布关连交易公告，1.1亿元数字透露无人车..",
+      "id": "http://baijiahao.baidu.com/s?id=1886110008497213693",
+      "title": "零点，她驾驶轨道列车送满车乘客奔向2027",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-30",
-      "url": "http://baijiahao.baidu.com/s?id=1886014014541476411"
+      "date": "2026-12-31",
+      "url": "http://baijiahao.baidu.com/s?id=1886110008497213693"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1885920269245348191",
-      "title": "京东六大全球中心落子宿迁 欲以AI带动百万就业",
+      "id": "http://baijiahao.baidu.com/s?id=1886109716725373377",
+      "title": "前瞻2027：党的二十一大召开 人民军队迎建军百年",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-30",
-      "url": "http://baijiahao.baidu.com/s?id=1885920269245348191"
+      "date": "2026-12-31",
+      "url": "http://baijiahao.baidu.com/s?id=1886109716725373377"
     },
     {
-      "id": "https://www.21jingji.com/article/20261231/7dd9b635d715640f7ac3fed78cd49c90.html",
-      "title": "挑战高海拔寒境试炼 新款悍途PHEV以硬派电混奔赴勇者征途",
-      "summary": "挑战高海拔寒境试炼新款悍途PHEV以硬派电混奔赴勇者征途。当皮卡市场逐步向多元出行业态演进，新能源化浪潮正重塑硬派皮卡的能力边界。很多电混产品偏向城市乘用场景，在高原、低温、复杂非铺装路况下的动力与通...",
+      "id": "https://www.21jingji.com/article/20270101/6d9cca12781c9a52de65b6ef9818f9f0.html",
+      "title": "天数智芯郭为：国产GPU不以价换量 真实场景是试金石",
+      "summary": "天数智芯郭为：国产GPU不以价换量真实场景是试金石。国产图形处理器（GPU）的竞争正在换轨。“如果产品性能在国内确实领先，适配性也好，能为客户创造差异化价值，帮客户算清楚账之后，双方都有钱挣，才是可持...",
       "source": "21Jingji",
-      "date": "2026-12-30",
-      "url": "https://www.21jingji.com/article/20261231/7dd9b635d715640f7ac3fed78cd49c90.html"
+      "date": "2026-12-31",
+      "url": "https://www.21jingji.com/article/20270101/6d9cca12781c9a52de65b6ef9818f9f0.html"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1886007442952482425",
-      "title": "济宁这一年·城市观察｜充换协同提速，“绿色物流”驶..",
+      "id": "http://baijiahao.baidu.com/s?id=1886105561116678084",
+      "title": "成都，何以锻造“向新力”？",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-30",
-      "url": "http://baijiahao.baidu.com/s?id=1886007442952482425"
+      "date": "2026-12-31",
+      "url": "http://baijiahao.baidu.com/s?id=1886105561116678084"
     },
     {
-      "id": "https://www.nbd.com.cn/articles/2026-12-30/4692071.html",
-      "title": "年度报告 ｜ 2026，留给我们四条“明线”",
-      "summary": "NewsData报道",
-      "source": "Nbd_Cn",
-      "date": "2026-12-30",
-      "url": "https://www.nbd.com.cn/articles/2026-12-30/4692071.html"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1886012453538663772",
-      "title": "四川阆中：“飞行汽车”以智驾模式飞越嘉陵江",
+      "id": "http://baijiahao.baidu.com/s?id=1885994921169641074",
+      "title": "直通部委｜620多万名适龄女孩已接种HPV疫苗 1..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-30",
-      "url": "http://baijiahao.baidu.com/s?id=1886012453538663772"
+      "date": "2026-12-31",
+      "url": "http://baijiahao.baidu.com/s?id=1885994921169641074"
     },
     {
-      "id": "https://post.smzdm.com/p/am996gnv/",
-      "title": "53.99 万起的腾势 Z：性能之外，超跑品牌的功课才刚刚开始",
-      "summary": "腾势 Z 正式上市，以 53.99 万元的起售价，带来 COUPE 硬顶版、SPIDER 敞篷版、RACING 赛道版三款车型，顶配 RACING 赛道版定价 100.99 万元，也是系列中唯一标注每年中国限量 65 台的版本，为不同偏好的性能爱好者提供......",
+      "id": "https://post.smzdm.com/p/awww5n4g/",
+      "title": "卖100.99万的腾势Z被吐槽用中文按键不高级、下单页面太low...",
+      "summary": "哈哈~比亚迪真是每出一款高端车全网就热闹一次，有些人不挑一下刺不吐槽一下都显得自己不懂车一样。前几天，腾势 Z 正式在国内上市，Coupe 硬顶版 53.99 万元起，Spider 敞篷版 60.99 万元起，刷新纽北成绩的 Racing 赛道版，售价 ......",
       "source": "Smzdm",
-      "date": "2026-12-30",
-      "url": "https://post.smzdm.com/p/am996gnv/"
+      "date": "2026-12-31",
+      "url": "https://post.smzdm.com/p/awww5n4g/"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1885995674693147778",
-      "title": "让“下午三点”的微光汇成暖流 昆山服务新就业群体见..",
+      "id": "http://baijiahao.baidu.com/s?id=1886102759928828409",
+      "title": "回望2026丨这一年，谁的身影让你红了眼眶",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-30",
-      "url": "http://baijiahao.baidu.com/s?id=1885995674693147778"
+      "date": "2026-12-31",
+      "url": "http://baijiahao.baidu.com/s?id=1886102759928828409"
     },
     {
-      "id": "https://post.smzdm.com/p/a0336598/",
-      "title": "Cybercab私人交付：没方向盘，车也不完全归你",
-      "summary": "12月23日，美国奥斯汀。一辆没有方向盘、没有踏板、连后视镜都没有的金色小车，自己从特斯拉工厂开到了车主马特·霍尔姆家门口。车主坐在餐桌前签完文件，掏出手机，把车叫了过来——全程没有人工协助。这台车税前 29990 美元，车主说落地大约 3.23 万美元......",
+      "id": "https://www.zaobao.com.sg/news/singapore/story20270101-10218623",
+      "title": "长袖换短袖更舒适 易塔通巴士车长新年迎新制服",
+      "summary": "须塞进裤子的长袖制服，对巴士车长而言常常是一种束缚。为让车长工作时更舒适、活动更自如，易塔通从元旦起为巴士车长换上更透气的短袖制服。...",
+      "source": "Zaobao",
+      "date": "2026-12-31",
+      "url": "https://www.zaobao.com.sg/news/singapore/story20270101-10218623"
+    },
+    {
+      "id": "https://yz.rednet.cn/content/646056/75/16627272.html",
+      "title": "中石化永州石油：全力筑牢元旦油品保供防线_社会_永州站",
+      "summary": "NewsData报道",
+      "source": "Rednet_Cn",
+      "date": "2026-12-31",
+      "url": "https://yz.rednet.cn/content/646056/75/16627272.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1886106148049711554",
+      "title": "法属新喀里多尼亚帆船夺得第81届悉尼-霍巴特帆船赛..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2026-12-31",
+      "url": "http://baijiahao.baidu.com/s?id=1886106148049711554"
+    },
+    {
+      "id": "https://post.smzdm.com/p/a0332rkw/",
+      "title": "2027上海绿牌新政：买电车免费领牌只剩个人",
+      "summary": "上海市发展改革委等五部门制订、市政府办公厅转发的新一轮《上海市鼓励购买和使用新能源汽车实施办法》12月31日公布，随文附发的官方问答解读把话说得很直白：本轮只动了一处申领范围——符合条件的个人购买非营运新能源车继续免费申领专用牌照额度，单位用户不再支持免......",
       "source": "Smzdm",
-      "date": "2026-12-30",
-      "url": "https://post.smzdm.com/p/a0336598/"
+      "date": "2026-12-31",
+      "url": "https://post.smzdm.com/p/a0332rkw/"
     },
     {
-      "id": "https://www.21jingji.com/article/20261230/herald/7598dab6a77dea3dfc3f95b0be22948b.html",
-      "title": "“科技游”“工厂游”助力文旅行业增长",
-      "summary": "“科技游”“工厂游”助力文旅行业增长。2026年，“旅游强国建设”首次写入国家五年规划，顶层设计率先落子。《中华人民共和国国民经济和社会发展第十五个五年规划纲要》（以下简称“十五五规划”）提出“大力发...",
+      "id": "https://www.21jingji.com/article/20261231/herald/14258c2f39850821d23831797dd2f10e.html",
+      "title": "一批国家标准2027年1月1日起实施，含儿童手表、汽车门把手、汽车辅助驾驶等",
+      "summary": "一批国家标准2027年1月1日起实施，含儿童手表、汽车门把手、汽车辅助驾驶等2026年12月31日，国家市场监督管理总局公布称，2027年1月1日起，55项强制性国家标准和133项推荐性国家标准开始实...",
       "source": "21Jingji",
-      "date": "2026-12-30",
-      "url": "https://www.21jingji.com/article/20261230/herald/7598dab6a77dea3dfc3f95b0be22948b.html"
+      "date": "2026-12-31",
+      "url": "https://www.21jingji.com/article/20261231/herald/14258c2f39850821d23831797dd2f10e.html"
     },
     {
-      "id": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261230-%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%B8%83-%E5%8F%8D%E9%97%B4%E8%B0%8D%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B-%E7%BA%B3%E5%85%A5%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD-%E6%97%A0%E4%BA%BA%E6%9C%BA%E5%8F%8A%E5%AE%97%E6%95%99%E6%B4%BB%E5%8A%A8-%E6%98%8E%E5%B9%B42%E6%9C%88%E5%AE%9E%E6%96%BD",
-      "title": "中国公布《反间谍法实施条例》 纳入人工智能、无人机及宗教活动 明年2月实施",
-      "summary": "中国国务院周三公布《中华人民共和国反间谍法实施条例》，进一步细化2023年修订的《反间谍法》，将人工智能、无人机、网络数据及利用宗教危害国家安全等行为纳入监管范围，并扩大国家安全机关的调查权限。条例将于2027年2月1日起正式实施。...",
-      "source": "Rfi_Fr",
-      "date": "2026-12-30",
-      "url": "https://www.rfi.fr/cn/%E4%BA%9A%E6%B4%B2/20261230-%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%B8%83-%E5%8F%8D%E9%97%B4%E8%B0%8D%E6%B3%95%E5%AE%9E%E6%96%BD%E6%9D%A1%E4%BE%8B-%E7%BA%B3%E5%85%A5%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD-%E6%97%A0%E4%BA%BA%E6%9C%BA%E5%8F%8A%E5%AE%97%E6%95%99%E6%B4%BB%E5%8A%A8-%E6%98%8E%E5%B9%B42%E6%9C%88%E5%AE%9E%E6%96%BD"
+      "id": "https://www.21jingji.com/article/20261231/herald/459cfeef34f762c0319222c4cb011a1d.html",
+      "title": "六大中心落子宿迁，京东欲破物理AI“落地关”",
+      "summary": "六大中心落子宿迁，京东欲破物理AI“落地关”。AI正加速从数字世界走进物理世界。12月29日，京东宣布将在江苏宿迁落地全球第一个智能体全球运控中心，同步启用机器人全球运控中心、无人机全球运控中心和无人...",
+      "source": "21Jingji",
+      "date": "2026-12-31",
+      "url": "https://www.21jingji.com/article/20261231/herald/459cfeef34f762c0319222c4cb011a1d.html"
     },
     {
-      "id": "https://post.smzdm.com/p/a266n2z2/",
-      "title": "L2辅助驾驶强制性国标1月1日实施：出事责任仍在驾驶员",
-      "summary": "2027年1月1日起，国内首个针对L2级组合驾驶辅助的强制性国家标准——《智能网联汽车 组合驾驶辅助系统安全要求》（GB 47955—2026）正式实施。标准由工信部组织制定并归口，市场监管总局、国家标准化管理委员会在2026年6月27日批准发布。它把市......",
-      "source": "Smzdm",
-      "date": "2026-12-30",
-      "url": "https://post.smzdm.com/p/a266n2z2/"
+      "id": "https://www.courant.com/2026/12/31/uber-lyft-suffer-worst-years-since-2022-as-rideshare-tides-turn/",
+      "title": "Uber, Lyft suffer worst years since 2022 as rideshare tides turn",
+      "summary": "Investors are fleeing shares of Uber Technologies Inc. and Lyft Inc. amid intensifying concern that autonomous driving competitors will threaten incumbent ride-hailing services. Shares of Uber and Lyf...",
+      "source": "Hartford Courant",
+      "date": "2026-12-31",
+      "url": "https://www.courant.com/2026/12/31/uber-lyft-suffer-worst-years-since-2022-as-rideshare-tides-turn/"
     },
     {
       "id": "https://www.thehindubusinessline.com/companies/autonomous-driving-startup-minus-zero-winds-down-operations-after-five-years/article71873701.ece",
@@ -209,14 +209,6 @@
       "source": "The Manila Times",
       "date": "2026-12-23",
       "url": "https://www.manilatimes.net/2026/12/23/tmt-newswire/pr-newswire/stradvision-to-unveil-next-generation-autonomous-driving-technology-in-las-vegas/2496964"
-    },
-    {
-      "id": "https://www.manilatimes.net/2026/12/23/tmt-newswire/pr-newswire/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas/2496556",
-      "title": "Robot Meets Robotaxi: Hyundai Motor Group Teases Campaign Celebrating Motional Driverless Operations in Las Vegas",
-      "summary": "Boston Dynamics' humanoid robot Atlas® and the Motional IONIQ 5 robotaxi meet in a campaign teaser video set in Boston, where Hyundai Motor Group's physical AI capabilities have a strong foundationAtl...",
-      "source": "The Manila Times",
-      "date": "2026-12-23",
-      "url": "https://www.manilatimes.net/2026/12/23/tmt-newswire/pr-newswire/robot-meets-robotaxi-hyundai-motor-group-teases-campaign-celebrating-motional-driverless-operations-in-las-vegas/2496556"
     }
   ]
 }
