@@ -1,12 +1,14 @@
 {
-  "lastUpdated": "2027-01-01 06:20:36",
-  "totalCount": 24,
+  "lastUpdated": "2027-01-02 05:44:53",
+  "totalCount": 23,
   "sources": {
-    "News_Baidu": 7,
-    "21Jingji": 3,
+    "Gmw": 1,
+    "News_Baidu": 5,
+    "Ithome": 1,
     "Smzdm": 2,
-    "Zaobao": 1,
-    "Rednet_Cn": 1,
+    "Pcauto_Cn": 2,
+    "Chinanews": 1,
+    "Nbd_Cn": 1,
     "Hartford Courant": 1,
     "The Hindu Business Line": 1,
     "CNET": 1,
@@ -19,116 +21,108 @@
   },
   "news": [
     {
-      "id": "http://baijiahao.baidu.com/s?id=1886109832969696966",
-      "title": "这把“手术刀”，让远水救得了近火",
+      "id": "https://news.gmw.cn/2027-01/02/content_39187207.htm",
+      "title": "“在新的长征路上奋力创造新的辉煌”——以习近平同志为核心的党中央“十五五”开局之年治国理政纪实",
+      "summary": "2026年，中国共产党成立105周年，“十五五”开局之年。面对错综复杂的国际国内形势，以习近平同志为核心的党中央团结带领全党全国各族人民锐意进取、攻坚克难，统筹国内国际两个大局，...",
+      "source": "Gmw",
+      "date": "2027-01-01",
+      "url": "https://news.gmw.cn/2027-01/02/content_39187207.htm"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1886187477820597760",
+      "title": "拥抱时代 共创未来——告别2026，你好2027",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-31",
-      "url": "http://baijiahao.baidu.com/s?id=1886109832969696966"
+      "date": "2027-01-01",
+      "url": "http://baijiahao.baidu.com/s?id=1886187477820597760"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1886110008497213693",
-      "title": "零点，她驾驶轨道列车送满车乘客奔向2027",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-31",
-      "url": "http://baijiahao.baidu.com/s?id=1886110008497213693"
+      "id": "https://www.ithome.com/1/050/843.htm",
+      "title": "奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答",
+      "summary": "IT之家 1 月 1 日消息，奕境汽车品牌总经理曾清林 2026 年 12 月 31 日在其微博发文谈 L3 自动驾驶标准，称坚定支持 L3 相关国家标准和准入体系建设，当前阶段应把精力放在提升 L2 阶段辅助驾驶的能力与安全性上。 据其微博内容，他认为 L3 标准让智驾能力的评价不再只依赖企业自己的讲述、一段视频或某个特定场景下的展示，而是回到统一、严格、可验证的安全标尺之下。 曾清林称，他此前...",
+      "source": "Ithome",
+      "date": "2027-01-01",
+      "url": "https://www.ithome.com/1/050/843.htm"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1886109716725373377",
-      "title": "前瞻2027：党的二十一大召开 人民军队迎建军百年",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-31",
-      "url": "http://baijiahao.baidu.com/s?id=1886109716725373377"
-    },
-    {
-      "id": "https://www.21jingji.com/article/20270101/6d9cca12781c9a52de65b6ef9818f9f0.html",
-      "title": "天数智芯郭为：国产GPU不以价换量 真实场景是试金石",
-      "summary": "天数智芯郭为：国产GPU不以价换量真实场景是试金石。国产图形处理器（GPU）的竞争正在换轨。“如果产品性能在国内确实领先，适配性也好，能为客户创造差异化价值，帮客户算清楚账之后，双方都有钱挣，才是可持...",
-      "source": "21Jingji",
-      "date": "2026-12-31",
-      "url": "https://www.21jingji.com/article/20270101/6d9cca12781c9a52de65b6ef9818f9f0.html"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1886105561116678084",
-      "title": "成都，何以锻造“向新力”？",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-31",
-      "url": "http://baijiahao.baidu.com/s?id=1886105561116678084"
-    },
-    {
-      "id": "http://baijiahao.baidu.com/s?id=1885994921169641074",
-      "title": "直通部委｜620多万名适龄女孩已接种HPV疫苗 1..",
-      "summary": "NewsData报道",
-      "source": "News_Baidu",
-      "date": "2026-12-31",
-      "url": "http://baijiahao.baidu.com/s?id=1885994921169641074"
-    },
-    {
-      "id": "https://post.smzdm.com/p/awww5n4g/",
-      "title": "卖100.99万的腾势Z被吐槽用中文按键不高级、下单页面太low...",
-      "summary": "哈哈~比亚迪真是每出一款高端车全网就热闹一次，有些人不挑一下刺不吐槽一下都显得自己不懂车一样。前几天，腾势 Z 正式在国内上市，Coupe 硬顶版 53.99 万元起，Spider 敞篷版 60.99 万元起，刷新纽北成绩的 Racing 赛道版，售价 ......",
+      "id": "https://post.smzdm.com/p/agggxgx7/",
+      "title": "二手奔驰GLK300一万多捡漏 老板说值4万修车费另计",
+      "summary": "老婆把车开回家那天，电话里还在笑，说老板够意思，2015年的奔驰GLK300，3.0L V6，只收了她1.68万，还特意强调“市值4万，员工福利”。挂了电话我把她发的行驶证照片翻出来看了两眼，车是2015款GLK300 4MATIC时尚型极致版，当年指导......",
       "source": "Smzdm",
-      "date": "2026-12-31",
-      "url": "https://post.smzdm.com/p/awww5n4g/"
+      "date": "2027-01-01",
+      "url": "https://post.smzdm.com/p/agggxgx7/"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1886102759928828409",
-      "title": "回望2026丨这一年，谁的身影让你红了眼眶",
+      "id": "http://www.pcauto.com.cn/news/5199/51994978.html",
+      "title": "极狐再创历史新高！年交付量超23万台",
+      "summary": "NewsData报道",
+      "source": "Pcauto_Cn",
+      "date": "2027-01-01",
+      "url": "http://www.pcauto.com.cn/news/5199/51994978.html"
+    },
+    {
+      "id": "http://www.pcauto.com.cn/news/5199/51994979.html",
+      "title": "昊铂埃安2026销量超41万辆 12月销量4.5万辆，连续10个月正增长",
+      "summary": "广汽昊铂埃安公布2026年销量同比增超24%，C端占比超8成，核心技术落地，渠道、出海布局推进向好。...",
+      "source": "Pcauto_Cn",
+      "date": "2027-01-01",
+      "url": "http://www.pcauto.com.cn/news/5199/51994979.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1886089692333504514",
+      "title": "七家行业“第一股”，拼出杭州产业新成色——一张上市..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-31",
-      "url": "http://baijiahao.baidu.com/s?id=1886102759928828409"
+      "date": "2027-01-01",
+      "url": "http://baijiahao.baidu.com/s?id=1886089692333504514"
     },
     {
-      "id": "https://www.zaobao.com.sg/news/singapore/story20270101-10218623",
-      "title": "长袖换短袖更舒适 易塔通巴士车长新年迎新制服",
-      "summary": "须塞进裤子的长袖制服，对巴士车长而言常常是一种束缚。为让车长工作时更舒适、活动更自如，易塔通从元旦起为巴士车长换上更透气的短袖制服。...",
-      "source": "Zaobao",
-      "date": "2026-12-31",
-      "url": "https://www.zaobao.com.sg/news/singapore/story20270101-10218623"
-    },
-    {
-      "id": "https://yz.rednet.cn/content/646056/75/16627272.html",
-      "title": "中石化永州石油：全力筑牢元旦油品保供防线_社会_永州站",
+      "id": "https://www.chinanews.com.cn/gn/2027/01-01/10758745.shtml",
+      "title": "2026年，习近平总书记带领我们开局起步",
       "summary": "NewsData报道",
-      "source": "Rednet_Cn",
-      "date": "2026-12-31",
-      "url": "https://yz.rednet.cn/content/646056/75/16627272.html"
+      "source": "Chinanews",
+      "date": "2027-01-01",
+      "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758745.shtml"
     },
     {
-      "id": "http://baijiahao.baidu.com/s?id=1886106148049711554",
-      "title": "法属新喀里多尼亚帆船夺得第81届悉尼-霍巴特帆船赛..",
+      "id": "https://www.nbd.com.cn/articles/2027-01-01/4693420.html",
+      "title": "法院裁定：恒大地产集团破产；今天全社会跨区域人员流动量预计超2亿人次；微信宣布新功能；3.5亿台iPhone或面临威胁丨每经晚参",
+      "summary": "法院裁定：恒大地产集团破产；今天全社会跨区域人员流动量预计超2亿人次；微信宣布新功能；3.5亿台iPhone或面临威胁丨每经晚参...",
+      "source": "Nbd_Cn",
+      "date": "2027-01-01",
+      "url": "https://www.nbd.com.cn/articles/2027-01-01/4693420.html"
+    },
+    {
+      "id": "http://baijiahao.baidu.com/s?id=1886091838078871744",
+      "title": "涉智能网联汽车、儿童手表、光伏能效等，188 项国..",
       "summary": "NewsData报道",
       "source": "News_Baidu",
-      "date": "2026-12-31",
-      "url": "http://baijiahao.baidu.com/s?id=1886106148049711554"
+      "date": "2027-01-01",
+      "url": "http://baijiahao.baidu.com/s?id=1886091838078871744"
     },
     {
-      "id": "https://post.smzdm.com/p/a0332rkw/",
-      "title": "2027上海绿牌新政：买电车免费领牌只剩个人",
-      "summary": "上海市发展改革委等五部门制订、市政府办公厅转发的新一轮《上海市鼓励购买和使用新能源汽车实施办法》12月31日公布，随文附发的官方问答解读把话说得很直白：本轮只动了一处申领范围——符合条件的个人购买非营运新能源车继续免费申领专用牌照额度，单位用户不再支持免......",
+      "id": "http://baijiahao.baidu.com/s?id=1886197956943644322",
+      "title": "新年第一天，冰渠中勇救三名落水老人，55岁刘志荣生..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2027-01-01",
+      "url": "http://baijiahao.baidu.com/s?id=1886197956943644322"
+    },
+    {
+      "id": "https://post.smzdm.com/p/agggxgr7/",
+      "title": "AI的下一场，或许是智能驾驶",
+      "summary": "2026年12月，赛那德CTO王义山讲了一段三年前的事。他们的机器人靠纯视觉，在仓储和车厢的基础搬运已经跑得很顺了。但一进入狭小车厢、货物密集堆叠的工况，短板立刻暴露。视觉能定位箱体轮廓，识别不出拖拽带来的细微滑移、堆叠后的受力偏移和瞬时惯性冲击。表面流......",
       "source": "Smzdm",
-      "date": "2026-12-31",
-      "url": "https://post.smzdm.com/p/a0332rkw/"
+      "date": "2027-01-01",
+      "url": "https://post.smzdm.com/p/agggxgr7/"
     },
     {
-      "id": "https://www.21jingji.com/article/20261231/herald/14258c2f39850821d23831797dd2f10e.html",
-      "title": "一批国家标准2027年1月1日起实施，含儿童手表、汽车门把手、汽车辅助驾驶等",
-      "summary": "一批国家标准2027年1月1日起实施，含儿童手表、汽车门把手、汽车辅助驾驶等2026年12月31日，国家市场监督管理总局公布称，2027年1月1日起，55项强制性国家标准和133项推荐性国家标准开始实...",
-      "source": "21Jingji",
-      "date": "2026-12-31",
-      "url": "https://www.21jingji.com/article/20261231/herald/14258c2f39850821d23831797dd2f10e.html"
-    },
-    {
-      "id": "https://www.21jingji.com/article/20261231/herald/459cfeef34f762c0319222c4cb011a1d.html",
-      "title": "六大中心落子宿迁，京东欲破物理AI“落地关”",
-      "summary": "六大中心落子宿迁，京东欲破物理AI“落地关”。AI正加速从数字世界走进物理世界。12月29日，京东宣布将在江苏宿迁落地全球第一个智能体全球运控中心，同步启用机器人全球运控中心、无人机全球运控中心和无人...",
-      "source": "21Jingji",
-      "date": "2026-12-31",
-      "url": "https://www.21jingji.com/article/20261231/herald/459cfeef34f762c0319222c4cb011a1d.html"
+      "id": "http://baijiahao.baidu.com/s?id=1886183142703088156",
+      "title": "致敬！见义勇为英雄｜朱茂娟：“人肉刹车”制动失控..",
+      "summary": "NewsData报道",
+      "source": "News_Baidu",
+      "date": "2027-01-01",
+      "url": "http://baijiahao.baidu.com/s?id=1886183142703088156"
     },
     {
       "id": "https://www.courant.com/2026/12/31/uber-lyft-suffer-worst-years-since-2022-as-rideshare-tides-turn/",
